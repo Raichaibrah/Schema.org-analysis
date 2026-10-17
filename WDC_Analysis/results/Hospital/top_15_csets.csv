@@ -1,0 +1,16 @@
+C-Set,Count,Total entities,Percentage
+"address, name",57575,425427,13.533461674975966
+name,47885,425427,11.255750105188437
+"address, image, location, name, telephone",40273,425427,9.466488962853791
+"address, image, name, priceRange, telephone",38440,425427,9.035627734017822
+"address, image, legalName, name",26317,425427,6.186020163271254
+"address, image, name",18711,425427,4.398169368657843
+"name, url",17097,425427,4.018785831646793
+"address, description, hasMap, image, name, priceRange, telephone, url",9816,425427,2.3073288719333758
+"address, currenciesAccepted, geo, hasMap, image, medicalSpecialty, name, openingHours, paymentAccepted, photo, priceRange, telephone, url",6892,425427,1.620019415786962
+"address, description, image, name, priceRange, telephone, url",6869,425427,1.614613082855578
+"address, geo, image, name, priceRange, telephone, url",5481,425427,1.2883526433442165
+"image, name, url",5017,425427,1.179285752902378
+"image, name",4872,425427,1.1452023496393036
+"address, name, telephone",4548,425427,1.069043572692847
+"address, image, name, priceRange, telephone, url",4478,425427,1.0525895159451564

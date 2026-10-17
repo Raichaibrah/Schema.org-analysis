@@ -1,0 +1,16 @@
+C-Set,Count,Total entities,Percentage
+"address, image, name, priceRange, servesCuisine, telephone, url",780687,2964313,26.33618649582551
+"address, name, telephone",215006,2964313,7.2531476939176125
+"address, aggregateRating, geo, image, name, priceRange, servesCuisine, url",140637,2964313,4.744337052126412
+"address, email, foundingDate, image, logo, name, openingHours, priceRange, servesCuisine, telephone, url",104114,2964313,3.512247188471663
+"address, foundingDate, image, logo, name, openingHours, priceRange, servesCuisine, telephone, url",91553,2964313,3.0885065106147698
+"name, review",73924,2964313,2.4937987317803483
+"address, name, review",58702,2964313,1.9802902055214815
+"address, image, name, priceRange, servesCuisine, telephone",48753,2964313,1.644664379233907
+"address, geo, name",45199,2964313,1.5247715069225147
+"address, aggregateRating, image, name, priceRange, url",41891,2964313,1.4131773534036385
+name,41800,2964313,1.4101075021429923
+"name, priceRange",40335,2964313,1.3606862703095115
+,29858,2964313,1.0072485597843412
+"aggregateRating, image, name, priceRange, servesCuisine, url",29132,2964313,0.9827572189576472
+"address, image, logo, name, openingHours, priceRange, servesCuisine, telephone, url",24359,2964313,0.8217418336052906

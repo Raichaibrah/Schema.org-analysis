@@ -1,0 +1,327 @@
+﻿Source class,Source class URI,Property,Descendant classes considered,Entities,Entities with property,Proportion,Proportion (%)
+Airport,http://schema.org/Airport,http://schema.org/iataCode,Airport,3602923,2952676,0.8195223711414316,81.95223711414316
+Airport,http://schema.org/Airport,http://schema.org/icaoCode,Airport,3602923,43981,0.012207033011807358,1.2207033011807358
+Book,http://schema.org/Book,http://schema.org/abridged,Book,11466407,25041,0.002183857593751905,0.21838575937519047
+Book,http://schema.org/Book,http://schema.org/bookEdition,Book,11466407,460670,0.0401756190932347,4.0175619093234705
+Book,http://schema.org/Book,http://schema.org/bookFormat,Book,11466407,2417860,0.21086465882468675,21.086465882468673
+Book,http://schema.org/Book,http://schema.org/illustrator,Book,11466407,43602,0.0038025861108889644,0.3802586110888964
+Book,http://schema.org/Book,http://schema.org/isbn,Book,11466407,2983848,0.2602251952159033,26.022519521590333
+Book,http://schema.org/Book,http://schema.org/numberOfPages,Book,11466407,1673010,0.14590533896101893,14.590533896101892
+CivicStructure,http://schema.org/CivicStructure,http://schema.org/openingHours,"Airport, CollegeOrUniversity, Hospital",7913025,35830,0.004527977606541114,0.4527977606541114
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/about,"Book, Movie",16052347,438916,0.027342792926168365,2.7342792926168364
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/abstract,"Book, Movie",16052347,55189,0.0034380642282402694,0.34380642282402696
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accessMode,"Book, Movie",16052347,1318,8.210637360381008e-05,0.008210637360381008
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accessModeSufficient,"Book, Movie",16052347,781,4.865332153609687e-05,0.0048653321536096875
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accessibilityAPI,"Book, Movie",16052347,5173,0.0003222581719670027,0.03222581719670027
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accessibilityControl,"Book, Movie",16052347,5213,0.0003247500194208361,0.03247500194208361
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accessibilityFeature,"Book, Movie",16052347,8299,0.0005169960504840819,0.05169960504840819
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accessibilityHazard,"Book, Movie",16052347,5516,0.000343625763883624,0.034362576388362404
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accessibilitySummary,"Book, Movie",16052347,5485,0.0003416945821069031,0.03416945821069031
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/accountablePerson,"Book, Movie",16052347,558,3.476127198097574e-05,0.0034761271980975742
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/acquireLicensePage,"Book, Movie",16052347,2,1.2459237269166932e-07,1.2459237269166932e-05
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/aggregateRating,"Book, Movie",16052347,2372681,0.14780897771522133,14.780897771522133
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/alternativeHeadline,"Book, Movie",16052347,193759,0.012070446770182578,1.2070446770182577
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/archivedAt,"Book, Movie",16052347,6,3.73777118075008e-07,3.73777118075008e-05
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/assesses,"Book, Movie",16052347,0,0.0,0.0
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/associatedMedia,"Book, Movie",16052347,13323,0.0008299720906855552,0.08299720906855552
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/audience,"Book, Movie",16052347,25275,0.0015745361098909712,0.15745361098909713
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/audio,"Book, Movie",16052347,3804,0.00023697469285955506,0.023697469285955505
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/author,"Book, Movie",16052347,5348741,0.333206166051606,33.3206166051606
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/award,"Book, Movie",16052347,30452,0.001897043466603357,0.1897043466603357
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/awards,"Book, Movie",16052347,12276,0.0007647479835814664,0.07647479835814663
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/character,"Book, Movie",16052347,16449,0.0010247099692026343,0.10247099692026343
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/citation,"Book, Movie",16052347,1084,6.752906599888478e-05,0.006752906599888478
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/comment,"Book, Movie",16052347,13479,0.0008396902957555054,0.08396902957555054
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/commentCount,"Book, Movie",16052347,34542,0.002151834868757821,0.2151834868757821
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/conditionsOfAccess,"Book, Movie",16052347,15,9.344427951875199e-07,9.344427951875198e-05
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/contentLocation,"Book, Movie",16052347,665448,0.04145487261146298,4.1454872611462985
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/contentRating,"Book, Movie",16052347,208460,0.012986263005652693,1.2986263005652694
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/contentReferenceTime,"Book, Movie",16052347,381,2.3734846997763007e-05,0.0023734846997763006
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/contributor,"Book, Movie",16052347,49635,0.0030920712092755037,0.30920712092755037
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/copyrightHolder,"Book, Movie",16052347,62280,0.0038798064856185826,0.38798064856185827
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/copyrightNotice,"Book, Movie",16052347,579,3.606949189423827e-05,0.003606949189423827
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/copyrightYear,"Book, Movie",16052347,337558,0.021028576070527258,2.1028576070527256
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/correction,"Book, Movie",16052347,1,6.229618634583466e-08,6.229618634583466e-06
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/countryOfOrigin,"Book, Movie",16052347,219550,0.013677127712228,1.3677127712227999
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/creativeWorkStatus,"Book, Movie",16052347,1337,8.329000114438095e-05,0.008329000114438094
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/creator,"Book, Movie",16052347,119479,0.007443086048413979,0.7443086048413979
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/creditText,"Book, Movie",16052347,57,3.550882621712576e-06,0.0003550882621712576
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/dateCreated,"Book, Movie",16052347,2495539,0.15546256257729787,15.546256257729787
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/dateModified,"Book, Movie",16052347,419774,0.0261503193271364,2.6150319327136398
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/datePublished,"Book, Movie",16052347,3403022,0.21199529265097497,21.199529265097496
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/discussionUrl,"Book, Movie",16052347,52612,0.0032775269560270533,0.3277526956027053
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/editEIDR,"Book, Movie",16052347,1,6.229618634583466e-08,6.229618634583466e-06
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/editor,"Book, Movie",16052347,39740,0.0024756504453834695,0.24756504453834696
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/educationalAlignment,"Book, Movie",16052347,33,2.055774149412544e-06,0.0002055774149412544
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/educationalLevel,"Book, Movie",16052347,479,2.9839873259654804e-05,0.0029839873259654803
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/educationalUse,"Book, Movie",16052347,3610,0.00022488923270846313,0.02248892327084631
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/encoding,"Book, Movie",16052347,1916,0.00011935949303861922,0.011935949303861921
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/encodingFormat,"Book, Movie",16052347,1591,9.911323247622295e-05,0.009911323247622296
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/encodings,"Book, Movie",16052347,0,0.0,0.0
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/exampleOfWork,"Book, Movie",16052347,74971,0.0046704073865335705,0.46704073865335705
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/expires,"Book, Movie",16052347,5636,0.00035110130624512413,0.03511013062451241
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/fileFormat,"Book, Movie",16052347,1799,0.00011207083923615655,0.011207083923615656
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/funder,"Book, Movie",16052347,17,1.0590351678791892e-06,0.00010590351678791891
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/funding,"Book, Movie",16052347,5,3.114809317291733e-07,3.114809317291733e-05
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/genre,"Book, Movie",16052347,1544893,0.09624094221237554,9.624094221237554
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/hasPart,"Book, Movie",16052347,34912,0.0021748844577057797,0.21748844577057797
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/headline,"Book, Movie",16052347,1122329,0.06991681652533427,6.991681652533427
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/inLanguage,"Book, Movie",16052347,1365478,0.08506407193913762,8.506407193913763
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/interactionStatistic,"Book, Movie",16052347,89637,0.0055840432554815815,0.5584043255481581
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/interactivityType,"Book, Movie",16052347,810,5.045991094012608e-05,0.005045991094012608
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/interpretedAsClaim,"Book, Movie",16052347,1,6.229618634583466e-08,6.229618634583466e-06
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/isAccessibleForFree,"Book, Movie",16052347,142887,0.008901315178397278,0.8901315178397278
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/isBasedOn,"Book, Movie",16052347,1191,7.419475793788909e-05,0.007419475793788909
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/isBasedOnUrl,"Book, Movie",16052347,76,4.7345101622834345e-06,0.00047345101622834343
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/isFamilyFriendly,"Book, Movie",16052347,84640,0.0052727492123114455,0.5272749212311445
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/isPartOf,"Book, Movie",16052347,81045,0.00504879442239817,0.504879442239817
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/keywords,"Book, Movie",16052347,481614,0.030002715490762815,3.0002715490762815
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/learningResourceType,"Book, Movie",16052347,17047,0.0010619630886374435,0.10619630886374434
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/license,"Book, Movie",16052347,7593,0.0004730149429239226,0.04730149429239226
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/locationCreated,"Book, Movie",16052347,84790,0.005282093640263321,0.5282093640263321
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/mainEntity,"Book, Movie",16052347,4631,0.0002884936389675603,0.02884936389675603
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/maintainer,"Book, Movie",16052347,568,3.538423384443409e-05,0.003538423384443409
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/material,"Book, Movie",16052347,6037,0.00037608207696980387,0.03760820769698039
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/materialExtent,"Book, Movie",16052347,1,6.229618634583466e-08,6.229618634583466e-06
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/mentions,"Book, Movie",16052347,1955,0.00012178904430610677,0.012178904430610676
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/offers,"Book, Movie",16052347,3051526,0.19009843233515947,19.009843233515948
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/pattern,"Book, Movie",16052347,2984,0.00018589182005597063,0.018589182005597064
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/position,"Book, Movie",16052347,619988,0.03862288798018134,3.862288798018134
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/producer,"Book, Movie",16052347,48851,0.003043230999180369,0.3043230999180369
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/provider,"Book, Movie",16052347,19140,0.0011923490066592754,0.11923490066592754
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/publication,"Book, Movie",16052347,2501,0.0001558027620509325,0.01558027620509325
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/publisher,"Book, Movie",16052347,3074875,0.19155298599014836,19.155298599014834
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/publisherImprint,"Book, Movie",16052347,33791,0.002105050432812099,0.2105050432812099
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/publishingPrinciples,"Book, Movie",16052347,34,2.1180703357583784e-06,0.00021180703357583783
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/recordedAt,"Book, Movie",16052347,77,4.796806348629269e-06,0.00047968063486292695
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/releasedEvent,"Book, Movie",16052347,36887,0.002297919425738803,0.2297919425738803
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/review,"Book, Movie",16052347,195736,0.012193606330588294,1.2193606330588294
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/reviews,"Book, Movie",16052347,6543,0.0004076039472607962,0.04076039472607962
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/schemaVersion,"Book, Movie",16052347,445,2.7721802923896425e-05,0.0027721802923896424
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/sdDatePublished,"Book, Movie",16052347,8622,0.0005371177186737864,0.053711771867378647
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/sdLicense,"Book, Movie",16052347,1,6.229618634583466e-08,6.229618634583466e-06
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/sdPublisher,"Book, Movie",16052347,8718,0.0005430981525629865,0.05430981525629865
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/size,"Book, Movie",16052347,44331,0.0027616522368971966,0.2761652236897197
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/sourceOrganization,"Book, Movie",16052347,6055,0.0003772034083240289,0.03772034083240289
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/spatial,"Book, Movie",16052347,10,6.229618634583466e-07,6.229618634583467e-05
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/spatialCoverage,"Book, Movie",16052347,5,3.114809317291733e-07,3.114809317291733e-05
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/sponsor,"Book, Movie",16052347,292,1.819048641298372e-05,0.001819048641298372
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/teaches,"Book, Movie",16052347,36,2.2426627084500476e-06,0.00022426627084500477
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/temporal,"Book, Movie",16052347,115,7.164061429770986e-06,0.0007164061429770985
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/temporalCoverage,"Book, Movie",16052347,548,3.41383101175174e-05,0.0034138310117517398
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/text,"Book, Movie",16052347,131329,0.00818129585661212,0.818129585661212
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/thumbnail,"Book, Movie",16052347,75558,0.004706975247918576,0.47069752479185756
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/thumbnailUrl,"Book, Movie",16052347,334522,0.020839444848781304,2.0839444848781303
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/timeRequired,"Book, Movie",16052347,61886,0.003855261788198324,0.38552617881983237
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/translationOfWork,"Book, Movie",16052347,1005,6.260766727756383e-05,0.006260766727756383
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/translator,"Book, Movie",16052347,23724,0.0014779147248685815,0.14779147248685814
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/typicalAgeRange,"Book, Movie",16052347,77696,0.00484016449432597,0.48401644943259703
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/usageInfo,"Book, Movie",16052347,110,6.8525804980418125e-06,0.0006852580498041813
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/version,"Book, Movie",16052347,7799,0.00048584795731116456,0.04858479573111646
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/video,"Book, Movie",16052347,127184,0.007923078164208636,0.7923078164208637
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/workExample,"Book, Movie",16052347,332041,0.020684888010457286,2.0684888010457287
+CreativeWork,http://schema.org/CreativeWork,http://schema.org/workTranslation,"Book, Movie",16052347,381,2.3734846997763007e-05,0.0023734846997763006
+EducationalOrganization,http://schema.org/EducationalOrganization,http://schema.org/alumni,CollegeOrUniversity,3884675,3410,0.0008778083108625561,0.0877808310862556
+Event,http://schema.org/Event,http://schema.org/about,SportsEvent,5965721,11691,0.0019596960702654384,0.19596960702654384
+Event,http://schema.org/Event,http://schema.org/actor,SportsEvent,5965721,0,0.0,0.0
+Event,http://schema.org/Event,http://schema.org/aggregateRating,SportsEvent,5965721,5908,0.0009903245559086656,0.09903245559086656
+Event,http://schema.org/Event,http://schema.org/attendee,SportsEvent,5965721,1044,0.00017499980304140942,0.017499980304140943
+Event,http://schema.org/Event,http://schema.org/attendees,SportsEvent,5965721,0,0.0,0.0
+Event,http://schema.org/Event,http://schema.org/audience,SportsEvent,5965721,3422,0.0005736104655246197,0.05736104655246197
+Event,http://schema.org/Event,http://schema.org/composer,SportsEvent,5965721,437,7.325183326541754e-05,0.0073251833265417544
+Event,http://schema.org/Event,http://schema.org/contributor,SportsEvent,5965721,992,0.00016628333775582196,0.016628333775582198
+Event,http://schema.org/Event,http://schema.org/director,SportsEvent,5965721,58,9.7222112800783e-06,0.00097222112800783
+Event,http://schema.org/Event,http://schema.org/doorTime,SportsEvent,5965721,28192,0.004725665179447715,0.4725665179447715
+Event,http://schema.org/Event,http://schema.org/duration,SportsEvent,5965721,9759,0.0016358458600393816,0.16358458600393816
+Event,http://schema.org/Event,http://schema.org/endDate,SportsEvent,5965721,1934728,0.324307489404885,32.4307489404885
+Event,http://schema.org/Event,http://schema.org/eventAttendanceMode,SportsEvent,5965721,826358,0.13851770808591282,13.851770808591283
+Event,http://schema.org/Event,http://schema.org/eventSchedule,SportsEvent,5965721,1280,0.0002145591454913832,0.02145591454913832
+Event,http://schema.org/Event,http://schema.org/eventStatus,SportsEvent,5965721,1443232,0.24192080052017184,24.192080052017182
+Event,http://schema.org/Event,http://schema.org/funder,SportsEvent,5965721,35,5.866851634530009e-06,0.0005866851634530009
+Event,http://schema.org/Event,http://schema.org/funding,SportsEvent,5965721,0,0.0,0.0
+Event,http://schema.org/Event,http://schema.org/inLanguage,SportsEvent,5965721,2568,0.0004304592856420875,0.04304592856420875
+Event,http://schema.org/Event,http://schema.org/isAccessibleForFree,SportsEvent,5965721,1947,0.00032636457521228367,0.03263645752122837
+Event,http://schema.org/Event,http://schema.org/keywords,SportsEvent,5965721,3769,0.0006317761088726743,0.06317761088726744
+Event,http://schema.org/Event,http://schema.org/location,SportsEvent,5965721,5604960,0.9395276782135805,93.95276782135805
+Event,http://schema.org/Event,http://schema.org/maximumAttendeeCapacity,SportsEvent,5965721,957,0.00016041648612129196,0.016041648612129197
+Event,http://schema.org/Event,http://schema.org/maximumPhysicalAttendeeCapacity,SportsEvent,5965721,11,1.8438676565665742e-06,0.0001843867656566574
+Event,http://schema.org/Event,http://schema.org/maximumVirtualAttendeeCapacity,SportsEvent,5965721,1,1.676243324151431e-07,1.6762433241514312e-05
+Event,http://schema.org/Event,http://schema.org/offers,SportsEvent,5965721,696343,0.116724030506958,11.672403050695799
+Event,http://schema.org/Event,http://schema.org/organizer,SportsEvent,5965721,556575,0.09329551281395827,9.329551281395828
+Event,http://schema.org/Event,http://schema.org/performer,SportsEvent,5965721,743994,0.12471149757087199,12.471149757087199
+Event,http://schema.org/Event,http://schema.org/performers,SportsEvent,5965721,9734,0.0016316552517290032,0.1631655251729003
+Event,http://schema.org/Event,http://schema.org/previousStartDate,SportsEvent,5965721,2094,0.0003510053520773097,0.035100535207730967
+Event,http://schema.org/Event,http://schema.org/recordedIn,SportsEvent,5965721,4,6.704973296605724e-07,6.704973296605725e-05
+Event,http://schema.org/Event,http://schema.org/remainingAttendeeCapacity,SportsEvent,5965721,153,2.5646522859516898e-05,0.0025646522859516896
+Event,http://schema.org/Event,http://schema.org/review,SportsEvent,5965721,6910,0.0011582841369886388,0.11582841369886389
+Event,http://schema.org/Event,http://schema.org/sponsor,SportsEvent,5965721,339,5.682464868873352e-05,0.005682464868873352
+Event,http://schema.org/Event,http://schema.org/startDate,SportsEvent,5965721,5845341,0.9798213828638651,97.98213828638652
+Event,http://schema.org/Event,http://schema.org/subEvent,SportsEvent,5965721,4659,0.0007809617647221518,0.07809617647221517
+Event,http://schema.org/Event,http://schema.org/subEvents,SportsEvent,5965721,265,4.442044809001293e-05,0.004442044809001293
+Event,http://schema.org/Event,http://schema.org/superEvent,SportsEvent,5965721,93281,0.015636165352016965,1.5636165352016964
+Event,http://schema.org/Event,http://schema.org/translator,SportsEvent,5965721,0,0.0,0.0
+Event,http://schema.org/Event,http://schema.org/typicalAgeRange,SportsEvent,5965721,1991,0.00033374004583854993,0.03337400458385499
+Event,http://schema.org/Event,http://schema.org/workFeatured,SportsEvent,5965721,0,0.0,0.0
+Event,http://schema.org/Event,http://schema.org/workPerformed,SportsEvent,5965721,148,2.4808401197441182e-05,0.002480840119744118
+FoodEstablishment,http://schema.org/FoodEstablishment,http://schema.org/acceptsReservations,Restaurant,2964313,107472,0.036255280734524324,3.625528073452432
+FoodEstablishment,http://schema.org/FoodEstablishment,http://schema.org/hasMenu,Restaurant,2964313,98689,0.033292368248562146,3.3292368248562147
+FoodEstablishment,http://schema.org/FoodEstablishment,http://schema.org/menu,Restaurant,2964313,144791,0.04884470701980526,4.8844707019805265
+FoodEstablishment,http://schema.org/FoodEstablishment,http://schema.org/servesCuisine,Restaurant,2964313,1844122,0.6221077193940047,62.210771939400466
+FoodEstablishment,http://schema.org/FoodEstablishment,http://schema.org/starRating,Restaurant,2964313,5832,0.001967403577152615,0.19674035771526152
+Hospital,http://schema.org/Hospital,http://schema.org/availableService,Hospital,425427,7596,0.017855002150780275,1.7855002150780275
+Hospital,http://schema.org/Hospital,http://schema.org/healthcareReportingData,Hospital,425427,0,0.0,0.0
+Hospital,http://schema.org/Hospital,http://schema.org/medicalSpecialty,Hospital,425427,18612,0.043748986312575365,4.374898631257537
+LocalBusiness,http://schema.org/LocalBusiness,http://schema.org/branchOf,"Hotel, Hospital, Restaurant",9270300,62089,0.006697625751054443,0.6697625751054443
+LocalBusiness,http://schema.org/LocalBusiness,http://schema.org/currenciesAccepted,"Hotel, Hospital, Restaurant",9270300,173302,0.018694324887004735,1.8694324887004736
+LocalBusiness,http://schema.org/LocalBusiness,http://schema.org/openingHours,"Hotel, Hospital, Restaurant",9270300,580422,0.06261091874049383,6.2610918740493835
+LocalBusiness,http://schema.org/LocalBusiness,http://schema.org/paymentAccepted,"Hotel, Hospital, Restaurant",9270300,168715,0.018199518893671187,1.8199518893671187
+LocalBusiness,http://schema.org/LocalBusiness,http://schema.org/priceRange,"Hotel, Hospital, Restaurant",9270300,4600131,0.4962224523478205,49.62224523478205
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/amenityFeature,Hotel,5880560,901392,0.1532833607683622,15.32833607683622
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/audience,Hotel,5880560,5401,0.0009184499435427919,0.09184499435427919
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/availableLanguage,Hotel,5880560,31653,0.0053826506319126066,0.5382650631912607
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/checkinTime,Hotel,5880560,177279,0.03014661868937652,3.0146618689376523
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/checkoutTime,Hotel,5880560,170722,0.02903158882827486,2.9031588828274857
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/numberOfRooms,Hotel,5880560,93194,0.015847810412613763,1.5847810412613763
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/petsAllowed,Hotel,5880560,93467,0.01589423456269471,1.5894234562694711
+LodgingBusiness,http://schema.org/LodgingBusiness,http://schema.org/starRating,Hotel,5880560,2529328,0.4301168596188118,43.01168596188118
+MedicalOrganization,http://schema.org/MedicalOrganization,http://schema.org/healthPlanNetworkId,Hospital,425427,546,0.0012834164263199092,0.1283416426319909
+MedicalOrganization,http://schema.org/MedicalOrganization,http://schema.org/isAcceptingNewPatients,Hospital,425427,2410,0.005664896680276523,0.5664896680276522
+MedicalOrganization,http://schema.org/MedicalOrganization,http://schema.org/medicalSpecialty,Hospital,425427,18612,0.043748986312575365,4.374898631257537
+Movie,http://schema.org/Movie,http://schema.org/actor,Movie,4585940,745033,0.16246025896544655,16.246025896544655
+Movie,http://schema.org/Movie,http://schema.org/actors,Movie,4585940,174100,0.03796386346092622,3.796386346092622
+Movie,http://schema.org/Movie,http://schema.org/countryOfOrigin,Movie,4585940,214800,0.04683881603335412,4.683881603335412
+Movie,http://schema.org/Movie,http://schema.org/director,Movie,4585940,2476644,0.5400515488645731,54.005154886457305
+Movie,http://schema.org/Movie,http://schema.org/directors,Movie,4585940,16173,0.0035266488440755875,0.3526648844075587
+Movie,http://schema.org/Movie,http://schema.org/duration,Movie,4585940,661710,0.14429102866587876,14.429102866587876
+Movie,http://schema.org/Movie,http://schema.org/musicBy,Movie,4585940,57621,0.01256470865296973,1.256470865296973
+Movie,http://schema.org/Movie,http://schema.org/productionCompany,Movie,4585940,88355,0.019266497163067987,1.9266497163067986
+Movie,http://schema.org/Movie,http://schema.org/subtitleLanguage,Movie,4585940,8554,0.0018652664448291954,0.18652664448291953
+Movie,http://schema.org/Movie,http://schema.org/titleEIDR,Movie,4585940,1232,0.0002686472130032229,0.026864721300322292
+Movie,http://schema.org/Movie,http://schema.org/trailer,Movie,4585940,108946,0.023756525379747664,2.3756525379747666
+Organization,http://schema.org/Organization,http://schema.org/actionableFeedbackPolicy,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,84,6.385416924015439e-06,0.0006385416924015438
+Organization,http://schema.org/Organization,http://schema.org/address,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,8693345,0.6608408605869642,66.08408605869643
+Organization,http://schema.org/Organization,http://schema.org/aggregateRating,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,2832945,0.2153516065214871,21.53516065214871
+Organization,http://schema.org/Organization,http://schema.org/alumni,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,3437,0.0002612699758076317,0.02612699758076317
+Organization,http://schema.org/Organization,http://schema.org/areaServed,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,30965,0.0023538623220492627,0.23538623220492627
+Organization,http://schema.org/Organization,http://schema.org/award,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,22323,0.001696924547557103,0.1696924547557103
+Organization,http://schema.org/Organization,http://schema.org/awards,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,4618,0.00035104589708456307,0.035104589708456306
+Organization,http://schema.org/Organization,http://schema.org/brand,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,99029,0.0075278744353372016,0.7527874435337202
+Organization,http://schema.org/Organization,http://schema.org/contactPoint,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,170284,0.012944456374869583,1.2944456374869584
+Organization,http://schema.org/Organization,http://schema.org/contactPoints,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,19,1.444320494717778e-06,0.0001444320494717778
+Organization,http://schema.org/Organization,http://schema.org/correctionsPolicy,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,258,1.961235198090456e-05,0.001961235198090456
+Organization,http://schema.org/Organization,http://schema.org/department,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,51706,0.003930528184204075,0.39305281842040746
+Organization,http://schema.org/Organization,http://schema.org/dissolutionDate,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,1,7.601686814304094e-08,7.6016868143040935e-06
+Organization,http://schema.org/Organization,http://schema.org/diversityPolicy,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,77891,0.005921029876529602,0.5921029876529602
+Organization,http://schema.org/Organization,http://schema.org/diversityStaffingReport,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,26,1.9764385717190646e-06,0.00019764385717190646
+Organization,http://schema.org/Organization,http://schema.org/duns,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,942,7.160788979074456e-05,0.0071607889790744565
+Organization,http://schema.org/Organization,http://schema.org/email,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,552260,0.041981075600675787,4.198107560067578
+Organization,http://schema.org/Organization,http://schema.org/employee,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,1499,0.00011394928534641837,0.011394928534641836
+Organization,http://schema.org/Organization,http://schema.org/employees,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,1397,0.0001061955647958282,0.01061955647958282
+Organization,http://schema.org/Organization,http://schema.org/ethicsPolicy,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,28,2.1284723080051465e-06,0.00021284723080051466
+Organization,http://schema.org/Organization,http://schema.org/event,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,790,6.0053325833002346e-05,0.006005332583300235
+Organization,http://schema.org/Organization,http://schema.org/events,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,7104,0.0005400238312881628,0.05400238312881628
+Organization,http://schema.org/Organization,http://schema.org/faxNumber,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,92857,0.007058698325158353,0.7058698325158352
+Organization,http://schema.org/Organization,http://schema.org/founder,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,301959,0.0229539774876045,2.29539774876045
+Organization,http://schema.org/Organization,http://schema.org/founders,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,105,7.981771155019299e-06,0.0007981771155019299
+Organization,http://schema.org/Organization,http://schema.org/foundingDate,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,578254,0.043957058071185995,4.395705807118599
+Organization,http://schema.org/Organization,http://schema.org/foundingLocation,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,298678,0.022704566143227183,2.2704566143227183
+Organization,http://schema.org/Organization,http://schema.org/funder,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,5,3.8008434071520473e-07,3.8008434071520474e-05
+Organization,http://schema.org/Organization,http://schema.org/funding,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,13,9.882192858595323e-07,9.882192858595323e-05
+Organization,http://schema.org/Organization,http://schema.org/globalLocationNumber,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,9,6.841518132873685e-07,6.841518132873684e-05
+Organization,http://schema.org/Organization,http://schema.org/hasCredential,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,4184,0.0003180545763104833,0.03180545763104833
+Organization,http://schema.org/Organization,http://schema.org/hasMerchantReturnPolicy,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,0,0.0,0.0
+Organization,http://schema.org/Organization,http://schema.org/hasOfferCatalog,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,3708,0.0002818705470743958,0.028187054707439582
+Organization,http://schema.org/Organization,http://schema.org/hasPOS,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,83,6.309400055872398e-06,0.0006309400055872398
+Organization,http://schema.org/Organization,http://schema.org/interactionStatistic,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,2342,0.0001780315051910019,0.01780315051910019
+Organization,http://schema.org/Organization,http://schema.org/isicV4,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,2644,0.00020098859937020023,0.020098859937020024
+Organization,http://schema.org/Organization,http://schema.org/iso6523Code,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,15,1.140253022145614e-06,0.00011402530221456141
+Organization,http://schema.org/Organization,http://schema.org/keywords,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,9589,0.0007289257486236195,0.07289257486236195
+Organization,http://schema.org/Organization,http://schema.org/knowsAbout,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,8090,0.0006149764632772013,0.061497646327720125
+Organization,http://schema.org/Organization,http://schema.org/knowsLanguage,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,7975,0.0006062345234407516,0.06062345234407516
+Organization,http://schema.org/Organization,http://schema.org/legalName,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,90012,0.0068424303352914015,0.6842430335291402
+Organization,http://schema.org/Organization,http://schema.org/leiCode,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,15,1.140253022145614e-06,0.00011402530221456141
+Organization,http://schema.org/Organization,http://schema.org/location,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,276478,0.021016991670451672,2.101699167045167
+Organization,http://schema.org/Organization,http://schema.org/logo,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,1277961,0.09714659282894875,9.714659282894875
+Organization,http://schema.org/Organization,http://schema.org/makesOffer,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,109671,0.008336845946115444,0.8336845946115443
+Organization,http://schema.org/Organization,http://schema.org/member,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,1873,0.00014237959403191568,0.014237959403191568
+Organization,http://schema.org/Organization,http://schema.org/memberOf,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,3422,0.0002601297227854861,0.02601297227854861
+Organization,http://schema.org/Organization,http://schema.org/members,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,155,1.1782614562171345e-05,0.0011782614562171345
+Organization,http://schema.org/Organization,http://schema.org/naics,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,5709,0.0004339803002286207,0.04339803002286207
+Organization,http://schema.org/Organization,http://schema.org/nonprofitStatus,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,1239,9.418489962922773e-05,0.009418489962922773
+Organization,http://schema.org/Organization,http://schema.org/numberOfEmployees,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,1872,0.00014230357716377265,0.014230357716377266
+Organization,http://schema.org/Organization,http://schema.org/ownershipFundingInfo,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,27,2.0524554398621055e-06,0.00020524554398621055
+Organization,http://schema.org/Organization,http://schema.org/owns,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,167,1.2694816979887837e-05,0.0012694816979887838
+Organization,http://schema.org/Organization,http://schema.org/parentOrganization,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,42415,0.0032242554622870815,0.32242554622870817
+Organization,http://schema.org/Organization,http://schema.org/publishingPrinciples,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,32,2.43253978057731e-06,0.000243253978057731
+Organization,http://schema.org/Organization,http://schema.org/review,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,423988,0.03223023989023164,3.223023989023164
+Organization,http://schema.org/Organization,http://schema.org/reviews,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,8154,0.0006198415428383559,0.06198415428383559
+Organization,http://schema.org/Organization,http://schema.org/seeks,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,21,1.5963542310038597e-06,0.00015963542310038596
+Organization,http://schema.org/Organization,http://schema.org/serviceArea,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,120,9.122024177164912e-06,0.0009122024177164913
+Organization,http://schema.org/Organization,http://schema.org/slogan,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,18388,0.0013977981714142368,0.13977981714142368
+Organization,http://schema.org/Organization,http://schema.org/sponsor,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,82,6.233383187729357e-06,0.0006233383187729356
+Organization,http://schema.org/Organization,http://schema.org/subOrganization,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,3019,0.0002294949249238406,0.02294949249238406
+Organization,http://schema.org/Organization,http://schema.org/taxID,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,9341,0.0007100735653241454,0.07100735653241455
+Organization,http://schema.org/Organization,http://schema.org/telephone,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,5777273,0.43917019986735056,43.917019986735056
+Organization,http://schema.org/Organization,http://schema.org/unnamedSourcesPolicy,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,231,1.7559896541042458e-05,0.0017559896541042457
+Organization,http://schema.org/Organization,http://schema.org/vatID,"Hotel, CollegeOrUniversity, Hospital, Restaurant",13154975,6148,0.0004673517053434157,0.04673517053434157
+Place,http://schema.org/Place,http://schema.org/additionalProperty,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,8212,0.00014951927967539385,0.014951927967539386
+Place,http://schema.org/Place,http://schema.org/address,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,8974431,0.16340117615885588,16.34011761588559
+Place,http://schema.org/Place,http://schema.org/aggregateRating,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,2835309,0.05162364336789592,5.162364336789592
+Place,http://schema.org/Place,http://schema.org/amenityFeature,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,904824,0.016474504714199777,1.6474504714199776
+Place,http://schema.org/Place,http://schema.org/branchCode,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,9506,0.0001730796727465044,0.01730796727465044
+Place,http://schema.org/Place,http://schema.org/containedIn,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,117445,0.002138369678699054,0.21383696786990541
+Place,http://schema.org/Place,http://schema.org/containedInPlace,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,51900,0.0009449647607346495,0.09449647607346495
+Place,http://schema.org/Place,http://schema.org/containsPlace,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,31945,0.0005816358243096026,0.05816358243096026
+Place,http://schema.org/Place,http://schema.org/event,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,2330,4.242327345880026e-05,0.004242327345880026
+Place,http://schema.org/Place,http://schema.org/events,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,7109,0.00012943650258309485,0.012943650258309486
+Place,http://schema.org/Place,http://schema.org/faxNumber,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,98888,0.0018004947063492874,0.18004947063492874
+Place,http://schema.org/Place,http://schema.org/geo,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,4261556,0.07759191225235665,7.759191225235665
+Place,http://schema.org/Place,http://schema.org/geoContains,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,16,2.913186160260962e-07,2.9131861602609618e-05
+Place,http://schema.org/Place,http://schema.org/geoCoveredBy,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoCovers,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoCrosses,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoDisjoint,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoEquals,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoIntersects,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoOverlaps,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoTouches,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/geoWithin,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1,1.820741350163101e-08,1.8207413501631011e-06
+Place,http://schema.org/Place,http://schema.org/globalLocationNumber,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,8082,0.00014715231592018184,0.014715231592018183
+Place,http://schema.org/Place,http://schema.org/hasDriveThroughService,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,8088,0.0001472615604011916,0.01472615604011916
+Place,http://schema.org/Place,http://schema.org/hasMap,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,344622,0.006274675255759082,0.6274675255759082
+Place,http://schema.org/Place,http://schema.org/isAccessibleForFree,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,9426,0.0001716230796663739,0.01716230796663739
+Place,http://schema.org/Place,http://schema.org/isicV4,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,3494,6.361670277469876e-05,0.006361670277469876
+Place,http://schema.org/Place,http://schema.org/keywords,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,10445,0.00019017643402453592,0.019017643402453592
+Place,http://schema.org/Place,http://schema.org/latitude,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,250140,0.004554402413297981,0.4554402413297981
+Place,http://schema.org/Place,http://schema.org/logo,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1283979,0.023377936580410683,2.3377936580410683
+Place,http://schema.org/Place,http://schema.org/longitude,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,250228,0.004556004665686125,0.45560046656861247
+Place,http://schema.org/Place,http://schema.org/map,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,20017,0.00036445779606214795,0.0364457796062148
+Place,http://schema.org/Place,http://schema.org/maps,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1528,2.7820927830492183e-05,0.0027820927830492182
+Place,http://schema.org/Place,http://schema.org/maximumAttendeeCapacity,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,7509,0.00013671946798374726,0.013671946798374726
+Place,http://schema.org/Place,http://schema.org/openingHoursSpecification,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,146619,0.0026695527601956373,0.2669552760195637
+Place,http://schema.org/Place,http://schema.org/photo,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,1543150,0.028096770145041895,2.8096770145041896
+Place,http://schema.org/Place,http://schema.org/photos,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,10908,0.00019860646647579106,0.019860646647579108
+Place,http://schema.org/Place,http://schema.org/publicAccess,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,11176,0.00020348605329422817,0.020348605329422818
+Place,http://schema.org/Place,http://schema.org/review,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,424728,0.007733198321720736,0.7733198321720736
+Place,http://schema.org/Place,http://schema.org/reviews,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,8283,0.00015081200603400967,0.015081200603400968
+Place,http://schema.org/Place,http://schema.org/slogan,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,20159,0.00036704324877937953,0.036704324877937955
+Place,http://schema.org/Place,http://schema.org/smokingAllowed,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,16937,0.0003083789624771244,0.03083789624771244
+Place,http://schema.org/Place,http://schema.org/specialOpeningHoursSpecification,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,830,1.5112153206353739e-05,0.001511215320635374
+Place,http://schema.org/Place,http://schema.org/telephone,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,5842993,0.10638578963813548,10.638578963813549
+Place,http://schema.org/Place,http://schema.org/tourBookingPage,"Airport, Hotel, City, CollegeOrUniversity, Country, Hospital, Restaurant",54922683,587,1.0687751725457404e-05,0.0010687751725457404
+SportsEvent,http://schema.org/SportsEvent,http://schema.org/awayTeam,SportsEvent,5965721,1468721,0.24619337712910142,24.61933771291014
+SportsEvent,http://schema.org/SportsEvent,http://schema.org/competitor,SportsEvent,5965721,1877882,0.3147787166044138,31.47787166044138
+SportsEvent,http://schema.org/SportsEvent,http://schema.org/homeTeam,SportsEvent,5965721,1488877,0.24957201317326103,24.957201317326103
+SportsEvent,http://schema.org/SportsEvent,http://schema.org/sport,SportsEvent,5965721,640377,0.1073427671190121,10.73427671190121
+Thing,http://schema.org/Thing,http://schema.org/additionalType,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,484311,0.006294596734570475,0.6294596734570476
+Thing,http://schema.org/Thing,http://schema.org/alternateName,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,1237986,0.01609012108550903,1.6090121085509028
+Thing,http://schema.org/Thing,http://schema.org/description,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,9440916,0.12270371522627846,12.270371522627846
+Thing,http://schema.org/Thing,http://schema.org/disambiguatingDescription,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,6958,9.043322179166149e-05,0.009043322179166148
+Thing,http://schema.org/Thing,http://schema.org/identifier,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,192577,0.0025029259202317897,0.250292592023179
+Thing,http://schema.org/Thing,http://schema.org/image,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,17763463,0.2308719731628302,23.08719731628302
+Thing,http://schema.org/Thing,http://schema.org/mainEntityOfPage,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,662089,0.008605179848062569,0.860517984806257
+Thing,http://schema.org/Thing,http://schema.org/name,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,71392461,0.9278887984859935,92.78887984859935
+Thing,http://schema.org/Thing,http://schema.org/potentialAction,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,883470,0.011482471752842652,1.1482471752842651
+Thing,http://schema.org/Thing,http://schema.org/sameAs,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,1586221,0.02061613617470409,2.0616136174704094
+Thing,http://schema.org/Thing,http://schema.org/subjectOf,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,9149,0.00011890967895543416,0.011890967895543416
+Thing,http://schema.org/Thing,http://schema.org/url,"Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie",76940751,19314263,0.2510277421128889,25.102774211288892

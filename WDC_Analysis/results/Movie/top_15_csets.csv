@@ -1,0 +1,16 @@
+C-Set,Count,Total entities,Percentage
+"contentLocation, dateCreated, director, headline, image, url",488879,4585940,10.660388055665797
+"aggregateRating, dateCreated, description, director, image, name, potentialAction, url",287769,4585940,6.27502758431205
+"dateCreated, image, name, position, url",164574,4585940,3.588664483181202
+"name, url",160762,4585940,3.505540848768191
+"aggregateRating, dateCreated, dateModified, datePublished, director, image, name, url",122565,4585940,2.6726254595568197
+"headline, image, url",117704,4585940,2.566627561634038
+"aggregateRating, image, name, url",107821,4585940,2.351121035164001
+"image, name, url",101897,4585940,2.221943592807581
+"aggregateRating, dateCreated, director, image, name, url",85259,4585940,1.8591390205715728
+"dateCreated, director, image, name, url",56715,4585940,1.236714828366703
+"dateCreated, image, name, url",55158,4585940,1.2027632284766046
+"dateCreated, director, genre, image, name",53718,4585940,1.1713629048788252
+,50486,4585940,1.1008866230260317
+"aggregateRating, dateCreated, image, name, position, url",44154,4585940,0.9628124223169076
+"director, name",41076,4585940,0.8956942306266545

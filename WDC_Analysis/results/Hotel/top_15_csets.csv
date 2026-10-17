@@ -1,0 +1,16 @@
+C-Set,Count,Total entities,Percentage
+"address, image, name, telephone",472690,5880560,8.03818003727536
+"address, aggregateRating, description, image, name, priceRange, starRating, telephone, url",438129,5880560,7.450463901397146
+"address, geo, image, name, photo, starRating, telephone, url",308408,5880560,5.244534534126002
+"address, name, url",222856,5880560,3.7897071027249103
+"address, description, image, name, priceRange, starRating, telephone",212232,5880560,3.6090440366223615
+"address, aggregateRating, alternateName, amenityFeature, description, image, name, photo, priceRange, starRating, telephone, url",206403,5880560,3.5099208238671147
+"address, image, name, url",189997,5880560,3.2309337886187706
+"address, addressLocality, description, name, photo, url",176081,5880560,2.994289659488212
+"address, aggregateRating, alternateName, amenityFeature, image, name, photo, priceRange, starRating, telephone, url",141461,5880560,2.4055702178023863
+"addressLocality, description, name",86998,5880560,1.47941692627913
+"address, image, latitude, longitude, name, starRating, telephone, url",85721,5880560,1.4577013073584828
+"address, addressLocality, description, name, url",81323,5880560,1.3829125117335763
+"address, image, name",73551,5880560,1.2507482280599125
+"address, addressLocality, name, url",71294,5880560,1.212367529623029
+"address, aggregateRating, amenityFeature, image, name, photo, priceRange, starRating, telephone, url",71044,5880560,1.2081162338280709

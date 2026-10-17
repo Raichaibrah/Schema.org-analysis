@@ -1,0 +1,1451 @@
+C-Set,Count,Total entities,Percentage
+"location, name, startDate",1108798,5965721,18.586152453324587
+"competitor, location, startDate, url",931878,5965721,15.620542764235873
+"location, startDate, url",348572,5965721,5.842914879861127
+"Organization, awayTeam, description, eventStatus, homeTeam, location, name, startDate, url",248747,5965721,4.169604981526961
+"competitor, description, endDate, location, name, sport, startDate, url",233795,5965721,3.918973079699838
+"competitor, description, endDate, eventStatus, location, name, sport, startDate, url",163990,5965721,2.748871427275932
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, startDate",151802,5965721,2.5445708909283558
+"competitor, location, name, startDate, url",143492,5965721,2.4052750706913715
+"endDate, location, name, offers, performer, startDate, url",143289,5965721,2.401872296743344
+"awayTeam, description, homeTeam, location, name, startDate",133084,5965721,2.2308116655136905
+"location, name, startDate, url",132676,5965721,2.223972592751153
+"endDate, location, name, startDate, url",88880,5965721,1.489845066505792
+"awayTeam, description, homeTeam, location, name, startDate, url",86589,5965721,1.4514423319494827
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, startDate, url",76268,5965721,1.2784372584638135
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, startDate, superEvent, url",75436,5965721,1.2644909140068736
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate",66182,5965721,1.1093713567899002
+"competitor, startDate, url",62487,5965721,1.0474341659625046
+"competitor, name, startDate, url",61315,5965721,1.02778859420345
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, startDate, url",57076,5965721,0.9567326396926707
+"competitor, description, endDate, location, name, startDate, url",46317,5965721,0.7763856204472184
+"URL, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, startDate",44184,5965721,0.7406313503430684
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, startDate",37399,5965721,0.6268982407993937
+"Organization, awayTeam, description, endDate, eventStatus, homeTeam, location, name, startDate, url",35234,5965721,0.5906075728315152
+url,35060,5965721,0.5876909094474918
+"awayTeam, homeTeam, location, name, startDate",30796,5965721,0.5162158941056747
+"description, location, name, startDate, url",30049,5965721,0.5036943564742635
+"awayTeam, description, endDate, eventAttendanceMode, homeTeam, image, location, name, organizer, startDate, url",29274,5965721,0.4907034707120899
+"competitor, location, startDate",28074,5965721,0.4705885508222728
+"awayTeam, homeTeam, location, name, sport, startDate, url",27709,5965721,0.4644702626891201
+"startDate, url",25118,5965721,0.42103879816035644
+"awayTeam, homeTeam, location, name",25060,5965721,0.4200665770323487
+"endDate, image, location, name, startDate, url",24478,5965721,0.41031084088578734
+"image, location, name, startDate, url",24212,5965721,0.4058520336435445
+"Organization, awayTeam, description, eventStatus, homeTeam, location, logo, name, startDate, url",23556,5965721,0.3948558774371111
+"name, startDate, url",23134,5965721,0.3877821306091921
+"location, startDate",22333,5965721,0.3743554215827391
+"awayteam, description, endDate, hometeam, location, name, sport, startDate, url",21221,5965721,0.3557155958181752
+"description, endDate, homeTeam, location, name, sport, startDate, url",20101,5965721,0.33694167058767915
+"awayTeam, description, endDate, homeTeam, location, name, startDate, url",19836,5965721,0.33249962577867787
+"endDate, location, name, offers, startDate",18745,5965721,0.31421181111218577
+"awayTeam, endDate, homeTeam, location, name, startDate",18742,5965721,0.31416152381246126
+startDate,18638,5965721,0.3124182307553437
+"competitor, location, name, startDate",18603,5965721,0.31183154559189075
+"awayTeam, description, eventStatus, homeTeam, location, name, startDate, url",18427,5965721,0.3088813573413842
+"competitor, eventStatus, startDate",18072,5965721,0.30293069354064667
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, startDate, url",17785,5965721,0.298119875200332
+,17132,5965721,0.2871740062936232
+"description, endDate, image, location, name, startDate, url",17096,5965721,0.28657055869692866
+"eventStatus, location, name, performer, startDate",16449,5965721,0.2757252643896689
+"awayTeam, description, eventStatus, homeTeam, location, name, sport, startDate",16145,5965721,0.2706294846842486
+"awayTeam, description, endDate, homeTeam, image, location, name, performer, startDate, url",16142,5965721,0.270579197384524
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, url",15565,5965721,0.26090727340417025
+"awayTeam, description, endDate, eventStatus, homeTeam, location, name, startDate, url",15177,5965721,0.2544034493064627
+"competitor, name, startDate",15135,5965721,0.2536994271103191
+"awayTeam, description, homeTeam, image, location, name, performer, startDate, url",14970,5965721,0.2509336256254692
+"awayTeam, description, endDate, homeTeam, image, location, name, offers, performer, startDate",14873,5965721,0.24930766960104236
+"awayTeam, description, endDate, homeTeam, image, location, name, offers, performer, startDate, url",14813,5965721,0.2483019236065515
+"endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, url",14502,5965721,0.24308880686844053
+"awayTeam, description, endDate, eventStatus, homeTeam, image, location, name, offers, performer, startDate, url",14393,5965721,0.24126170164511548
+"description, endDate, eventStatus, location, name, startDate, url",14387,5965721,0.24116112704566642
+"endDate, image, location, name, organizer, startDate, url",14079,5965721,0.23599829760728
+"competitor, description, location, name, organizer, startDate",13997,5965721,0.2346237780814758
+"description, endDate, location, name, startDate",13504,5965721,0.22635989849340926
+"Organization, awayTeam, description, endDate, eventStatus, homeTeam, location, logo, name, startDate, url",12982,5965721,0.2176099083413388
+"awayTeam, eventStatus, homeTeam, location, name, startDate, url",11856,5965721,0.1987354085113937
+"name, startDate",10455,5965721,0.17525123954003213
+"awayTeam, description, eventAttendanceMode, homeTeam, location, name, sport, startDate, url",10283,5965721,0.17236810102249167
+"location, name, sport, startDate",10245,5965721,0.1717311285593141
+"endDate, image, name, startDate, url",9438,5965721,0.15820384493341208
+"description, name, performer, startDate",9288,5965721,0.15568947994718493
+"awayTeam, description, homeTeam, name, startDate",8561,5965721,0.14350319098060402
+"awayTeam, doorTime, homeTeam, location, organizer",8310,5965721,0.13929582023698395
+"awayTeam, endDate, homeTeam, location, mainEntityOfPage, name, sport, startDate, superEvent, url",8061,5965721,0.13512197435984688
+"awayTeam, description, endDate, eventAttendanceMode, homeTeam, image, location, name, sport, startDate",7757,5965721,0.1300261946544265
+"description, endDate, image, location, name, organizer, startDate, url",7571,5965721,0.12690838207150484
+"address, description, isLiveBroadcast, location, name, startDate",7520,5965721,0.12605349797618762
+"awayTeam, description, eventStatus, homeTeam, location, logo, name, startDate, url",7227,5965721,0.12114210503642393
+"description, endDate, image, location, name, performer, startDate, url",7122,5965721,0.11938204954606492
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performer, startDate, url",7058,5965721,0.118309253818608
+"competitor, description, endDate, location, name, startDate",7036,5965721,0.11794048028729469
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate",7014,5965721,0.11757170675598139
+"awayTeam, competitor, description, endDate, eventStatus, homeTeam, image, location, name, offers, performer, sport, startDate, url",7005,5965721,0.11742084485680776
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performer, startDate, url",6986,5965721,0.11710235862521898
+"awayTeam, description, eventStatus, homeTeam, image, location, name, offers, startDate, url",6912,5965721,0.11586193856534693
+"awayTeam, description, homeTeam, image, location, name, startDate, url",6790,5965721,0.11381692170988218
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, startDate, url",6727,5965721,0.11276088841566678
+"description, endDate, image, location, name, offers, startDate, url",6339,5965721,0.10625706431795921
+"image, location, name, organizer, startDate, url",6303,5965721,0.1056536167212647
+"awayTeam, location, name, startDate, url",6117,5965721,0.10253580413834304
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performer, startDate, url",6100,5965721,0.1022508427732373
+"awayTeam, homeTeam, location, name, organizer, sport, startDate, url",5902,5965721,0.09893188099141746
+"description, endDate, location, name, startDate, url",5782,5965721,0.09692038900243574
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, startDate, url",5691,5965721,0.09539500757745795
+"awayteam, description, hometeam, location, name, sport, startDate, url",5271,5965721,0.08835478561602193
+"description, endDate, eventAttendanceMode, eventStatus, identifier, image, location, name, startDate, url",5259,5965721,0.08815363641712377
+"awayTeam, description, endDate, homeTeam, image, location, name, startDate, url",5230,5965721,0.08766752585311985
+"competitor, description, location, name, startDate, url",5159,5965721,0.08647739309297232
+"description, endDate, image, location, name, offers, performer, startDate, url",5137,5965721,0.08610861956165901
+"additionalType, awayTeam, description, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, sport, startDate, url",4961,5965721,0.0831584313111525
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, sport, startDate",4944,5965721,0.08287346994604676
+"endDate, location, name, organizer, startDate, superEvent, url",4933,5965721,0.0826890831803901
+"endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, performer, startDate, url",4783,5965721,0.08017471819416296
+"awayTeam, homeTeam, location, name, startDate, url",4758,5965721,0.0797556573631251
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, sport, startDate",4746,5965721,0.07955450816422693
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, startDate, url",4732,5965721,0.07931983409884573
+"description, endDate, eventStatus, image, location, name, offers, startDate, url",4646,5965721,0.0778782648400755
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, startDate, url",4550,5965721,0.07626907124889012
+"competitor, location, url",4429,5965721,0.07424081682666689
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, startDate, url",4288,5965721,0.07187731373961337
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, sport, startDate, url",4257,5965721,0.07135767830912643
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, startDate, url",3980,5965721,0.06671448430122696
+"endDate, image, location, name, startDate",3938,5965721,0.06601046210508336
+"awayTeam, description, homeTeam, image, location, name, startDate",3911,5965721,0.06555787640756247
+"competitor, description, endDate, eventStatus, location, name, sport, startDate",3813,5965721,0.06391515794989407
+"location, name, performer, startDate",3793,5965721,0.06357990928506378
+"awayTeam, competitor, description, endDate, homeTeam, name, startDate, url",3489,5965721,0.05848412957964343
+"competitor, description, image, location, name, startDate",3461,5965721,0.05801478144888103
+"awayTeam, eventStatus, homeTeam, location, name, organizer, startDate",3412,5965721,0.05719342222004683
+"description, image, location, name, organizer, startDate, url",3331,5965721,0.055835665127484176
+"awayTeam, description, eventAttendanceMode, homeTeam, location, mainEntityOfPage, name, organizer, startDate",3234,5965721,0.05420970910305728
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, sport, startDate",3227,5965721,0.05409237207036668
+"awayTeam, description, endDate, eventStatus, homeTeam, image, location, name, performer, startDate, url",3142,5965721,0.05266756524483797
+"URL, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, startDate",3038,5965721,0.05092427218772047
+"competitor, startDate",3029,5965721,0.05077341028854685
+"awayTeam, homeTeam, name, startDate",3018,5965721,0.05058902352289019
+"awayTeam, despanion, homeTeam, image, location, name, performer, startDate",2983,5965721,0.05000233835943719
+"description, doorTime, eventAttendanceMode, eventStatus, image, location, name, offers, performer, startDate, url",2925,5965721,0.04903011723142937
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, startDate, url",2880,5965721,0.04827580773556121
+"awayTeam, description, endDate, eventStatus, homeTeam, location, name, organizer, sport, startDate",2876,5965721,0.04820875800259516
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, identifier, location, name, performer, startDate, url",2859,5965721,0.04792379663748941
+"about, description, location, logo, name, startDate, url",2858,5965721,0.047907034204247904
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, sport, startDate, url",2830,5965721,0.0474376860734855
+"awayTeam, description, homeTeam, location, name, organizer, startDate",2810,5965721,0.04710243740865522
+"competitor, description, location, name, startDate",2805,5965721,0.04701862524244765
+"awayTeam, description, eventStatus, homeTeam, location, name, sport, startDate, url",2701,5965721,0.045275332185330155
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, performer, startDate, url",2698,5965721,0.045225044885605616
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, startDate, url",2669,5965721,0.0447389343216017
+"endDate, location, mainEntityOfPage, name, sport, startDate, url",2615,5965721,0.043833762926559924
+"awayTeam, description, homeTeam, location, name, organizer, startDate, url",2590,5965721,0.04341470209552206
+"eventStatus, name, performer, startDate",2557,5965721,0.042861541798552096
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, sport, startDate, url",2531,5965721,0.042425718534272724
+"awayTeam, description, homeTeam, location, name, sport, startDate, url",2495,5965721,0.041822270937578204
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, performer, startDate, url",2490,5965721,0.04173845877137063
+"description, endDate, image, location, name, review, startDate",2480,5965721,0.0415708344389555
+"awayTeam, description, endDate, homeTeam, location, mainEntityOfPage, name, startDate",2471,5965721,0.041419972539781864
+"Description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, startDate, url",2464,5965721,0.04130263550709126
+"awayTeam, endDate, homeTeam, location, name",2449,5965721,0.04105119900846855
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate",2411,5965721,0.040414226545291004
+"location, name, offers, startDate",2392,5965721,0.04009574031370223
+"location, name, offers, startDate, url",2365,5965721,0.03964315461618135
+"endDate, eventAttendanceMode, location, name, performer, startDate, url",2363,5965721,0.03960962974969832
+"about, awayteam, description, endDate, eventAttendanceMode, eventStatus, hometeam, image, location, name, offers, organizer, performer, startDate, url",2359,5965721,0.03954258001673226
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, url",2355,5965721,0.03947553028376621
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performer, sport, startDate, url",2334,5965721,0.03912351918569441
+"endDate, location, name, offers, organizer, startDate, superEvent, url",2303,5965721,0.03860388375520746
+"awayTeam, description, endDate, homeTeam, image, location, name, offers, startDate, url",2275,5965721,0.03813453562444506
+"\u0645\u0648\u0642\u0639, awayTeam, homeTeam, name, startDate",2268,5965721,0.03801719859175446
+"endDate, location, name, startDate",2237,5965721,0.03749756316126751
+"awayTeam, competitor, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, sport, startDate, url",2232,5965721,0.03741375099505994
+"description, image, location, name, startDate, url",2148,5965721,0.03600570660277274
+"description, endDate, image, location, name, sport, startDate",2139,5965721,0.03585484470359911
+"awayTeam, description, endDate, homeTeam, image, location, name, review, startDate, url",2137,5965721,0.03582131983711608
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, sport, startDate",2065,5965721,0.034614424643727056
+"awayTeam, eventStatus, homeTeam, image, location, name, organizer, startDate, url",2055,5965721,0.034446800311311906
+"eventStatus, location, name, startDate",2042,5965721,0.034228888679172224
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, startDate",2033,5965721,0.0340780267799986
+"description, eventAttendanceMode, location, name, sport, startDate",1999,5965721,0.03350810404978711
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, startDate",1937,5965721,0.032468833188813224
+"awayTeam, competitor, description, eventStatus, homeTeam, location, name, startDate, url",1925,5965721,0.03226768398991505
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, sport, startDate, url",1917,5965721,0.03213358452398293
+"awayTeam, endDate, homeTeam, location, name, offers, startDate, url",1898,5965721,0.031815098292394164
+"awayTeam, competitor, homeTeam, location, name, startDate",1865,5965721,0.03126193799542419
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, startDate",1755,5965721,0.029418070338857617
+"awayTeam, competitor, description, endDate, homeTeam, location, name, startDate, url",1741,5965721,0.029183396273476415
+"audience, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate, url",1727,5965721,0.028948722208095214
+"alternateName, description, endDate, eventAttendanceMode, eventStatus, identifier, image, location, name, startDate, url",1676,5965721,0.028093838112777984
+"awayTeam, description, endDate, eventStatus, homeTeam, image, location, name, performer, startDate",1674,5965721,0.028060313246294957
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performers, startDate, url",1672,5965721,0.02802678837981193
+"EndDate, Name, StartDate, location",1658,5965721,0.027792114314430728
+"awayTeam, homeTeam, location, name, sport, startDate",1644,5965721,0.02755744024904953
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, startDate",1642,5965721,0.0275239153825665
+name,1611,5965721,0.027004279952079557
+"endDate, event, name",1603,5965721,0.026870180486147442
+"EventAttendanceMode, EventStatus, description, endDate, location, name, performer, startDate",1602,5965721,0.026853418052905927
+"awayTeam, doorTime, homeTeam, location, name, sport, startDate",1597,5965721,0.026769605886698356
+"endDate, image, location, name, offers, startDate, url",1587,5965721,0.026601981554283213
+"awayTeam, eventAttendanceMode, homeTeam, location, name, organizer, startDate, url",1552,5965721,0.026015296390830212
+"awayTeam, description, homeTeam, name, startDate, url",1548,5965721,0.025948246657864157
+"awayTeam, description, homeTeam, image, location, name, sport, startDate, url",1548,5965721,0.025948246657864157
+"awayTeam, description, homeTeam, location, mainEntityOfPage, name, startDate",1540,5965721,0.02581414719193204
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, startDate, url",1530,5965721,0.0256465228595169
+"description, endDate, image, location, name, offers, organizer, startDate, url",1524,5965721,0.02554594826006781
+"description, location, name, startDate",1494,5965721,0.02504307526282238
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, sport, startDate",1471,5965721,0.02465753929826755
+"location, name, offers, organizer, startDate, url",1460,5965721,0.024473152532610894
+"description, endDate, eventStatus, location, name, offers, startDate, url",1460,5965721,0.024473152532610894
+"additionalType, location, name, startDate, url",1456,5965721,0.02440610279964484
+"awayTeam, eventStatus, homeTeam, location, name, startDate",1453,5965721,0.024355815499920296
+"EventAttendanceMode, EventStatus, about, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate, url",1436,5965721,0.02407085413481455
+"location, name",1414,5965721,0.023702080603501235
+"awayTeam, description, endDate, eventStatus, homeTeam, location, name, sport, startDate, url",1407,5965721,0.023584743570810637
+"competitor, description, endDate, image, location, name, performer, startDate, url",1403,5965721,0.02351769383784458
+"competitor, description, endDate, eventAttendanceMode, image, location, name, performer, sport, startDate, url",1326,5965721,0.022226986478247977
+"competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, performer, startDate, url",1323,5965721,0.022176699178523433
+"about, audience, awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, startDate, url",1306,5965721,0.021891737813417692
+"description, doorTime, eventAttendanceMode, eventStatus, image, location, name, performer, startDate, url",1283,5965721,0.02150620184886286
+"awayTeam, description, homeTeam, image, location, name, organizer, startDate, url",1245,5965721,0.020869229385685317
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, startDate",1240,5965721,0.02078541721947775
+"awayTeam, homeTeam, image, location, name, startDate",1218,5965721,0.02041664368816443
+"about, description, image, location, name, startDate, thumbnailUrl, url",1208,5965721,0.020249019355749288
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, sport, startDate, url",1208,5965721,0.020249019355749288
+"address, broadcastOfEvent, description, isLiveBroadcast, location, name, startDate",1206,5965721,0.02021549448926626
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate, url",1201,5965721,0.02013168232305869
+"competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, offers, startDate",1190,5965721,0.01994729555740203
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, sport, startDate, url",1173,5965721,0.019662334192296287
+"image, location, name, typicalAgeRange, url",1170,5965721,0.019612046892571743
+"awayTeam, homeTeam, name",1169,5965721,0.01959528445933023
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, sport, startDate",1165,5965721,0.019528234726364172
+competitor,1157,5965721,0.01939413526043206
+"description, duration, eventAttendanceMode, eventStatus, image, name, offers, organizer, thumbnailUrl, url",1157,5965721,0.01939413526043206
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, startTime, thumbnailUrl, url",1152,5965721,0.019310323094224487
+"competitor, description, endDate, image, location, name, startDate, url",1146,5965721,0.0192097484947754
+"location, url",1128,5965721,0.018908024696428143
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performers, sport, startDate, url",1118,5965721,0.018740400364013
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, sport, startDate, url",1112,5965721,0.018639825764563914
+"awayTeam, endDate, homeTeam, location, name, startDate, url",1107,5965721,0.018556013598356343
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, startDate, url",1096,5965721,0.018371626832699686
+"competitor, image, location, name, startDate, url",1048,5965721,0.017567030037107
+"location, name, startDate, subEvent",1040,5965721,0.017432930571174884
+"Location, Name, Offers, StartDate, Url",1032,5965721,0.01729883110524277
+"awayTeam, competitor, description, homeTeam, location, name, startDate",1028,5965721,0.017231781372276714
+"awayTeam, description, endDate, eventAttendanceMode, homeTeam, image, location, name, sport, startDate, url",1023,5965721,0.01714796920606914
+"awayTeam, description, endDate, homeTeam, image, location, name, offers, sport, startDate, url",1017,5965721,0.017047394606620053
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, sport, startDate, url",1016,5965721,0.01703063217337854
+"competitor, description, endDate, eventAttendanceMode, image, location, name, startDate, url",1001,5965721,0.016779195674755824
+"description, endDate, eventStatus, image, location, name, offers, performer, startDate, url",1000,5965721,0.016762433241514312
+"awayTeam, endDate, eventAttendanceMode, homeTeam, location, name, organizer, sport, startDate, url",994,5965721,0.016661858642065226
+"breadcrumb, competitor",988,5965721,0.01656128404261614
+"Organization, description, endDate, eventStatus, homeTeam, location, name, startDate, url",983,5965721,0.016477471876408568
+"description, endDate, image, location, name, sport, startDate, url",959,5965721,0.016075173478612224
+"competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, startDate, url",958,5965721,0.01605841104537071
+"awayTeam, eventStatus, homeTeam, location, name, organizer, sport, startDate, url",947,5965721,0.015874024279714054
+"name, performers, startDate",945,5965721,0.015840499413231027
+"contributor, description, endDate, eventAttendanceMode, eventStatus, identifier, image, isAccessibleForFree, location, name, organizer, startDate, url",937,5965721,0.015706399947298912
+"awayTeam, description, endDate, homeTeam, image, location, name, startDate",885,5965721,0.014834753418740165
+"Description, EndDate, Location, Name, Organizer, StartDate",872,5965721,0.014616841786600481
+"image, location, name, startDate",871,5965721,0.014600079353358967
+"awayTeam, duration, homeTeam, location, name, sport, startDate",871,5965721,0.014600079353358967
+"location, name, organizer, startDate, url",868,5965721,0.014549792053634422
+"description, name, startDate",843,5965721,0.014130731222596565
+"Location, URL, endDate, name, startDate",833,5965721,0.013963106890181421
+"URL, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate",826,5965721,0.01384576985749082
+"endDate, location, name, performers, startDate",817,5965721,0.013694907958317192
+"description, eventAttendanceMode, eventStatus, image, location, name, startDate, url",808,5965721,0.013544046059143564
+"awayTeam, description, endDate, eventStatus, homeTeam, image, location, name, offers, performer, previousStartDate, startDate, url",806,5965721,0.013510521192660536
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, startDate, url",805,5965721,0.013493758759419019
+"EndDate, EventStatus, Location, Name, Performer, StartDate, SubEvent, SuperEvent, Url",789,5965721,0.01322555982755479
+"Description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, startDate, url",788,5965721,0.013208797394313276
+"author, dateCreated, dateModified, description, endDate, eventSchedule, identifier, image, keywords, location, name, provider, sourceOrganization, startDate",786,5965721,0.013175272527830248
+"awayTeam, description, endDate, eventStatus, homeTeam, location, logo, name, startDate, url",782,5965721,0.013108222794864193
+"awayTeam, description, endDate, homeTeam, image, location, name, offers, startDate",779,5965721,0.013057935495139648
+"description, image, location, name, startDate",773,5965721,0.012957360895690564
+"name, url",762,5965721,0.012772974130033905
+"awayTeam, description, homeTeam, image, name, organizer, startDate, url",761,5965721,0.012756211696792391
+"description, endDate, name, startDate, url",751,5965721,0.012588587364377249
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, startDate, url",737,5965721,0.012353913298996048
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, startDate",728,5965721,0.01220305139982242
+"competitor, location",727,5965721,0.012186288966580906
+"awayTeam, eventStatus, homeTeam, location, name, sport, startDate",722,5965721,0.012102476800373333
+"address, image, location, name, startDate",718,5965721,0.012035427067407276
+"awayTeam, homeTeam, image, location, name, organizer, sport, startDate",718,5965721,0.012035427067407276
+"description, eventAttendanceMode, eventStatus, identifier, image, location, name, startDate, url",718,5965721,0.012035427067407276
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, sport, startDate",705,5965721,0.011817515435267588
+"description, endDate, location, name, sport, startDate, url",699,5965721,0.011716940835818503
+"awayTeam, description, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, location, maximumAttendeeCapacity, name, organizer, sport, startDate",698,5965721,0.01170017840257699
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, sport, startDate, url",692,5965721,0.011599603803127903
+"description, endDate, eventStatus, location, name, startDate",690,5965721,0.011566078936644875
+"EventAttendanceMode, EventStatus, awayTeam, description, homeTeam, name, sport, url",687,5965721,0.011515791636920332
+"alternateName, competitor, description, endDate, eventStatus, image, location, mainEntityOfPage, name, offers, performer, potentialAction, startDate, url",680,5965721,0.011398454604229731
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate",677,5965721,0.01134816730450519
+"awayTeam, eventStatus, homeTeam, name, startDate, url",674,5965721,0.011297880004780646
+"about, aggregateRating, awayTeam, competitor, description, eventAttendanceMode, eventStatus, homeTeam, image, keywords, location, name, organizer, sport, startDate, url",671,5965721,0.011247592705056103
+"alternateName, competitor, description, endDate, eventStatus, image, location, name, offers, potentialAction, startDate, url",670,5965721,0.011230830271814589
+"address, name, startDate, url",637,5965721,0.010677669974844617
+"awayTeam, doorTime, homeTeam, location, mainEntityOfPage, name, sport, startDate",626,5965721,0.01049328320918796
+"awayTeam, description, eventAttendanceMode, homeTeam, image, location, name, organizer, startDate, url",618,5965721,0.010359183743255845
+"description, image, location, name, performer, startDate, url",614,5965721,0.010292134010289788
+"description, endDate, image, location, name, offers, performer, startDate",605,5965721,0.010141272111116158
+"eventAttendanceMode, eventStatus, name, startDate, url",605,5965721,0.010141272111116158
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, subEvent",603,5965721,0.01010774724463313
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, sport, startDate, url",603,5965721,0.01010774724463313
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, startDate, url",602,5965721,0.010090984811391614
+"description, name, startDate, url",601,5965721,0.0100742223781501
+"description, endDate, eventAttendanceMode, image, location, name, offers, performer, startDate, url",596,5965721,0.00999041021194253
+"awayTeam, description, eventStatus, homeTeam, image, location, name, organizer, startDate, url",588,5965721,0.009856310746010415
+"location, name, organizer, startDate, subEvent",583,5965721,0.009772498579802844
+"awayTeam, endDate, homeTeam, location, name, organizer, sport, startDate",580,5965721,0.0097222112800783
+"description, endDate, eventStatus, homeTeam, image, location, name, offers, performer, startDate, url",574,5965721,0.009621636680629214
+"brand, description, doorTime, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, performer, startDate, url",568,5965721,0.009521062081180129
+"description, endDate, image, location, name, startDate",561,5965721,0.009403725048489528
+"image, name",549,5965721,0.009202575849591357
+"awayTeam, description, endDate, homeTeam, location, name, startDate",547,5965721,0.009169050983108329
+"description, image, location, name, offers, organizer, startDate, url",540,5965721,0.009051713950417728
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, performer, startDate",535,5965721,0.008967901784210157
+"aggregateRating, description, endDate, image, location, name, offers, startDate, url",526,5965721,0.008817039885036529
+image,522,5965721,0.008749990152070472
+"aggregateRating, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, startDate",519,5965721,0.008699702852345928
+"aggregateRating, brand, description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, url",518,5965721,0.008682940419104414
+"competitor, description, image, location, name, offers, startDate",518,5965721,0.008682940419104414
+"awayTeam, description, endDate, homeTeam, location, name, sport, startDate, url",513,5965721,0.008599128252896842
+"description, endDate, image, location, name, organizer, performer, startDate, url",512,5965721,0.008582365819655328
+"description, disambiguatingDescription, endDate, eventAttendanceMode, image, location, name, offers, organizer, performer, startDate",507,5965721,0.008498553653447757
+"name, sport",505,5965721,0.008465028786964727
+"description, endDate, keywords, location, name, organizer, sport, startDate",502,5965721,0.008414741487240184
+"description, endDate, image, inLanguage, name, startDate",493,5965721,0.008263879588066556
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, startDate, url",488,5965721,0.008180067421858983
+"description, endDate, eventAttendanceMode, image, location, name, performer, startDate, url",464,5965721,0.00777776902406264
+"awayTeam, homeTeam, inLanguage, location, name, startDate, url",462,5965721,0.007744244157579612
+"endDate, location, name, organizer, startDate, url",459,5965721,0.007693956857855068
+"Name, awayteam, hometeam, location, startdate, url",445,5965721,0.007459282792473869
+"awayTeam, eventstatus, homeTeam, location, name, sport, startDate, url",445,5965721,0.007459282792473869
+"description, endDate, location, name, offers, startDate, url",443,5965721,0.007425757925990839
+"awayTeam, composer, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, inLanguage, location, name, offers, organizer, performer, sport, startDate, url",437,5965721,0.0073251833265417544
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, keywords, location, name, organizer, performer, sport, startDate",432,5965721,0.007241371160334183
+"description, endDate, eventAttendanceMode, image, location, name, startDate, url",432,5965721,0.007241371160334183
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, startDate, url",428,5965721,0.007174321427368126
+"description, endDate, eventStatus, location, name, organizer, performer, startDate, url",425,5965721,0.007124034127643583
+"endDate, image, location, name, offers, organizer, startDate, url",422,5965721,0.007073746827919039
+"Name, StartDate, location",422,5965721,0.007073746827919039
+"address, competitor, homeTeam, isLiveBroadcast, location, name, sport, startDate",420,5965721,0.007040221961436011
+"location, name, sport, startDate, url",420,5965721,0.007040221961436011
+"competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, startDate",411,5965721,0.0068893600622623825
+"endDate, location, name, organizer, startDate, superEvent",410,5965721,0.006872597629020868
+"competitor, description, endDate, eventStatus, location, name, organizer, startDate, url",410,5965721,0.006872597629020868
+"logo, startDate",408,5965721,0.006839072762537839
+"alternateName, contactPoint, description, endDate, location, logo, name, offers, sameAs, startDate, url",405,5965721,0.006788785462813296
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performer, sport, startDate, url",401,5965721,0.006721735729847239
+"description, endDate, location, name, startDate, text, url",400,5965721,0.006704973296605725
+"awayTeam, description, endDate, homeTeam, image, location, name, offers, review, startDate, url",397,5965721,0.006654685996881181
+"EventAttendanceMode, EventStatus, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate, url",395,5965721,0.006621161130398154
+"description, endDate, eventAttendanceMode, eventStatus, image, location, mainEntityOfPage, name, offers, organizer, performer, startDate, url",393,5965721,0.006587636263915124
+"aggregateRating, awayTeam, description, homeTeam, location, name, startDate, url",391,5965721,0.006554111397432096
+"endDate, name, performer, startDate, subEvent, superEvent",385,5965721,0.00645353679798301
+"description, location, name, performer, startDate",385,5965721,0.00645353679798301
+"description, name, performer",374,5965721,0.006269150032326352
+"awayTeam, description, duration, homeTeam, name, startDate, url",374,5965721,0.006269150032326352
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, startDate, url",373,5965721,0.006252387599084838
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, sport, startDate",368,5965721,0.006168575432877267
+"alternateName, enddate, image, location, name, startdate",368,5965721,0.006168575432877267
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sport, startDate, url",367,5965721,0.006151812999635752
+"description, location, name, offers, startDate, url",363,5965721,0.006084763266669695
+"about, additionalProperty, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, keywords, location, name, organizer, performers, sport, startDate, url",352,5965721,0.005900376501013037
+"Organization, description, eventStatus, homeTeam, location, name, startDate, url",352,5965721,0.005900376501013037
+"competitor, description, endDate, eventStatus, location, name, organizer, startDate, subEvent, url",352,5965721,0.005900376501013037
+"awayTeam, competitor, endDate, homeTeam, location, name, startDate, url",351,5965721,0.005883614067771523
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, performer, startDate, url",351,5965721,0.005883614067771523
+"name, startDate, superEvent, url",350,5965721,0.005866851634530009
+"awayTeam, endDate, homeTeam, image, location, name, sport, startDate",348,5965721,0.00583332676804698
+"description, endDate, location, name, organizer, performer, startDate, url",346,5965721,0.005799801901563951
+"description, location, name",342,5965721,0.005732752168597894
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, mainEntityOfPage, name, offers, organizer, performer, review, startDate, subjectOf",342,5965721,0.005732752168597894
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, sport, startDate, subEvent, url",340,5965721,0.0056992273021148655
+"additionalType, alternateName, awayTeam, description, homeTeam, location, name, result, startDate, url",336,5965721,0.005632177569148808
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, name, organizer, performer, sport, startDate",331,5965721,0.005548365402941237
+"competitor, url",327,5965721,0.00548131566997518
+"additionalType, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, sport, startDate, url",324,5965721,0.0054310283702506375
+"description, location, name, organizer, startDate, url",324,5965721,0.0054310283702506375
+"awayTeam, endDate, eventStatus, homeTeam, location, name, startDate, url",323,5965721,0.005414265937009123
+"awayTeam, endDate, eventStatus, homeTeam, location, name, organizer, startDate, url",318,5965721,0.005330453770801552
+"endDate, name, startDate, url",317,5965721,0.005313691337560037
+"Location, competitor, endDate, name, startDate",315,5965721,0.005280166471077008
+"about, awayTeam, description, endDate, homeTeam, image, location, name, performer, startDate",306,5965721,0.005129304571903379
+"description, eventAttendanceMode, image, location, name, startDate",304,5965721,0.0050957797054203505
+"description, disambiguatingDescription, endDate, eventAttendanceMode, image, location, name, organizer, performer, startDate",302,5965721,0.005062254838937322
+"description, endDate, location, name, offers, performer, startDate, url",302,5965721,0.005062254838937322
+"attendee, awayTeam, description, homeTeam, image, location, name, organizer, startDate, url",301,5965721,0.005045492405695807
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, sport, startDate, superEvent, url",297,5965721,0.00497844267272975
+description,296,5965721,0.004961680239488236
+"endDate, location, name, startDate, subEvent",293,5965721,0.004911392939763693
+"enddate, eventAttendanceMode, eventStatus, image, location, name, organizer, startdate, telephone, url",292,5965721,0.004894630506522179
+"endDate, image, location, name, performers, startDate",291,5965721,0.004877868073280664
+"description, endDate, image, location, name, offers, performers, startDate, url",291,5965721,0.004877868073280664
+"competitor, description, image, location, name, startDate, url",291,5965721,0.004877868073280664
+"name, performer, startDate",289,5965721,0.0048443432067976355
+"description, endDate, location, name, organizer, startDate, url",287,5965721,0.004810818340314607
+"attendee, description, endDate, image, location, name, startDate, url",285,5965721,0.004777293473831578
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performer, startDate, url",285,5965721,0.004777293473831578
+"aggregateRating, description, name, reviews, startDate, url",282,5965721,0.004727006174107036
+"awayTeam, description, homeTeam, image, name, startDate, url",278,5965721,0.004659956441140979
+"aggregateRating, enddate, eventAttendanceMode, eventStatus, image, location, name, organizer, review, startdate, telephone, url",277,5965721,0.004643194007899465
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, url",272,5965721,0.004559381841691893
+"doorTime, endDate, eventStatus, image, location, name, offers, performers, previousStartDate, startDate, typicalAgeRange, url",271,5965721,0.004542619408450379
+"aggregateRating, description, doorTime, endDate, isAccessibleForFree, location, name, performer, startDate, url",271,5965721,0.004542619408450379
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate, url",270,5965721,0.004525856975208864
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, performer, startDate, url",268,5965721,0.0044923321087258355
+"competitor, description, endDate, eventStatus, location, name, startDate, url",265,5965721,0.004442044809001293
+"homeTeam, location, name, startDate",265,5965721,0.004442044809001293
+"competitor, description, image, name, startDate, url",259,5965721,0.004341470209552207
+"doorTime, endDate, eventStatus, image, location, name, offers, previousStartDate, startDate, typicalAgeRange, url",255,5965721,0.00427442047658615
+"description, endDate, location, name, offers, startDate",252,5965721,0.004224133176861607
+"location, name, startDate, superEvent",252,5965721,0.004224133176861607
+"address, description, location, name, startDate",249,5965721,0.004173845877137063
+"awayTeam, homeTeam, startDate",247,5965721,0.004140321010654035
+"competitor, description, endDate, eventStatus, location, name, startDate, subEvent, url",245,5965721,0.004106796144171006
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate",245,5965721,0.004106796144171006
+"awayTeam, description, endDate, homeTeam, location, name, offers, performers, startDate",243,5965721,0.0040732712776879775
+"awayTeam, homeTeam, location, name, organizer, startDate, url",241,5965721,0.004039746411204949
+"description, eventAttendanceMode, eventStatus, location, name, organizer, performer, startDate",240,5965721,0.004022983977963434
+"description, doorTime, duration, endDate, eventAttendanceMode, eventStatus, image, keywords, location, mainEntityOfPage, name, offers, performer, sport, startDate, url",239,5965721,0.00400622154472192
+"awayTeam, description, endDate, homeTeam, image, location, name, performer, startDate",237,5965721,0.003972696678238892
+"description, endDate, eventStatus, image, location, name, startDate, url",237,5965721,0.003972696678238892
+"awayTeam, description, endDate, homeTeam, image, name, offers, startDate",234,5965721,0.003922409378514348
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, identifier, image, location, name, offers, organizer, performer, startDate, url",234,5965721,0.003922409378514348
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, sport, startDate, url",233,5965721,0.0039056469452728344
+"description, location, name, offers, performer, startDate",233,5965721,0.0039056469452728344
+"enddate, eventAttendanceMode, eventStatus, image, location, name, startdate, telephone, url",232,5965721,0.00388888451203132
+"aggregateRating, brand, description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, review, startDate, url",231,5965721,0.003872122078789806
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, startDate",231,5965721,0.003872122078789806
+"description, endDate, image, location, name, performer, startDate",225,5965721,0.00377154747934072
+"description, endDate, image, location, name, performer, startDate, subEvents, url",224,5965721,0.003754785046099206
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, startDate",221,5965721,0.0037044977463746628
+"location, name, organizer, startDate",218,5965721,0.0036542104466501203
+"aggregateRating, enddate, eventAttendanceMode, eventStatus, image, location, name, organizer, review, startdate, telephone",217,5965721,0.0036374480134086055
+"enddate, eventAttendanceMode, eventStatus, image, location, name, startdate, telephone",214,5965721,0.003587160713684063
+breadcrumb,214,5965721,0.003587160713684063
+"endDate, location, name, sport, startDate",212,5965721,0.0035536358472010345
+"attendee, awayTeam, description, endDate, homeTeam, image, location, name, startDate, url",211,5965721,0.0035368734139595197
+"aggregateRating, awayTeam, description, homeTeam, image, location, mainEntityOfPage, name, startDate, url",207,5965721,0.0034698236809934625
+"awayTeam, description, homeTeam, image, location, mainEntityOfPage, name, startDate",203,5965721,0.003402773948027405
+"description, endDate, image, location, name, offers, startDate",202,5965721,0.003386011514785891
+"description, endDate, eventStatus, image, location, name, organizer, startDate, url",200,5965721,0.0033524866483028624
+"awayTeam, description, eventStatus, homeTeam, image, location, name, startDate, url",200,5965721,0.0033524866483028624
+"event, name",199,5965721,0.0033357242150613476
+"abstract, awayTeam, description, eventAttendanceMode, eventStatus, headline, homeTeam, location, name, organizer, sport, startDate, url",199,5965721,0.0033357242150613476
+"awayTeam, description, homeTeam, image, location, name, performer, startDate",198,5965721,0.0033189617818198337
+"awayTeam, homeTeam, location",198,5965721,0.0033189617818198337
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, performer, sport, startDate, url",198,5965721,0.0033189617818198337
+"duration, eventStatus, location, name, performer, startDate, url",196,5965721,0.003285436915336805
+"eventAttendanceMode, eventStatus, location, name, performer, startDate",195,5965721,0.0032686744820952904
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performer, startDate",195,5965721,0.0032686744820952904
+"description, image, location, name, offers, startDate",194,5965721,0.0032519120488537765
+"awayTeam, competitor, description, endDate, eventStatus, homeTeam, image, location, name, offers, performer, startDate, url",194,5965721,0.0032519120488537765
+"image, location, name, offers, organizer, startDate, url",192,5965721,0.003218387182370748
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate",186,5965721,0.003117812582921662
+"awayTeam, endDate, homeTeam, location, name, organizer, sport, startDate, url",185,5965721,0.0031010501496801478
+performer,183,5965721,0.003067525283197119
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, performer, startDate, url",183,5965721,0.003067525283197119
+"dateModified, datePublished, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate",179,5965721,0.0030004755502310615
+"alternateName, inLanguage, name",179,5965721,0.0030004755502310615
+"description, image, inLanguage, mainEntityOfPage, name, url",178,5965721,0.002983713116989547
+"description, endDate, location, name, performer, startDate, url",177,5965721,0.002966950683748033
+"about, audience, awayTeam, competitor, description, eventStatus, homeTeam, location, name, sport, startDate, url",175,5965721,0.0029334258172650043
+"competitor, description, duration, endDate, eventAttendanceMode, eventStatus, isAccessibleForFree, location, name, startDate",175,5965721,0.0029334258172650043
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, potentialAction, startDate, url",173,5965721,0.0028999009507819757
+"competitor, description, location, name, offers, startDate, url",173,5965721,0.0028999009507819757
+"about, image, location, name, organizer, startDate, thumbnailUrl, url",172,5965721,0.0028831385175404614
+"about, audience, awayTeam, competitor, homeTeam, location, name, startDate, url",170,5965721,0.0028496136510574328
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, review, sameAs, startDate, url",170,5965721,0.0028496136510574328
+"competitor, description, eventAttendanceMode, eventStatus, image, location, name, sport, startDate, url",169,5965721,0.0028328512178159185
+"description, image, location, name, offers, startDate, url",169,5965721,0.0028328512178159185
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performer, sport, startDate, url",169,5965721,0.0028328512178159185
+"alternateName, enddate, image, location, name, organizer, startdate",168,5965721,0.002816088784574404
+"competitor, description, eventAttendanceMode, eventStatus, image, location, name, sport, startDate",166,5965721,0.0027825639180913755
+"awayteam, endDate, eventAttendanceMode, eventStatus, hometeam, image, location, name, organizer, sport, startDate, url",166,5965721,0.0027825639180913755
+"competitor, location, logo, name, startDate, url",164,5965721,0.002749039051608347
+"\u0645\u0648\u0642\u0639, awayTeam, homeTeam, name",164,5965721,0.002749039051608347
+"description, eventStatus, identifier, location, name, startDate, url",163,5965721,0.0027322766183668326
+"alternateName, description, eventAttendanceMode, eventStatus, identifier, image, location, name, startDate, url",161,5965721,0.0026987517518838045
+"awayTeam, description, endDate, homeTeam, location, name, sport, startDate",159,5965721,0.002665226885400776
+"description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, startDate, url",159,5965721,0.002665226885400776
+"awayTeam, creator, eventStatus, homeTeam, keywords, location, name, startDate, url",158,5965721,0.0026484644521592615
+"enddate, eventAttendanceMode, eventStatus, image, location, name, organizer, startdate, telephone",158,5965721,0.0026484644521592615
+"competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, performer, startDate, url",155,5965721,0.0025981771524347186
+"awayteam, hometeam, location, name, result, startDate, subEvent, url",154,5965721,0.002581414719193204
+"description, endDate, eventAttendanceMode, image, location, name, organizer, startDate, thumbnailUrl, url",152,5965721,0.0025478898527101753
+"aggregateRating, awayTeam, description, homeTeam, location, name, organizer, startDate, url",152,5965721,0.0025478898527101753
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, sport, startDate, url",151,5965721,0.002531127419468661
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, identifier, image, isAccessibleForFree, location, maximumAttendeeCapacity, name, offers, organizer, performer, remainingAttendeeCapacity, sponsor, sport, startDate, url",150,5965721,0.0025143649862271467
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, startDate, url",149,5965721,0.0024976025529856324
+"description, endDate, eventAttendanceMode, eventStatus, location, name, startDate",149,5965721,0.0024976025529856324
+"awayTeam, description, endDate, homeTeam, image, location, name, sport, startDate, url",148,5965721,0.002480840119744118
+"awayTeam, competitor, description, homeTeam, location, name, startDate, url",144,5965721,0.002413790386778061
+"location, name, startDate, subEvent, url",142,5965721,0.002380265520295032
+"description, image, location, mainEntityOfPage, name, startDate",141,5965721,0.002363503087053518
+"description, name, reviews, startDate, url",141,5965721,0.002363503087053518
+"address, name, telephone",141,5965721,0.002363503087053518
+"description, endDate, eventAttendanceMode, image, name, startDate",140,5965721,0.0023467406538120036
+"name, name-odds, startDate",139,5965721,0.0023299782205704893
+"aggregateRating, description, doorTime, endDate, image, isAccessibleForFree, location, name, performer, startDate, url",137,5965721,0.0022964533540874607
+"alternateName, name, subEvent, url",136,5965721,0.0022796909208459464
+"alternateName, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, sameAs, startDate, typicalAgeRange, url",135,5965721,0.002262928487604432
+"duration, endDate, startDate, url",135,5965721,0.002262928487604432
+"awayTeam, description, eventStatus, homeTeam, image, location, name, sport, startDate",134,5965721,0.0022461660543629178
+"competitor, description, image, location, name, offers, performer, startDate",133,5965721,0.0022294036211214035
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, previousStartDate, startDate, url",132,5965721,0.002212641187879889
+"addressCountry, addressLocality, name, startDate, url",131,5965721,0.002195878754638375
+"awayTeam, homeTeam, location, startDate",131,5965721,0.002195878754638375
+"competitor, endDate, eventAttendanceMode, homeTeam, location, name, organizer, performer, startDate",131,5965721,0.002195878754638375
+"about, awayTeam, description, endDate, eventStatus, homeTeam, identifier, image, location, name, startDate, url",131,5965721,0.002195878754638375
+"articleSection, description, endDate, eventAttendanceMode, image, location, name, sport, startDate, url",128,5965721,0.002145591454913832
+"description, image, location, name, offers, startDate, superEvent",128,5965721,0.002145591454913832
+"competitor, location, name, sport, startDate",128,5965721,0.002145591454913832
+"awayTeam, description, endDate, homeTeam, location, name, performer, startDate, url",127,5965721,0.0021288290216723176
+"awayTeam, endDate, homeTeam, location, mainEntityOfPage, name, sport, superEvent, url",127,5965721,0.0021288290216723176
+"URL, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate",126,5965721,0.0021120665884308033
+"aggregateRating, enddate, eventAttendanceMode, eventStatus, image, location, name, review, startdate, telephone, url",125,5965721,0.002095304155189289
+"description, eventStatus, location, name, startDate, url",123,5965721,0.00206177928870626
+"alternateName, description, enddate, eventAttendanceMode, image, location, name, startdate, url",121,5965721,0.0020282544222232314
+"image, url",121,5965721,0.0020282544222232314
+"location, name, performers, startDate, url",120,5965721,0.002011491988981717
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, startDate",120,5965721,0.002011491988981717
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, startDate",120,5965721,0.002011491988981717
+"about, awayTeam, duration, homeTeam, name, startDate",119,5965721,0.0019947295557402028
+"awayTeam, description, eventStatus, homeTeam, name, sport, startDate",118,5965721,0.0019779671224986885
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate, url",117,5965721,0.001961204689257174
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, startDate, url",116,5965721,0.00194444225601566
+"competitor, description, eventStatus, image, location, name, startDate",115,5965721,0.001927679822774146
+"competitor, description, endDate, location, name, sport, startDate",115,5965721,0.001927679822774146
+"image, name, startDate",113,5965721,0.0018941549562911174
+"awayTeam, description, duration, homeTeam, location, name, startDate, url",112,5965721,0.001877392523049603
+"aggregateRating, awayTeam, description, eventAttendanceMode, homeTeam, image, location, name, organizer, startDate, url",110,5965721,0.0018438676565665744
+"awayTeam, description, endDate, eventStatus, homeTeam, image, location, name, startDate, url",109,5965721,0.0018271052233250601
+"awayTeam, description, duration, endDate, eventStatus, homeTeam, image, location, name, sport, startDate, url",107,5965721,0.0017935803568420315
+"brand, description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, url",107,5965721,0.0017935803568420315
+"description, endDate, eventAttendanceMode, image, location, name, organizer, sport, startDate",106,5965721,0.0017768179236005172
+"awayTeam, description, endDate, homeTeam, location, name, performers, startDate",105,5965721,0.0017600554903590027
+"description, endDate, eventStatus, image, location, name, organizer, startDate",104,5965721,0.0017432930571174884
+"aggregateRating, description, endDate, image, location, name, offers, review, startDate, url",104,5965721,0.0017432930571174884
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, previousStartDate, startDate",103,5965721,0.001726530623875974
+"alternateName, enddate, image, location, name, startdate, url",103,5965721,0.001726530623875974
+"competitor, description, eventAttendanceMode, image, location, mainEntityOfPage, name, startDate",103,5965721,0.001726530623875974
+"description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, startDate, url",101,5965721,0.0016930057573929455
+"SameAs, description, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, url",101,5965721,0.0016930057573929455
+"description, endDate, eventAttendanceMode, eventStatus, location, name, startDate, url",100,5965721,0.0016762433241514312
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, sport, startDate",100,5965721,0.0016762433241514312
+"awayTeam, endDate, eventStatus, homeTeam, location, name, offers, startDate, url",99,5965721,0.0016594808909099169
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, sport, startDate, url",99,5965721,0.0016594808909099169
+"awayTeam, description, eventStatus, homeTeam, location, name, startDate",99,5965721,0.0016594808909099169
+"competitor, name",98,5965721,0.0016427184576684026
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, startDate, url",98,5965721,0.0016427184576684026
+"description, eventStatus, image, location, name, offers, performer, startDate, url, workPerformed",97,5965721,0.0016259560244268883
+"awayTeam, description, homeTeam, location, name, url",96,5965721,0.001609193591185374
+"description, endDate, eventStatus, homeTeam, image, location, name, offers, performer, previousStartDate, startDate, url",96,5965721,0.001609193591185374
+"description, endDate, image, location, name, sameAs, startDate, url",95,5965721,0.0015924311579438597
+"competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, offers, startDate, url",95,5965721,0.0015924311579438597
+"awayteam, endDate, eventAttendanceMode, hometeam, image, location, name, organizer, sport, startDate, url",94,5965721,0.0015756687247023453
+"description, image, location, name, startDate, superEvent",94,5965721,0.0015756687247023453
+"competitor, location, name, sport, startDate, url",93,5965721,0.001558906291460831
+"description, endDate, eventAttendanceMode, eventSchedule, eventStatus, image, location, name, offers, performer, sport, startDate",93,5965721,0.001558906291460831
+"logo, url",92,5965721,0.0015421438582193167
+"awayTeam, homeTeam, name, sport, startDate",91,5965721,0.0015253814249778024
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startTime, thumbnailUrl, url",91,5965721,0.0015253814249778024
+"aggregateRating, description, isAccessibleForFree, location, name, performer, url",90,5965721,0.001508618991736288
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate, url",90,5965721,0.001508618991736288
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, sport, startDate, superEvent, url",90,5965721,0.001508618991736288
+"endDate, eventAttendanceMode, eventStatus, image, location, name, previousStartDate, sameAs, startDate",89,5965721,0.0014918565584947736
+"endDate, location, name, offers, startDate, url",89,5965721,0.0014918565584947736
+"awayTeam, description, endDate, eventStatus, homeTeam, location, name, sport, startDate",88,5965721,0.0014750941252532593
+"EventStatus, description, endDate, eventAttendanceMode, image, location, name, startDate, url",88,5965721,0.0014750941252532593
+"awayTeam, endDate, homeTeam, image, location, name, startDate, url",87,5965721,0.001458331692011745
+"location, name, performer, startDate, url",86,5965721,0.0014415692587702307
+"dateline, description, name, startDate",85,5965721,0.0014248068255287164
+"awayTeam, homeTeam, logo, startDate, url",85,5965721,0.0014248068255287164
+"description, endDate, eventAttendanceMode, eventStatus, identifier, image, keywords, location, name, organizer, startDate, url",85,5965721,0.0014248068255287164
+"attendee, awayTeam, description, homeTeam, image, name, organizer, startDate, url",84,5965721,0.001408044392287202
+"awayTeam, homeTeam, location, name, startDate, startTime",84,5965721,0.001408044392287202
+"additionalProperty, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, keywords, location, name, organizer, performers, sport, startDate, url",84,5965721,0.001408044392287202
+"awayTeam, homeTeam, startDate, url",84,5965721,0.001408044392287202
+"description, endDate, eventStatus, image, location, name, startDate",83,5965721,0.0013912819590456878
+"description, image, name",83,5965721,0.0013912819590456878
+"description, endDate, eventAttendanceMode, eventStatus, location, name, sport, startDate, subEvent, url",81,5965721,0.0013577570925626594
+"address, eventStatus, location, name, performer, startDate",81,5965721,0.0013577570925626594
+"awayTeam, description, endDate, homeTeam, location, name, performer, startDate",79,5965721,0.0013242322260796308
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, sport, startDate, url",79,5965721,0.0013242322260796308
+"aggregateRating, enddate, eventAttendanceMode, eventStatus, image, location, name, review, startdate, telephone",79,5965721,0.0013242322260796308
+"aggregateRating, description, endDate, image, location, name, performer, startDate",78,5965721,0.0013074697928381165
+"alternateName, enddate, image, location, name, organizer, startdate, url",77,5965721,0.001290707359596602
+"description, eventStatus, image, location, name, offers, url",75,5965721,0.0012571824931135733
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, sport, startDate, url",74,5965721,0.001240420059872059
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, startDate",73,5965721,0.0012236576266305447
+"eventStatus, location, performer, startDate",73,5965721,0.0012236576266305447
+"aggregateRating, endDate, name, reviews, startDate",73,5965721,0.0012236576266305447
+"competitor, description, eventAttendanceMode, location, name, startDate",73,5965721,0.0012236576266305447
+"about, endDate, location, name, organizer, sport, startDate, url",73,5965721,0.0012236576266305447
+"about, description, location, name, startDate, url",73,5965721,0.0012236576266305447
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, sport, startDate, url",73,5965721,0.0012236576266305447
+"dateCreated, dateModified, description, endDate, eventSchedule, identifier, keywords, location, name, provider, startDate, url",73,5965721,0.0012236576266305447
+"awayTeam, description, homeTeam, location, name, sport, startDate, superEvent",72,5965721,0.0012068951933890304
+"eventStatus, location, mainEntityOfPage, name, organizer, startDate, url",72,5965721,0.0012068951933890304
+"description, eventAttendanceMode, eventStatus, image, location, name, organizer, sameAs, startDate, url",72,5965721,0.0012068951933890304
+"description, endDate, name, startDate",71,5965721,0.001190132760147516
+"endDate, image, name, startDate",71,5965721,0.001190132760147516
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, previousStartDate, startDate, url",71,5965721,0.001190132760147516
+"endDate, eventAttendanceMode, eventStatus, image, location, name, startDate, url",70,5965721,0.0011733703269060018
+"awayTeam, description, duration, homeTeam, location, name, startDate",70,5965721,0.0011733703269060018
+"description, enddate, image, location, mainEntityOfPage, name, startdate",70,5965721,0.0011733703269060018
+"aggregateRating, name, reviews, startDate",69,5965721,0.0011566078936644875
+"description, eventAttendanceMode, location, name, offers, performer, startDate, url",69,5965721,0.0011566078936644875
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, sport, startDate, url",67,5965721,0.0011230830271814589
+"description, location, name, url",66,5965721,0.0011063205939399446
+"eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate",66,5965721,0.0011063205939399446
+"description, headline",65,5965721,0.0010895581606984303
+"dateCreated, dateModified, description, endDate, eventSchedule, identifier, image, keywords, location, name, organizer, provider, sourceOrganization, startDate",65,5965721,0.0010895581606984303
+"eventAttendanceMode, image, location, name, organizer, performer, sport, startDate, url",65,5965721,0.0010895581606984303
+"dateCreated, dateModified, description, endDate, eventSchedule, identifier, image, keywords, license, location, name, organizer, provider, startDate",65,5965721,0.0010895581606984303
+"endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, sameAs, startDate, url",64,5965721,0.001072795727456916
+"description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, startDate",63,5965721,0.0010560332942154017
+"awayTeam, endDate, homeTeam, image, location, name, organizer, sport, startDate, url",63,5965721,0.0010560332942154017
+"EventAttendanceMode, Type, endDate, eventStatus, image, location, name, offers, organizer, performer, startDate",61,5965721,0.0010225084277323728
+"description, endDate, eventStatus, image, location, name, performers, startDate, url",60,5965721,0.0010057459944908585
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, startDate, url",60,5965721,0.0010057459944908585
+inLanguage,60,5965721,0.0010057459944908585
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, name, organizer, sport, startDate, url",60,5965721,0.0010057459944908585
+"competitor, description, image, location, name, performer, startDate, url",60,5965721,0.0010057459944908585
+"description, doorTime, eventStatus, image, location, name, startDate",59,5965721,0.0009889835612493442
+"aggregateRating, competitor, name, review",59,5965721,0.0009889835612493442
+"eventStatus, name, startDate",59,5965721,0.0009889835612493442
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, previousStartDate, startDate",59,5965721,0.0009889835612493442
+"awayTeam, description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sameAs, startDate, superEvent, url",58,5965721,0.00097222112800783
+"image, location, name, offers, startDate",58,5965721,0.00097222112800783
+"name, organizer, startDate, subEvent",57,5965721,0.0009554586947663158
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, sport, startDate",56,5965721,0.0009386962615248015
+"aggregateRating, description, endDate, image, location, name, performer, startDate, url",56,5965721,0.0009386962615248015
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, sport, startDate",55,5965721,0.0009219338282832872
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sport, startDate, url",55,5965721,0.0009219338282832872
+"image, location, name, url",55,5965721,0.0009219338282832872
+"endDate, name, startDate",55,5965721,0.0009219338282832872
+"competitor, description, endDate, eventAttendanceMode, location, name, startDate, url",55,5965721,0.0009219338282832872
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, url",55,5965721,0.0009219338282832872
+"endDate, eventAttendanceMode, eventStatus, image, location, name, offers, startDate, url",55,5965721,0.0009219338282832872
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sport, startDate, url",54,5965721,0.0009051713950417729
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performer, sport, startDate, url",54,5965721,0.0009051713950417729
+"attendee, image, location, name, startDate",53,5965721,0.0008884089618002586
+"description, endDate, eventStatus, image, location, name, offers, performer, previousStartDate, startDate, url",53,5965721,0.0008884089618002586
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, startDate, url",52,5965721,0.0008716465285587442
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, sport, startDate",52,5965721,0.0008716465285587442
+"awayTeam, description, eventstatus, homeTeam, location, name, sport, startDate",52,5965721,0.0008716465285587442
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sponsor, sport, startDate, url",52,5965721,0.0008716465285587442
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sport, startDate, url",51,5965721,0.0008548840953172299
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, sport, startDate",51,5965721,0.0008548840953172299
+"awayTeamScore, homeTeamScore",51,5965721,0.0008548840953172299
+"competitor, location, name, result, startDate",51,5965721,0.0008548840953172299
+"awayTeam, description, homeTeam, location, name, performer, startDate",51,5965721,0.0008548840953172299
+"description, duration, endDate, image, location, name, offers, organizer, startDate, url",50,5965721,0.0008381216620757156
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performers, startDate, url",50,5965721,0.0008381216620757156
+"EventAttendanceMode, EventStatus, about, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, name, offers, organizer, performer, sport, startDate, url",50,5965721,0.0008381216620757156
+"about, awayTeam, description, endDate, homeTeam, location, name, startDate, url",50,5965721,0.0008381216620757156
+"competitor, description, eventAttendanceMode, image, location, name, performer, sport, startDate, url",50,5965721,0.0008381216620757156
+"competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, startDate, url",50,5965721,0.0008381216620757156
+"competitor, description, endDate, eventStatus, image, location, name, startDate, subEvent, url",49,5965721,0.0008213592288342013
+"aggregateRating, awayTeam, description, homeTeam, location, name, sport, startDate, url",48,5965721,0.000804596795592687
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, url",48,5965721,0.000804596795592687
+"description, offers, price, startDate, url",47,5965721,0.0007878343623511727
+"awayTeam, endDate, homeTeam, location, name, sport, startDate",47,5965721,0.0007878343623511727
+"competitor, description, endDate, eventStatus, image, location, name, startDate, url",47,5965721,0.0007878343623511727
+"description, image, location, name, offers, performer, startDate, url",46,5965721,0.0007710719291096584
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, identifier, location, name, startDate, url",46,5965721,0.0007710719291096584
+"enddate, image, location, name, startdate",45,5965721,0.000754309495868144
+"description, eventAttendanceMode, eventStatus, image, location, name, performer, startDate",45,5965721,0.000754309495868144
+"attendee, awayTeam, description, endDate, homeTeam, location, name, startDate, url",45,5965721,0.000754309495868144
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, performer, startDate, url",45,5965721,0.000754309495868144
+"about, description, director, endDate, image, location, mainEntityOfPage, name, offers, startDate, superEvent, url",45,5965721,0.000754309495868144
+"eventStatus, location, name, organizer, startDate, url",45,5965721,0.000754309495868144
+"description, image, name, startDate",44,5965721,0.0007375470626266296
+"description, image, inLanguage, location, mainEntityOfPage, name, startDate, url",43,5965721,0.0007207846293851153
+"awayTeam, description, homeTeam, keywords, location, name, startDate",43,5965721,0.0007207846293851153
+"awayTeam, endDate, homeTeam, image, name, sport, startDate",42,5965721,0.000704022196143601
+"hometeam, location, name, startDate, url",42,5965721,0.000704022196143601
+"endDate, eventAttendanceMode, eventStatus, location, name, startDate, url",42,5965721,0.000704022196143601
+"awayTeam, doorTime, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sport, startDate, url",42,5965721,0.000704022196143601
+"awayTeam, eventStatus, homeTeam, name, startDate",42,5965721,0.000704022196143601
+"description, endDate, eventAttendanceMode, eventStatus, location, mainEntityOfPage, name, sport, startDate, url",41,5965721,0.0006872597629020867
+"competitor, description, endDate, eventStatus, location, name, organizer, startDate",41,5965721,0.0006872597629020867
+"description, endDate, image, location, mainEntityOfPage, name, startDate, url",41,5965721,0.0006872597629020867
+"awayTeam, description, endDate, homeTeam, image, location, name, performer, sport, startDate, url",41,5965721,0.0006872597629020867
+"description, endDate, eventAttendanceMode, location, name, startDate, url",40,5965721,0.0006704973296605725
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, performer, startDate, url",40,5965721,0.0006704973296605725
+"Offers, description, endDate, image, location, name, startDate, url",40,5965721,0.0006704973296605725
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, performer, sport, startDate",40,5965721,0.0006704973296605725
+"endDate, eventAttendanceMode, eventSchedule, eventStatus, location, name, organizer, startDate",39,5965721,0.0006537348964190582
+"name, offers, typicalAgeRange",39,5965721,0.0006537348964190582
+"endDate, image, location, name, offers, performer, startDate, url",39,5965721,0.0006537348964190582
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sport, startDate, url",39,5965721,0.0006537348964190582
+"awayTeam, duration, endDate, eventStatus, homeTeam, location, name, offers, startDate, url",39,5965721,0.0006537348964190582
+"duration, eventStatus, location, name, sameAs, startDate, url",38,5965721,0.0006369724631775438
+"author, dateCreated, dateModified, description, endDate, eventSchedule, identifier, image, keywords, location, name, organizer, provider, sourceOrganization, startDate, url",38,5965721,0.0006369724631775438
+"description, eventAttendanceMode, eventStatus, location, name, organizer, startDate, url",37,5965721,0.0006202100299360295
+"description, endDate, image, location, name, offers, performer, startDate, subEvents, url",37,5965721,0.0006202100299360295
+"awayteam, hometeam, image, location, name, sport, startDate",37,5965721,0.0006202100299360295
+"aggregateRating, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, startDate, url",37,5965721,0.0006202100299360295
+"additionalType, eventStatus, location, name, startDate, url",36,5965721,0.0006034475966945152
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, name, offers, organizer, performer, startDate",36,5965721,0.0006034475966945152
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, location, name, previousStartDate, startDate, url",36,5965721,0.0006034475966945152
+"description, name, performers",36,5965721,0.0006034475966945152
+"competitor, description, endDate, eventAttendanceMode, eventSchedule, eventStatus, image, location, name, offers, performer, startDate, url",36,5965721,0.0006034475966945152
+"address, description, endDate, image, location, name, offers, performer, startDate, url",36,5965721,0.0006034475966945152
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, sport, startDate",36,5965721,0.0006034475966945152
+"comment, competitor, endDate, eventAttendanceMode, homeTeam, location, name, organizer, performer, startDate",36,5965721,0.0006034475966945152
+"awayTeam, endDate, homeTeam, image, mainEntityOfPage, name, sport, startDate, url",36,5965721,0.0006034475966945152
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, name, offers, organizer, startDate, url",35,5965721,0.0005866851634530009
+"location, logo, name, startDate",35,5965721,0.0005866851634530009
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, maximumAttendeeCapacity, name, organizer, performer, sport, startDate",35,5965721,0.0005866851634530009
+"doorTime, image, location, name, offers, performer, startDate, typicalAgeRange, url",35,5965721,0.0005866851634530009
+"aggregateRating, description, endDate, image, name, reviews, startDate",35,5965721,0.0005866851634530009
+"alternateName, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, sport, startDate, url",35,5965721,0.0005866851634530009
+"awayTeam, description, endDate, homeTeam, image, isAccessibleForFree, location, name, offers, performers, startDate",34,5965721,0.0005699227302114866
+"awayTeam, endDate, homeTeam, image, location, mainEntityOfPage, name, sport, startDate, url",34,5965721,0.0005699227302114866
+"aggregateRating, description, image, isAccessibleForFree, location, name, performer, url",34,5965721,0.0005699227302114866
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, name, offers, organizer, startDate, url",34,5965721,0.0005699227302114866
+"aggregateRating, description, endDate, image, location, name, offers, organizer, review, startDate, url",34,5965721,0.0005699227302114866
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performers, startDate, url",34,5965721,0.0005699227302114866
+"description, endDate, eventAttendanceMode, eventStatus, image, name, organizer, sport, startDate, url",34,5965721,0.0005699227302114866
+"description, endDate, eventStatus, image, location, name, organizer, startDate, thumbnailUrl",34,5965721,0.0005699227302114866
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, offers, startDate, url",34,5965721,0.0005699227302114866
+"contributor, description, endDate, eventAttendanceMode, eventStatus, funder, image, inLanguage, location, mainEntityOfPage, name, organizer, startDate, url",34,5965721,0.0005699227302114866
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, sport, startDate, url",33,5965721,0.0005531602969699723
+"description, endDate, eventAttendanceMode, eventStatus, image, name, offers, organizer, performer, startDate",33,5965721,0.0005531602969699723
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, name, offers, organizer, performer, review, startDate",33,5965721,0.0005531602969699723
+"endDate, location, name, organizer, startDate",33,5965721,0.0005531602969699723
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sponsor, sport, startDate, url",33,5965721,0.0005531602969699723
+"competitor, description, endDate, eventAttendanceMode, image, location, name, offers, organizer, performer, startDate, url",33,5965721,0.0005531602969699723
+"availability, availabilityEnds, availabilityStarts, category, description, doorTime, endDate, image, inLanguage, location, name, offers, performer, priceCurrency, speakable, startDate, url, validFrom",33,5965721,0.0005531602969699723
+"description, endDate, location, name, performer, startDate",33,5965721,0.0005531602969699723
+"aggregateRating, image, name, review",33,5965721,0.0005531602969699723
+"comment, location, name, startDate, subEvent",32,5965721,0.000536397863728458
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, sport, startDate, url",32,5965721,0.000536397863728458
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, name, sport, startDate, url",32,5965721,0.000536397863728458
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, sport, startDate",31,5965721,0.0005196354304869437
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, isAccessibleForFree, location, name, offers, organizer, sport, startDate, url",31,5965721,0.0005196354304869437
+"eventStatus, image, location, name, offers, performer, startDate, url",31,5965721,0.0005196354304869437
+"address, awayTeam, endDate, homeTeam, image, location, name, sport, startDate",31,5965721,0.0005196354304869437
+"awayTeam, description, end_date, homeTeam, image, location, name, performer, startDate, url",30,5965721,0.0005028729972454293
+"address, competitor, homeTeam, location, name, sport, startDate",30,5965721,0.0005028729972454293
+"competitor, description, endDate, eventAttendanceMode, eventStatus, identifier, image, keywords, location, maximumAttendeeCapacity, name, organizer, sport, startDate, url",30,5965721,0.0005028729972454293
+"awayTeam, homeTeam, image, name, startDate",30,5965721,0.0005028729972454293
+"description, name, offers, startDate, url",30,5965721,0.0005028729972454293
+"awayTeam, duration, endDate, eventStatus, homeTeam, location, name, startDate, url",30,5965721,0.0005028729972454293
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, name, offers, organizer, performer, startDate, url",29,5965721,0.000486110564003915
+"endDate, eventStatus, image, location, name, startDate, url",29,5965721,0.000486110564003915
+"description, endDate, eventAttendanceMode, eventSchedule, eventStatus, image, location, name, offers, organizer, performer, previousStartDate, startDate",29,5965721,0.000486110564003915
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, startDate, superEvent",29,5965721,0.000486110564003915
+"attendee, awayTeam, description, endDate, homeTeam, image, location, name, performer, startDate, url",29,5965721,0.000486110564003915
+"description, duration, endDate, eventStatus, location, name, performer, potentialAction, startDate",28,5965721,0.00046934813076240076
+"image, name, organizer",28,5965721,0.00046934813076240076
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, startDate, superEvent",28,5965721,0.00046934813076240076
+"image, location, name, telephone",28,5965721,0.00046934813076240076
+"description, duration, endDate, image, location, name, organizer, startDate, url",28,5965721,0.00046934813076240076
+"image, location, mainEntityOfPage, offers, performer, startDate, url",28,5965721,0.00046934813076240076
+"description, name",28,5965721,0.00046934813076240076
+"description, eventAttendanceMode, eventStatus, location, name, offers, startDate, url, workPerformed",28,5965721,0.00046934813076240076
+"duration, eventStatus, name, sameAs, startDate, url",28,5965721,0.00046934813076240076
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, sport, startDate, url",28,5965721,0.00046934813076240076
+"description, duration, endDate, eventAttendanceMode, eventStatus, image, location, name, startDate, url",27,5965721,0.00045258569752088646
+"Description, EndDate, Name, StartDate, Url, subEvent",27,5965721,0.00045258569752088646
+"awayteam, description, endDate, eventAttendanceMode, hometeam, image, location, name, organizer, sport, startDate, url",27,5965721,0.00045258569752088646
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate, url",27,5965721,0.00045258569752088646
+"description, image, name, offers, startDate",27,5965721,0.00045258569752088646
+"awayTeam, description, endDate, homeTeam, location, name, performer, sport, startDate",27,5965721,0.00045258569752088646
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, review, startDate, url",27,5965721,0.00045258569752088646
+"awayTeam, description, homeTeam, location, name, review, startDate, url",26,5965721,0.0004358232642793721
+"about, awayTeam, description, endDate, homeTeam, location, name, startDate",26,5965721,0.0004358232642793721
+"endDate, location, name, offers, organizer, startDate, superEvent",26,5965721,0.0004358232642793721
+"competitor, description, image, location, name, organizer, startDate, url",26,5965721,0.0004358232642793721
+"endDate, image, location, name, reviewCount, startDate, title, url",26,5965721,0.0004358232642793721
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, sport, startDate, url",26,5965721,0.0004358232642793721
+"description, image, location, name, review, startDate",25,5965721,0.0004190608310378578
+sameAs,25,5965721,0.0004190608310378578
+"competitor, description, endDate, eventAttendanceMode, eventStatus, location, name, startDate, url",25,5965721,0.0004190608310378578
+"competitor, description, endDate, image, location, name, startDate",25,5965721,0.0004190608310378578
+"awayTeam, doorTime, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sport, startDate, url",25,5965721,0.0004190608310378578
+"eventAttendanceMode, location, name, performer, startDate, url",24,5965721,0.0004022983977963435
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, sponsor, sport, startDate, url",24,5965721,0.0004022983977963435
+"about, endDate, image, location, name, organizer, sport, startDate, url",24,5965721,0.0004022983977963435
+"image, mainEntityOfPage, offers, performer, startDate, url",24,5965721,0.0004022983977963435
+"competitor, endDate, location, name, sport, startDate",24,5965721,0.0004022983977963435
+"endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performers, startDate, url",23,5965721,0.0003855359645548292
+"description, endDate, location, name, startDate, typicalAgeRange, url",23,5965721,0.0003855359645548292
+"description, eventStatus, image, location, name, startDate, url",23,5965721,0.0003855359645548292
+"EndDate, description, location, name, startDate, url",23,5965721,0.0003855359645548292
+"description, endDate, image, name, sport, startDate",22,5965721,0.0003687735313133148
+"image, name, offers, startDate",22,5965721,0.0003687735313133148
+"awayTeam, endDate, eventSchedule, eventStatus, homeTeam, image",22,5965721,0.0003687735313133148
+"description, endDate, eventAttendanceMode, image, location, name, organizer, startDate, url",22,5965721,0.0003687735313133148
+"awayTeam, description, endDate, homeTeam, name, performer, startDate",21,5965721,0.0003520110980718005
+"comment, description, endDate, image, location, name, startDate",21,5965721,0.0003520110980718005
+"description, image, mainEntityOfPage, name, url",21,5965721,0.0003520110980718005
+"awayTeam, description, eventStatus, homeTeam, image, location, name, startDate",21,5965721,0.0003520110980718005
+"aggregateRating, description, image, location, name, offers, startDate, url",21,5965721,0.0003520110980718005
+"awayTeam, description, endDate, homeTeam, image, location, name, offers, organizer, performer, startDate, url",21,5965721,0.0003520110980718005
+"address, awayTeam, description, homeTeam, image, location, name, startDate, url",21,5965721,0.0003520110980718005
+"awayTeam, endDate, homeTeam, name, organizer, sport, startDate, url",21,5965721,0.0003520110980718005
+"competitor, endDate, eventAttendanceMode, homeTeam, image, location, name, organizer, performer, startDate",21,5965721,0.0003520110980718005
+"description, endDate, eventAttendanceMode, eventStatus, image, location, mainEntityOfPage, name, sport, startDate, url",21,5965721,0.0003520110980718005
+"competitor, location, name, organizer, startDate",20,5965721,0.00033524866483028627
+"eventStatus, location, name, startDate, url",20,5965721,0.00033524866483028627
+"aggregateRating, competitor, location, name, review, startDate",20,5965721,0.00033524866483028627
+"awayTeam, description, eventStatus, homeTeam, image, location, name, offers, performer, startDate, url",20,5965721,0.00033524866483028627
+"name, performer, startDate, url",20,5965721,0.00033524866483028627
+"additionalType, description, duration, endDate, eventAttendanceMode, eventStatus, image, location, name, sport, startDate, url",20,5965721,0.00033524866483028627
+"competitor, description, endDate, eventStatus, image, location, name, organizer, startDate, subEvent, url",20,5965721,0.00033524866483028627
+"competitor, eventStatus, location, name, startDate",19,5965721,0.0003184862315887719
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, review, startDate, url",19,5965721,0.0003184862315887719
+"description, eventAttendanceMode, image, location, name, startDate, url",19,5965721,0.0003184862315887719
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sponsor, sport, startDate, url",19,5965721,0.0003184862315887719
+"aggregateRating, description, location, name, startDate, url",19,5965721,0.0003184862315887719
+"description, eventStatus, location, name, offers, startDate, url",19,5965721,0.0003184862315887719
+"description, image, location, name, url",18,5965721,0.0003017237983472576
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, startDate",18,5965721,0.0003017237983472576
+"description, duration, endDate, eventAttendanceMode, image, location, name, offers, organizer, startDate, url",18,5965721,0.0003017237983472576
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, location, name, review, startDate, url",18,5965721,0.0003017237983472576
+"EndDate, EventStatus, Location, Name, StartDate, SubEvent, SuperEvent, Url",18,5965721,0.0003017237983472576
+"description, especialidad, image, location, name, offers, performer, startDate, url",18,5965721,0.0003017237983472576
+"datePublished, description, image",17,5965721,0.0002849613651057433
+"description, duration, endDate, eventStatus, location, name, startDate, url",17,5965721,0.0002849613651057433
+"description, endDate, eventAttendanceMode, image, inLanguage, location, name, organizer, startDate",17,5965721,0.0002849613651057433
+"awayTeam, dateModified, description, homeTeam, keywords, location, name, startDate, url",17,5965721,0.0002849613651057433
+"competitor, description, endDate, eventAttendanceMode, image, location, name, organizer, startDate, url",17,5965721,0.0002849613651057433
+"description, endDate, eventAttendanceMode, eventStatus, image, keywords, location, mainEntityOfPage, name, offers, organizer, performer, startDate",17,5965721,0.0002849613651057433
+"description, endDate, eventAttendanceMode, image, location, name, offers, organizer, startDate",17,5965721,0.0002849613651057433
+"additionalType, awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, performer, startDate, url",17,5965721,0.0002849613651057433
+"description, endDate, eventStatus, image, location, name, offers, performer, startDate, url, workPerformed",17,5965721,0.0002849613651057433
+"image, location, name, startDate, superEvent",17,5965721,0.0002849613651057433
+"competitor, description, image, location, name, offers, startDate, url",17,5965721,0.0002849613651057433
+"description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, performer, startDate",17,5965721,0.0002849613651057433
+location,17,5965721,0.0002849613651057433
+"location, name, start\u0414\u0430\u0442\u0430",16,5965721,0.000268198931864229
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate, superEvent, url",16,5965721,0.000268198931864229
+"description, endDate, eventAttendanceMode, eventStatus, inLanguage, location, mainEntityOfPage, name, offers, organizer, performer, startDate",16,5965721,0.000268198931864229
+"name, organizer, startDate",16,5965721,0.000268198931864229
+"address, name",16,5965721,0.000268198931864229
+"EndDate, description, location, name, startDate",16,5965721,0.000268198931864229
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sponsor, sport, startDate, url",16,5965721,0.000268198931864229
+"attendee, name, startDate, subEvent",16,5965721,0.000268198931864229
+"awayTeam, eventAttendanceMode, homeTeam, location, name, organizer, startDate",16,5965721,0.000268198931864229
+"awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, startDate, url",15,5965721,0.00025143649862271463
+"additionalType, awayTeam, description, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, sport, startDate, url",15,5965721,0.00025143649862271463
+"name, sport, url",15,5965721,0.00025143649862271463
+"awayTeam, description, endDate, eventStatus, homeTeam, location, name, organizer, startDate",15,5965721,0.00025143649862271463
+"location, offers",15,5965721,0.00025143649862271463
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, sport, startDate, url",15,5965721,0.00025143649862271463
+"description, endDate, image, location, name, offers, organizer, performer, startDate, url",15,5965721,0.00025143649862271463
+"competitor, description, endDate, eventStatus, image, location, name, organizer, startDate, url",15,5965721,0.00025143649862271463
+"description, location, name, offers, startDate",15,5965721,0.00025143649862271463
+"description, duration, eventStatus, location, name, performer, startDate",15,5965721,0.00025143649862271463
+"doorTime, endDate, eventStatus, image, location, name, previousStartDate, startDate, typicalAgeRange, url",15,5965721,0.00025143649862271463
+"SameAs, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, url",14,5965721,0.00023467406538120038
+"endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, url",14,5965721,0.00023467406538120038
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performers, sport, startDate, url",14,5965721,0.00023467406538120038
+"description, endDate, eventAttendanceMode, image, location, name, offers, startDate, url",14,5965721,0.00023467406538120038
+"awayTeam, description, endDate, eventStatus, homeTeam, image, location, name, organizer, sport, startDate, url",14,5965721,0.00023467406538120038
+"description, startDate",14,5965721,0.00023467406538120038
+"competitor, description, eventStatus, location, name, startDate",14,5965721,0.00023467406538120038
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, url",14,5965721,0.00023467406538120038
+"awayTeam, doorTime, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performers, sponsor, sport, startDate, url",14,5965721,0.00023467406538120038
+"awayTeam, description, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performer, sport, startDate, url",14,5965721,0.00023467406538120038
+"contributor, description, endDate, eventAttendanceMode, eventStatus, identifier, image, isAccessibleForFree, location, name, offers, organizer, startDate, url",14,5965721,0.00023467406538120038
+"about, awayTeam, competitor, description, endDate, eventStatus, homeTeam, image, location, name, offers, performer, startDate, url",14,5965721,0.00023467406538120038
+"description, endDate, eventAttendanceMode, eventStatus, hasSportsTeam, image, location, name, organizer, performer, startDate, url",14,5965721,0.00023467406538120038
+"awayteam, hometeam, location, name, startDate, url",14,5965721,0.00023467406538120038
+"description, location, name, offers, url",14,5965721,0.00023467406538120038
+"description, endDate, eventStatus, location, name, organizer, startDate, subEvent, url",13,5965721,0.00021791163213968605
+"eventAttendanceMode, image, location, name",13,5965721,0.00021791163213968605
+"addressLocality, addressRegion, description, logo, name, url",13,5965721,0.00021791163213968605
+"Name, StartDate, description, location",13,5965721,0.00021791163213968605
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sport, startDate, url",13,5965721,0.00021791163213968605
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, previousStartDate",13,5965721,0.00021791163213968605
+"alternateName, name",13,5965721,0.00021791163213968605
+"enddate, location, name, startdate, url",13,5965721,0.00021791163213968605
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, startDate",13,5965721,0.00021791163213968605
+"competitor, description, name",13,5965721,0.00021791163213968605
+"description, endDate, eventStatus, image, location, name, offers, organizer, performer, startDate, url",12,5965721,0.00020114919889817174
+"awayTeam, eventStatus, homeTeam, image, location, name, sport, startDate",12,5965721,0.00020114919889817174
+"duration, image, location, name, startDate",12,5965721,0.00020114919889817174
+"competitor, endDate, location, name, startDate",12,5965721,0.00020114919889817174
+"articleBody, articleSection, author, dateModified, datePublished, description, editor, endDate, eventAttendanceMode, eventStatus, headline, image, inLanguage, keywords, location, mainEntity, mainEntityOfPage, name, offers, organizer, performer, publisher, startDate, thumbnailUrl, timeRequired, url, wordCount",12,5965721,0.00020114919889817174
+"about, audience, awayTeam, competitor, description, eventStatus, homeTeam, location, name, startDate, url",12,5965721,0.00020114919889817174
+"audience, competitor, description, endDate, location, name, offers, startDate, url",12,5965721,0.00020114919889817174
+"awayTeam, description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sameAs, startDate, subjectOf, superEvent, url",12,5965721,0.00020114919889817174
+"description, endDate, eventAttendanceMode, eventStatus, image, isAccessibleForFree, location, name, offers, organizer, performer, startDate, url",12,5965721,0.00020114919889817174
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, superEvent, url",11,5965721,0.0001843867656566574
+"eventStatus, image, name, organizer",11,5965721,0.0001843867656566574
+"description, image, location, name, offers, performer, startDate",11,5965721,0.0001843867656566574
+"location, name, sport, startDate, subEvent",11,5965721,0.0001843867656566574
+"competitor, location, name, organizer, performer, startDate",11,5965721,0.0001843867656566574
+"competitor, location, name, publication, sport, startDate",11,5965721,0.0001843867656566574
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, name, organizer, startDate, url",11,5965721,0.0001843867656566574
+"awayteam, hometeam, location, name, sport, startDate",11,5965721,0.0001843867656566574
+"name, performers, score",11,5965721,0.0001843867656566574
+"description, duration, location, name, startDate",11,5965721,0.0001843867656566574
+"description, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate",11,5965721,0.0001843867656566574
+"alternateName, description, image, keywords, location, mainEntityOfPage, name, sport, startDate, url",11,5965721,0.0001843867656566574
+"awayTeam, description, homeTeam, image, location, maximumAttendeeCapacity, name, sport, startDate, url",11,5965721,0.0001843867656566574
+"doorTime, image, location, name, offers, startDate, typicalAgeRange, url",11,5965721,0.0001843867656566574
+"description, image, location, name, sport, url",11,5965721,0.0001843867656566574
+"eventStatus, location, name, offers, performers, prediction, result, score, startDate",11,5965721,0.0001843867656566574
+"awayTeam, description, homeTeam, location, startDate, superEvent",11,5965721,0.0001843867656566574
+"description, duration, endDate, location, name, startDate, url",11,5965721,0.0001843867656566574
+"description, endDate, eventAttendanceMode, image, location, name, startDate",11,5965721,0.0001843867656566574
+"description, eventStatus, image, location, name, offers, performer, startDate, url",10,5965721,0.00016762433241514313
+"description, endDate, eventAttendanceMode, eventStatus, keywords, location, name, organizer, sport, startDate",10,5965721,0.00016762433241514313
+"description, endDate, image, location, name, review, startDate, url",10,5965721,0.00016762433241514313
+"about, description, director, endDate, location, mainEntityOfPage, name, offers, startDate, superEvent, url",10,5965721,0.00016762433241514313
+"description, endDate, mainEntityOfPage, name, organizer, startDate",10,5965721,0.00016762433241514313
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate",10,5965721,0.00016762433241514313
+"description, endDate, eventAttendanceMode, image, isAccessibleForFree, location, name, sameAs, startDate, typicalAgeRange, url",10,5965721,0.00016762433241514313
+"alternatename, description, enddate, eventAttendanceMode, eventstatus, image, location, name, offers, organizer, performer, startdate, url",10,5965721,0.00016762433241514313
+"eventStatus, location, mainEntityOfPage, name, offers, organizer, startDate, url",10,5965721,0.00016762433241514313
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, potentialAction, startDate",10,5965721,0.00016762433241514313
+"competitor, endDate, eventAttendanceMode, location, name, startDate",10,5965721,0.00016762433241514313
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, sport, startDate, superEvent, url",10,5965721,0.00016762433241514313
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, isAccessibleForFree, keywords, location, maximumPhysicalAttendeeCapacity, name, offers, organizer, performer, sponsor, startDate, url",10,5965721,0.00016762433241514313
+"broadcastOfEvent, name, startDate",10,5965721,0.00016762433241514313
+"awayTeam, doorTime, homeTeam, location, name, sport",10,5965721,0.00016762433241514313
+"awayTeam, description, endDate, homeTeam, image, location, name, performer, sport, startDate",10,5965721,0.00016762433241514313
+"awayTeam, description, duration, eventStatus, homeTeam, location, name, startDate, url",9,5965721,0.0001508618991736288
+"competitor, description, endDate, image, location, name, organizer, startDate, url",9,5965721,0.0001508618991736288
+"awayTeam, description, homeTeam, location, name, sport, url",9,5965721,0.0001508618991736288
+"description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, performers, startDate, subEvent, superEvent, url",9,5965721,0.0001508618991736288
+"awayTeam, description, eventStatus, homeTeam, inLanguage, location, name, startDate, url",9,5965721,0.0001508618991736288
+"competitor, description, eventAttendanceMode, eventStatus, location, name, sport, startDate",9,5965721,0.0001508618991736288
+"awayTeam, description, endDate, homeTeam, image, name, offers, startDate, url",9,5965721,0.0001508618991736288
+"endDate, eventAttendanceMode, eventStatus, keywords, location, name, organizer, sport, startDate",9,5965721,0.0001508618991736288
+"attendee, location, name, startDate, subEvent",9,5965721,0.0001508618991736288
+"location, name, url",9,5965721,0.0001508618991736288
+"description, duration, endDate, eventStatus, image, location, name, startDate, url",9,5965721,0.0001508618991736288
+"description, endDate, eventAttendanceMode, eventStatus, location, maximumAttendeeCapacity, name, offers, startDate, url",9,5965721,0.0001508618991736288
+"awayTeam, homeTeam, image, location, name, performer, review, startDate, subEvent, subjectOf, url",9,5965721,0.0001508618991736288
+"AdditionalType, awayteam, endDate, hometeam, image, location, name, startDate, url",9,5965721,0.0001508618991736288
+"description, endDate, eventStatus, image, location, name, sport, startDate",9,5965721,0.0001508618991736288
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, startDate, url",9,5965721,0.0001508618991736288
+"description, doorTime, eventAttendanceMode, location, name, offers, performer, startDate, url",9,5965721,0.0001508618991736288
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, performer, previousStartDate, startDate",8,5965721,0.0001340994659321145
+"description, endDate, location, mainEntityOfPage, name, organizer, sameAs, startDate",8,5965721,0.0001340994659321145
+"awayTeam, description, eventStatus, homeTeam, image, location, name, offers, performer, previousStartDate, startDate, url",8,5965721,0.0001340994659321145
+"image, location, name, telephone, url",8,5965721,0.0001340994659321145
+"alternateName, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, sport, startDate",8,5965721,0.0001340994659321145
+"audience, description, image, name, offers, url",8,5965721,0.0001340994659321145
+"competitor, description, endDate, eventStatus, image, location, name, organizer, performer, result, startDate",8,5965721,0.0001340994659321145
+"description, endDate, eventAttendanceMode, eventStatus, image, location, mainEntityOfPage, name, organizer, performer, sameAs, startDate, subEvent, url",8,5965721,0.0001340994659321145
+"author, dateCreated, dateModified, description, eventSchedule, identifier, image, isAccessibleForFree, keywords, location, name, organizer, provider, sourceOrganization, startDate",8,5965721,0.0001340994659321145
+"endDate, location, name, offers, organizer, startDate, url",8,5965721,0.0001340994659321145
+"endDate, image, location, name, organizer, sameAs, startDate",8,5965721,0.0001340994659321145
+"description, endDate, eventStatus, image, location, name, organizer, sport, startDate",8,5965721,0.0001340994659321145
+"description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, startDate, url",8,5965721,0.0001340994659321145
+"awayTeam, description, endDate, eventStatus, homeTeam, location, mainEntityOfPage, name, startDate",8,5965721,0.0001340994659321145
+"Organizer, competitor, endDate, image, location, name, startDate, url",8,5965721,0.0001340994659321145
+"awayTeam, homeTeam, location, name, startDate, summary, url",8,5965721,0.0001340994659321145
+"description, image, logo, name, sameAs, url",8,5965721,0.0001340994659321145
+"description, logo, name, url",8,5965721,0.0001340994659321145
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, startDate, url",8,5965721,0.0001340994659321145
+"competitor, description, endDate, eventStatus, location, name, startDate",8,5965721,0.0001340994659321145
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sponsor, sport, startDate, url",8,5965721,0.0001340994659321145
+"about, awayTeam, description, endDate, eventStatus, homeTeam, image, location, name, organizer, sport, startDate, url",7,5965721,0.00011733703269060019
+"Organization, awayTeam, description, endDate, eventStatus, homeTeam, location, name, startDate",7,5965721,0.00011733703269060019
+"address, description, endDate, image, location, name, performer, startDate, url",7,5965721,0.00011733703269060019
+"awayTeam, description, homeTeam, startDate, superEvent",7,5965721,0.00011733703269060019
+"about, alternateName, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, mainEntityOfPage, name, organizer, performer, startDate",7,5965721,0.00011733703269060019
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, location, name, previousStartDate, review, startDate, url",7,5965721,0.00011733703269060019
+"alternateName, name, superEvent, url",7,5965721,0.00011733703269060019
+"comment, competitor, endDate, eventAttendanceMode, homeTeam, image, location, name, organizer, performer, startDate",7,5965721,0.00011733703269060019
+"addressCountry, addressLocality, name, startDate",7,5965721,0.00011733703269060019
+"description, endDate, location, name, offers, organizer, startDate",7,5965721,0.00011733703269060019
+"description, duration, eventStatus, name, performer, sameAs, startDate, superEvent, url",7,5965721,0.00011733703269060019
+"description, endDate, image, location, mainEntityOfPage, name, startDate",7,5965721,0.00011733703269060019
+"duration, endDate, eventStatus, homeTeam, location, name, startDate",7,5965721,0.00011733703269060019
+"address, alternateName, logo, name, sameAs, url",7,5965721,0.00011733703269060019
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, sport, startDate, url",7,5965721,0.00011733703269060019
+"endDate, eventStatus, image, location, name, startDate",7,5965721,0.00011733703269060019
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate, url",7,5965721,0.00011733703269060019
+"additionalType, awayTeam, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, performer, startDate, url",7,5965721,0.00011733703269060019
+"endDate, image, location, name, performer, startDate, url",7,5965721,0.00011733703269060019
+"breadcrumb, dateModified, datePublished, description, endDate, eventAttendanceMode, eventStatus, geo, image, inLanguage, isPartOf, location, name, offers, organizer, photo, potentialAction, startDate, url",7,5965721,0.00011733703269060019
+"doorTime, endDate, eventStatus, image, location, name, performers, previousStartDate, startDate, typicalAgeRange, url",7,5965721,0.00011733703269060019
+"description, eventAttendanceMode, image, location, name, offers, organizer, startDate",7,5965721,0.00011733703269060019
+"description, endDate, image, location, name, performer, sameAs, startDate, url",7,5965721,0.00011733703269060019
+"description, endDate, eventStatus, identifier, image, location, name, startDate, url",7,5965721,0.00011733703269060019
+"awayTeam, description, eventAttendanceMode, homeTeam, image, name, organizer, startDate, url",7,5965721,0.00011733703269060019
+"awayTeam, competitor, description, endDate, homeTeam, image, location, name, startDate, url",7,5965721,0.00011733703269060019
+"description, endDate, location, mainEntityOfPage, name, startDate",6,5965721,0.00010057459944908587
+"description, endDate, eventAttendanceMode, eventStatus, identifier, image, keywords, location, maximumAttendeeCapacity, name, organizer, sport, startDate, url",6,5965721,0.00010057459944908587
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, startDate, url",6,5965721,0.00010057459944908587
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, sport, startDate, superEvent, url",6,5965721,0.00010057459944908587
+"awayTeam, endDate, homeTeam, image, location, name, offers, performer, startDate",6,5965721,0.00010057459944908587
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, sport, startDate, url",6,5965721,0.00010057459944908587
+"description, location, name, performer",6,5965721,0.00010057459944908587
+"about, description, endDate, eventAttendanceMode, eventStatus, location, name, startDate",6,5965721,0.00010057459944908587
+"description, endDate, eventAttendanceMode, eventStatus, location, name, sport, startDate, url",6,5965721,0.00010057459944908587
+"description, endDate, eventAttendanceMode, location, name, startDate",6,5965721,0.00010057459944908587
+"contributor, description, endDate, eventAttendanceMode, eventStatus, givenName, height, image, location, logo, name, offers, organizer, performer, startDate, url, width",6,5965721,0.00010057459944908587
+"Location, Name, Organizer, StartDate, SubEvent",6,5965721,0.00010057459944908587
+"attendee, location, name, offers, startDate, url",6,5965721,0.00010057459944908587
+"awayTeam, homeTeam, logo, startDate",6,5965721,0.00010057459944908587
+"address, description, endDate, name, startDate, url",6,5965721,0.00010057459944908587
+"about, awayTeam, endDate, homeTeam, image, location, name, offers, sport, startDate, url, validThrough",6,5965721,0.00010057459944908587
+"eventAttendanceMode, eventStatus, location, name, organizer, startDate, url",6,5965721,0.00010057459944908587
+"endDate, eventStatus, location, name, startDate, url",6,5965721,0.00010057459944908587
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, previousStartDate, startDate, url",6,5965721,0.00010057459944908587
+"competitor, description, endDate, eventStatus, location, name, performer, startDate, url",6,5965721,0.00010057459944908587
+"awayTeam, description, homeTeam, image, inLanguage, location, name, startDate, url",6,5965721,0.00010057459944908587
+"awayTeam, description, eventStatus, homeTeam, inLanguage, location, name, startDate",6,5965721,0.00010057459944908587
+"SameAs, description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate, url",6,5965721,0.00010057459944908587
+superEvent,6,5965721,0.00010057459944908587
+"awayTeam, homeTeam",6,5965721,0.00010057459944908587
+subEvent,5,5965721,8.381216620757157e-05
+"endDate, image, location, name, organizer, startDate",5,5965721,8.381216620757157e-05
+"description, endDate, eventAttendanceMode, eventStatus, eventTimezone, image, location, name, offers, organizer, startDate, url",5,5965721,8.381216620757157e-05
+"name, startDate, subEvent",5,5965721,8.381216620757157e-05
+"EventAttendanceMode, EventStatus, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, name, offers, organizer, performer, sport, startDate, url",5,5965721,8.381216620757157e-05
+"image, location, name",5,5965721,8.381216620757157e-05
+"description, inLanguage, location, name, url",5,5965721,8.381216620757157e-05
+"awayTeam, description, homeTeam, location, name",5,5965721,8.381216620757157e-05
+"awayTeam, eventAttendanceMode, homeTeam, location, name, startDate",5,5965721,8.381216620757157e-05
+"description, endDate, image, location, name, startDate, telephone, url",5,5965721,8.381216620757157e-05
+"awayTeam, homeTeam, name, startDate, url",5,5965721,8.381216620757157e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, maximumAttendeeCapacity, name, offers, organizer, sport, startDate, superEvent, url",5,5965721,8.381216620757157e-05
+"competitor, description, endDate, eventAttendanceMode, eventStatus, name, startDate",5,5965721,8.381216620757157e-05
+"awayTeam, description, eventAttendanceMode, homeTeam, location, name, startDate, url",5,5965721,8.381216620757157e-05
+"endDate, eventStatus, image, location, name, price, startDate",5,5965721,8.381216620757157e-05
+"description, duration, endDate, image, location, name, performer, startDate, url",5,5965721,8.381216620757157e-05
+"awayTeam, doorTime, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performers, sport, startDate, url",5,5965721,8.381216620757157e-05
+"competitor, description, eventAttendanceMode, eventStatus, image, keywords, location, name, offers, performer, startDate",5,5965721,8.381216620757157e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, previousStartDate, review, startDate, url",5,5965721,8.381216620757157e-05
+"name, performer",5,5965721,8.381216620757157e-05
+"competitor, description, endDate, eventStatus, image, location, name, startDate",5,5965721,8.381216620757157e-05
+"AdditionalType, awayteam, endDate, hometeam, location, name, startDate, url",5,5965721,8.381216620757157e-05
+"address, awayTeam, description, homeTeam, name, startDate",5,5965721,8.381216620757157e-05
+"EventStatus, description, endDate, eventAttendanceMode, image, isAccessibleForFree, location, name, startDate, url",5,5965721,8.381216620757157e-05
+"audience, description, endDate, location, name, offers, startDate, url",5,5965721,8.381216620757157e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, sport, startDate, subEvent, url",5,5965721,8.381216620757157e-05
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, previousStartDate, url",5,5965721,8.381216620757157e-05
+"addressLocality, addressRegion, description, logo, name, postalCode, streetAddress, telephone, url",5,5965721,8.381216620757157e-05
+"endDate, eventStatus, location, mainEntityOfPage, name, offers, organizer, startDate, url",5,5965721,8.381216620757157e-05
+"comment, description, image, location, name, startDate",5,5965721,8.381216620757157e-05
+"description, eventStatus, image, location, name, startDate",4,5965721,6.704973296605725e-05
+"image, location, name, offers, startDate, url",4,5965721,6.704973296605725e-05
+"aggregateRating, description, endDate, image, location, name, review, startDate, url",4,5965721,6.704973296605725e-05
+"description, endDate, image, location, name, offers, sameAs, startDate, url",4,5965721,6.704973296605725e-05
+"competitor, description, endDate, eventStatus, image, location, name, offers, startDate, url",4,5965721,6.704973296605725e-05
+"endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate, url",4,5965721,6.704973296605725e-05
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate",4,5965721,6.704973296605725e-05
+"awayTeam, description, eventStatus, homeTeam, image, location, name, performer, startDate, url",4,5965721,6.704973296605725e-05
+"awayTeam, description, endDate, homeTeam, mainEntityOfPage, name, startDate",4,5965721,6.704973296605725e-05
+"description, duration, endDate, location, name, organizer, startDate, url",4,5965721,6.704973296605725e-05
+"endDate, eventAttendanceMode, location, name, performer, startDate",4,5965721,6.704973296605725e-05
+"eventStatus, performer, startDate",4,5965721,6.704973296605725e-05
+"awayTeam, homeTeam, inLanguage, location, name, startDate",4,5965721,6.704973296605725e-05
+"aggregateRating, alternateName, endDate, eventSchedule, eventStatus, image, location, name, offers, startDate",4,5965721,6.704973296605725e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, review, startDate, url",4,5965721,6.704973296605725e-05
+"description, endDate, eventStatus, name, startDate, url",4,5965721,6.704973296605725e-05
+"audience, description, image, name, url",4,5965721,6.704973296605725e-05
+"endDate, image, name, performer, startDate, url",4,5965721,6.704973296605725e-05
+"comment, endDate, location, name, startDate, subEvent",4,5965721,6.704973296605725e-05
+"description, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate",4,5965721,6.704973296605725e-05
+"comment, description, endDate, image, location, name, startDate, url",4,5965721,6.704973296605725e-05
+"awayTeam, homeTeam, image, inLanguage, location, name, startDate, url",4,5965721,6.704973296605725e-05
+"eventStatus, homeTeam, location, name, startDate, url",4,5965721,6.704973296605725e-05
+"description, disambiguatingDescription, eventStatus, isAccessibleForFree, location, name, performer, startDate, typicalAgeRange, url, workPerformed",4,5965721,6.704973296605725e-05
+"description, endDate, image, location, name, offers, priceRange, startDate, telephone, url",4,5965721,6.704973296605725e-05
+"description, endDate, eventStatus, image, location, name, performers, startDate",4,5965721,6.704973296605725e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, mainEntityOfPage, name, offers, organizer, performer, review, startDate",4,5965721,6.704973296605725e-05
+"breadcrumb, dateModified, datePublished, description, endDate, eventAttendanceMode, eventStatus, geo, image, inLanguage, isPartOf, location, name, offers, organizer, photo, potentialAction, primaryImageOfPage, startDate, thumbnailUrl, url",4,5965721,6.704973296605725e-05
+"competitor, description, image, location, name, performer, startDate",4,5965721,6.704973296605725e-05
+"awayTeam, homeTeam, superEvent",4,5965721,6.704973296605725e-05
+"address, description, image, name, startDate, url",4,5965721,6.704973296605725e-05
+"awayTeam, homeTeam, location, startDate, url",4,5965721,6.704973296605725e-05
+"alternateName, endDate, eventAttendanceMode, eventSchedule, eventStatus, image, location, name, offers, startDate",4,5965721,6.704973296605725e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, startDate",4,5965721,6.704973296605725e-05
+"description, image",4,5965721,6.704973296605725e-05
+"competitor, description, location, name, sport, startDate, url",4,5965721,6.704973296605725e-05
+"eventStatus, sport, url",4,5965721,6.704973296605725e-05
+"awayEquipes, class=, despan, homeEquipes, location, name, startDate, url",4,5965721,6.704973296605725e-05
+"broadcastOfEvent, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, previousStartDate, startDate",4,5965721,6.704973296605725e-05
+"description, doorTime, location, name, startDate, url",4,5965721,6.704973296605725e-05
+"awayTeam, competitor, description, endDate, eventStatus, homeTeam, image, location, name, sport, startDate, url",4,5965721,6.704973296605725e-05
+"competitor, description, endDate, eventStatus, keywords, location, name, organizer, sport, startDate, url",4,5965721,6.704973296605725e-05
+"awayTeam, description, endDate, homeTeam, location, name, performers, startDate, url",3,5965721,5.0287299724542936e-05
+"awayTeam, competitor, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sport, startDate, url",3,5965721,5.0287299724542936e-05
+"Performer, description, endDate, image, location, name, organizer, startDate, subEvent",3,5965721,5.0287299724542936e-05
+"SameAs, location, name, startDate",3,5965721,5.0287299724542936e-05
+"StartTime, awayTeam, description, homeTeam, location, name, startDate, url",3,5965721,5.0287299724542936e-05
+"competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, sport, startDate",3,5965721,5.0287299724542936e-05
+"endDate, image, location, name, sameAs, startDate",3,5965721,5.0287299724542936e-05
+"awayTeam, description, endDate, homeTeam, image, location, name, organizer, startDate, url",3,5965721,5.0287299724542936e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, sport, startDate",3,5965721,5.0287299724542936e-05
+"endDate, name, startDate, subEvent",3,5965721,5.0287299724542936e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, previousStartDate, startDate",3,5965721,5.0287299724542936e-05
+"description, duration, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, remainingAttendeeCapacity, startDate, url",3,5965721,5.0287299724542936e-05
+"awayTeam, homeTeam, location, name, offers, startDate, url",3,5965721,5.0287299724542936e-05
+"SubEvent, SuperEvent, alternateName, description, endDate, eventAttendanceMode, eventstatus, image, location, name, offers, organizer, performer, sport, startDate, url",3,5965721,5.0287299724542936e-05
+"dateCreated, dateModified, description, eventSchedule, identifier, isAccessibleForFree, keywords, location, name, organizer, provider, sourceOrganization, startDate",3,5965721,5.0287299724542936e-05
+"description, endDate, location, mainEntityOfPage, name, organizer, startDate",3,5965721,5.0287299724542936e-05
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, sport, startDate, url",3,5965721,5.0287299724542936e-05
+"brand, description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, review, startDate, url",3,5965721,5.0287299724542936e-05
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer",3,5965721,5.0287299724542936e-05
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, identifier, location, name, startDate, url",3,5965721,5.0287299724542936e-05
+"SameAs, alternatename, description, endDate, eventStatus, location, name, organizer, sport, startDate",3,5965721,5.0287299724542936e-05
+"name, organizer, url",3,5965721,5.0287299724542936e-05
+"author, dateCreated, dateModified, description, endDate, eventSchedule, identifier, keywords, location, name, organizer, provider, sourceOrganization, startDate, url",3,5965721,5.0287299724542936e-05
+"breadcrumb, name, url",3,5965721,5.0287299724542936e-05
+"description, location, name, sport, startDate",3,5965721,5.0287299724542936e-05
+"description, duration, endDate, eventAttendanceMode, image, isAccessibleForFree, location, name, organizer, startDate, url",3,5965721,5.0287299724542936e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, mainEntityOfPage, name, offers, startDate",3,5965721,5.0287299724542936e-05
+"description, endDate, location, name, offers, performer, startDate",3,5965721,5.0287299724542936e-05
+"about, description, director, endDate, location, mainEntityOfPage, name, offers, startDate, url",3,5965721,5.0287299724542936e-05
+"description, endDate, eventAttendanceMode, location, name, performer, startDate, url",3,5965721,5.0287299724542936e-05
+"alternateName, enddate, location, name, organizer, startdate",3,5965721,5.0287299724542936e-05
+keywords,3,5965721,5.0287299724542936e-05
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, review, startDate",3,5965721,5.0287299724542936e-05
+"description, endDate, location, mainEntityOfPage, name, offers, organizer, sameAs, startDate",3,5965721,5.0287299724542936e-05
+"awayTeam, description, homeTeam, image, name, sport, startDate, url",3,5965721,5.0287299724542936e-05
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, startDate, typicalAgeRange, url",3,5965721,5.0287299724542936e-05
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, name, organizer, performer, sport, startDate",3,5965721,5.0287299724542936e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, maximumAttendeeCapacity, name, offers, organizer, sport, startDate, url",3,5965721,5.0287299724542936e-05
+"description, duration, endDate, image, name, offers, organizer, startDate, url",3,5965721,5.0287299724542936e-05
+"alternateName, enddate, location, name, startdate",3,5965721,5.0287299724542936e-05
+"about, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, identifier, image, location, name, startDate, url",3,5965721,5.0287299724542936e-05
+"about, endDate, name, startDate",3,5965721,5.0287299724542936e-05
+"awayTeam, doorTime, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sponsor, sport, startDate, url",3,5965721,5.0287299724542936e-05
+"awayTeam, description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sameAs, startDate, url",3,5965721,5.0287299724542936e-05
+"awayTeam, endDate, homeTeam, image, location, name, offers, sport, startDate",3,5965721,5.0287299724542936e-05
+"audience, competitor, description, endDate, image, location, name, offers, startDate, url",3,5965721,5.0287299724542936e-05
+"description, endDate, eventAttendanceMode, image, location, name, offers, organizer, startDate, url",3,5965721,5.0287299724542936e-05
+"endDate, homeTeam, location, startDate",3,5965721,5.0287299724542936e-05
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, previousStartDate, startDate",3,5965721,5.0287299724542936e-05
+"competitor, location, name, url",3,5965721,5.0287299724542936e-05
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, url",3,5965721,5.0287299724542936e-05
+"AdditionalType, awayteam, description, endDate, eventAttendanceMode, eventStatus, hometeam, location, name, startDate, url",3,5965721,5.0287299724542936e-05
+"address, geo, image, name, sameAs, telephone, url",3,5965721,5.0287299724542936e-05
+"alternateName, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, previousStartDate, sport, startDate, url",3,5965721,5.0287299724542936e-05
+"description, inLanguage, mainEntityOfPage, name, url",3,5965721,5.0287299724542936e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, mainEntityOfPage, name, organizer, performer, startDate",3,5965721,5.0287299724542936e-05
+"awayTeam, description, homeTeam, image, location, name, offers, startDate",2,5965721,3.3524866483028624e-05
+"description, duration, image, location, name, startDate",2,5965721,3.3524866483028624e-05
+"author, dateCreated, dateModified, description, endDate, eventSchedule, identifier, image, keywords, license, location, name, organizer, provider, sourceOrganization, startDate, url",2,5965721,3.3524866483028624e-05
+"aggregateRating, doorTime, endDate, isAccessibleForFree, location, name, performer, startDate, url",2,5965721,3.3524866483028624e-05
+"description, doorTime, image, location, name, offers, performer, startDate",2,5965721,3.3524866483028624e-05
+"alternateName, eventAttendanceMode, eventStatus, image, location, name",2,5965721,3.3524866483028624e-05
+"competitor, endDate, eventAttendanceMode, homeTeam, image, location, name, startDate",2,5965721,3.3524866483028624e-05
+"endDate, homeTeam, image, location, name, organizer, sameAs, startDate",2,5965721,3.3524866483028624e-05
+"endDate, homeTeam, location, performer, startDate",2,5965721,3.3524866483028624e-05
+"aggregateRating, isAccessibleForFree, location, name, performer, url",2,5965721,3.3524866483028624e-05
+"description, review",2,5965721,3.3524866483028624e-05
+"description, image, inLanguage, name, url",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, sport, startDate",2,5965721,3.3524866483028624e-05
+"alternateName, competitor, description, endDate, eventAttendanceMode, eventStatus, identifier, image, keywords, location, maximumAttendeeCapacity, name, organizer, sport, startDate, superEvent, url",2,5965721,3.3524866483028624e-05
+"competitor, description, endDate, eventAttendanceMode, eventStatus, identifier, image, keywords, location, maximumAttendeeCapacity, name, organizer, sport, startDate, superEvent",2,5965721,3.3524866483028624e-05
+"alternateName, description, inLanguage, name",2,5965721,3.3524866483028624e-05
+"homeTeam, name",2,5965721,3.3524866483028624e-05
+"eventAttendanceMode, eventStatus, location, name, startDate",2,5965721,3.3524866483028624e-05
+"description, image, name, startDate, url",2,5965721,3.3524866483028624e-05
+"name, reviews, startDate",2,5965721,3.3524866483028624e-05
+"competitor, description, eventAttendanceMode, eventStatus, location, name, performer",2,5965721,3.3524866483028624e-05
+"competitor, description, eventAttendanceMode, eventStatus, name, performer",2,5965721,3.3524866483028624e-05
+"eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate",2,5965721,3.3524866483028624e-05
+"competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performer, startDate, url",2,5965721,3.3524866483028624e-05
+"description, homeTeam, name, startDate, url",2,5965721,3.3524866483028624e-05
+"doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, sport, startDate, subEvent, url",2,5965721,3.3524866483028624e-05
+"competitor, description, endDate, image, location, name, sport, startDate, subEvent, url",2,5965721,3.3524866483028624e-05
+"location, sport, startDate",2,5965721,3.3524866483028624e-05
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, previousStartDate, startDate, url",2,5965721,3.3524866483028624e-05
+"endDate, location, startDate",2,5965721,3.3524866483028624e-05
+"attendee, name, startDate",2,5965721,3.3524866483028624e-05
+"Organization, description, endDate, eventStatus, location, name, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, homeTeam, location, name, recordedIn, startDate",2,5965721,3.3524866483028624e-05
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, performer, startDate",2,5965721,3.3524866483028624e-05
+"addressLocality, addressRegion, description, endDate, image, location, name, performer, postalCode, startDate, streetAddress",2,5965721,3.3524866483028624e-05
+"competitor, endDate, eventStatus, location, name, result, startDate",2,5965721,3.3524866483028624e-05
+"comment, eventAttendanceMode, image, location, name",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, location, name, organizer, sport, startDate",2,5965721,3.3524866483028624e-05
+"PriceSpecification, availabilityEnds, description, image, location, name, offers, startDate",2,5965721,3.3524866483028624e-05
+"description, endDate, image, isAccessibleForFree, location, name, offers, potentialAction, startDate, url",2,5965721,3.3524866483028624e-05
+"name, startDate, superEvent",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate",2,5965721,3.3524866483028624e-05
+sport,2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, keywords, location, name, offers, startDate, url",2,5965721,3.3524866483028624e-05
+"about, description, name, startDate",2,5965721,3.3524866483028624e-05
+"endDate, eventStatus, name, startDate, url",2,5965721,3.3524866483028624e-05
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, name, organizer, startDate, url",2,5965721,3.3524866483028624e-05
+"endDate, location, name, organizer, startDate, subEvent",2,5965721,3.3524866483028624e-05
+"name, subEvent",2,5965721,3.3524866483028624e-05
+"endDate, image, location, name, startDate, title, url",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, performers, startDate, url",2,5965721,3.3524866483028624e-05
+"duration, location, name, offers, startDate, url",2,5965721,3.3524866483028624e-05
+"description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, image, name, offers, organizer, performer, sameAs, startDate, superEvent, url",2,5965721,3.3524866483028624e-05
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, url",2,5965721,3.3524866483028624e-05
+"competitor, description, endDate, image, location, name, offers, performer, startDate, url",2,5965721,3.3524866483028624e-05
+"dateCreated, dateModified, description, endDate, eventSchedule, identifier, image, keywords, location, name, provider, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performers, sport, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, url",2,5965721,3.3524866483028624e-05
+"description, endDate, mainEntityOfPage, name, offers, organizer, sameAs, startDate",2,5965721,3.3524866483028624e-05
+"awayTeam, description, homeTeam, image, location, name",2,5965721,3.3524866483028624e-05
+"awayTeam, description, endDate, eventStatus, homeTeam, name, sport, startDate",2,5965721,3.3524866483028624e-05
+"endDate, eventStatus, name, startDate",2,5965721,3.3524866483028624e-05
+"description, endDate, location, name, offers, organizer, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, startDate",2,5965721,3.3524866483028624e-05
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, sport, startDate",2,5965721,3.3524866483028624e-05
+"awayTeam, description, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, sport, startDate",2,5965721,3.3524866483028624e-05
+"about, endDate, image, name, organizer, sport, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, competitor, description, endDate, eventSchedule, homeTeam, location, name, sport, startDate",2,5965721,3.3524866483028624e-05
+"description, eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate",2,5965721,3.3524866483028624e-05
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performer, sport, startDate",2,5965721,3.3524866483028624e-05
+"address, description, image, logo, name, sameAs, telephone, url",2,5965721,3.3524866483028624e-05
+"description, image, location, mainEntityOfPage, name",2,5965721,3.3524866483028624e-05
+"awayTeam, description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, sameAs, sponsor, startDate, superEvent, url",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, sport, startDate",2,5965721,3.3524866483028624e-05
+potentialAction,2,5965721,3.3524866483028624e-05
+"Name, awayteam, hometeam, location, startdate",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, maximumAttendeeCapacity, name, offers, sport, startDate, url",2,5965721,3.3524866483028624e-05
+"description, location, name, organizer, startDate",2,5965721,3.3524866483028624e-05
+"description, eventAttendanceMode, eventStatus, image, location, name, organizer, url",2,5965721,3.3524866483028624e-05
+"endDate, eventAttendanceMode, image, location, name, performer, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, previousStartDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, description, endDate, eventStatus, homeTeam, location, name, startDate",2,5965721,3.3524866483028624e-05
+"EventStatus, description, endDate, eventAttendanceMode, homeTeam, image, location, name, offers, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, performer, sport, startDate, url",2,5965721,3.3524866483028624e-05
+"competitor, endDate, location, name, startDate, url",2,5965721,3.3524866483028624e-05
+"Subevent, alternatename, description, enddate, eventstatus, location, name, performer, sameas, startdate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, location, name, offers, organizer, performers, sponsor, sport, startDate, url",2,5965721,3.3524866483028624e-05
+"name, offers, performer",2,5965721,3.3524866483028624e-05
+"name, subEvents",2,5965721,3.3524866483028624e-05
+"about, description, image, location, name, startDate, url",2,5965721,3.3524866483028624e-05
+"competitor, name, sport, startDate, url",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, performers, startDate, url",2,5965721,3.3524866483028624e-05
+"description, endDate, eventAttendanceMode, image, location, name, organizer, startDate",2,5965721,3.3524866483028624e-05
+"aggregateRating, alternateName, eventStatus, image, name",2,5965721,3.3524866483028624e-05
+"competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performer, sponsor, startDate, url",2,5965721,3.3524866483028624e-05
+"awayTeam, description, doorTime, endDate, eventStatus, homeTeam, image, location, name, offers, startDate, url",2,5965721,3.3524866483028624e-05
+"EventStatus, alternateName, enddate, image, location, name, startdate, url",2,5965721,3.3524866483028624e-05
+"eventAttendanceMode, eventStatus, location, name, offers, startDate, url, workPerformed",2,5965721,3.3524866483028624e-05
+"comment, description, image, location, name, startDate, url",1,5965721,1.6762433241514312e-05
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, mainEntityOfPage, name, organizer, performer, sport, startDate, superEvent",1,5965721,1.6762433241514312e-05
+"doorTime, eventAttendanceMode, eventStatus, identifier, image, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventStatus, location, name, startDate, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"alternateName, inLanguage, name, sameAs, url",1,5965721,1.6762433241514312e-05
+"breadcrumb, dateModified, datePublished, description, endDate, eventAttendanceMode, eventStatus, geo, hasMap, image, inLanguage, isPartOf, location, name, offers, organizer, photo, potentialAction, primaryImageOfPage, startDate, thumbnailUrl, url",1,5965721,1.6762433241514312e-05
+"alternateName, description, image, inLanguage, name, sameAs, url",1,5965721,1.6762433241514312e-05
+"description, eventStatus, image, location, name, offers, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"description, doorTime, endDate, eventStatus, image, location, name, offers, organizer, performer, startDate, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"availableLanguage, dateCreated, dateModified, description, endDate, eventSchedule, identifier, image, isAccessibleForFree, keywords, location, name, organizer, provider, sourceOrganization, startDate",1,5965721,1.6762433241514312e-05
+"homeTeam, logo, startDate, url",1,5965721,1.6762433241514312e-05
+"breadcrumb, dateModified, datePublished, description, endDate, eventAttendanceMode, eventStatus, geo, image, inLanguage, isPartOf, location, name, offers, organizer, photo, photos, potentialAction, startDate, url",1,5965721,1.6762433241514312e-05
+"eventAttendanceMode, eventStatus, name",1,5965721,1.6762433241514312e-05
+"description, duration, endDate, image, isAccessibleForFree, name, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"endDate, eventAttendanceMode, image, location, name, offers, performer, startDate, url",1,5965721,1.6762433241514312e-05
+"competitor, endDate, startDate",1,5965721,1.6762433241514312e-05
+"attendee, description, endDate, location, name, startDate, url",1,5965721,1.6762433241514312e-05
+"date, description, endDate, image, location, name, startDate, url",1,5965721,1.6762433241514312e-05
+"image, name, organizer, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, image, isAccessibleForFree, location, name, offers, performer, potentialAction, startDate, url",1,5965721,1.6762433241514312e-05
+"description, homeTeam, name, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, image, isAccessibleForFree, location, mainEntityOfPage, name, startDate, url",1,5965721,1.6762433241514312e-05
+"description, image, name, organizer, startDate",1,5965721,1.6762433241514312e-05
+"description, disambiguatingDescription, endDate, eventAttendanceMode, eventStatus, location, name, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventStatus, image, location, name, offers, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"Sport, alternatename, description, enddate, eventstatus, location, name, startdate, url",1,5965721,1.6762433241514312e-05
+"endDate, location, name, organizer, sameAs, startDate",1,5965721,1.6762433241514312e-05
+"aggregateRating, description, doorTime, endDate, location, maximumAttendeeCapacity, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"additionalType, description, endDate, eventAttendanceMode, eventStatus, image, location, name, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"Subevent, Superevent, alternatename, competitor, description, endDate, eventStatus, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, location, mainEntityOfPage, name, offers, organizer, performer, startDate",1,5965721,1.6762433241514312e-05
+"doorTime, endDate, location, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"date, description, endDate, location, name, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, image, location, name, offers, organizer, performer, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, sport, startDate, subEvent",1,5965721,1.6762433241514312e-05
+"aggregateRating, description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, review, startDate, url",1,5965721,1.6762433241514312e-05
+"awayTeam, description, homeTeam, image, mainEntityOfPage, name, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, performer, previousStartDate, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, location, name, organizer, startDate",1,5965721,1.6762433241514312e-05
+"endDate, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, description, eventStatus, homeTeam, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"about, name",1,5965721,1.6762433241514312e-05
+"Organization, description, endDate, eventStatus, homeTeam, location, logo, name, startDate, url",1,5965721,1.6762433241514312e-05
+"awayTeam, homeTeam, location, logo, name, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventStatus, image, location, name, offers, organizer, performer, startDate",1,5965721,1.6762433241514312e-05
+"description, eventStatus, name, organizer",1,5965721,1.6762433241514312e-05
+"competitor, description, eventStatus, homeTeam, name, sport, url",1,5965721,1.6762433241514312e-05
+"description, endDate, image, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+eventStatus,1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, performers, startDate",1,5965721,1.6762433241514312e-05
+"aggregateRating, description, endDate, eventStatus, image, location, name, offers, performer, startDate, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"articleSection, author, dateModified, datePublished, description, editor, endDate, eventAttendanceMode, eventStatus, headline, image, inLanguage, keywords, location, mainEntity, mainEntityOfPage, name, offers, organizer, performer, publisher, startDate, thumbnailUrl, timeRequired, url, wordCount",1,5965721,1.6762433241514312e-05
+"eventAttendanceMode, eventStatus, image, location, name, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"URL, about, additionalType, broadcastAffiliateOf, broadcastTimezone, description, endDate, headline, image, location, mentions, name, startDate, videoFormat",1,5965721,1.6762433241514312e-05
+"author, copyrightholder, datemodified, datepublished, description, editor, location, name, publisher, review, sourceorganization",1,5965721,1.6762433241514312e-05
+"author, copyrightholder, datemodified, datepublished, description, editor, name, publisher, review, sourceorganization",1,5965721,1.6762433241514312e-05
+"homeTeam, name, startDate",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, image, location, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"EventStatus, description, endDate, eventAttendanceMode, homeTeam, image, location, name, startDate, url",1,5965721,1.6762433241514312e-05
+"description, eventStatus, image, name, startDate",1,5965721,1.6762433241514312e-05
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, recordedIn, startDate, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"description, doorTime, eventAttendanceMode, eventStatus, identifier, image, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"aggregateRating, image, isAccessibleForFree, location, name, performer, url",1,5965721,1.6762433241514312e-05
+"endDate, eventAttendanceMode, eventStatus, location, name, organizer, sport, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, eventStatus, image, keywords, location, name, performer, startDate, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"attendee, awayTeam, description, endDate, homeTeam, location, name, performer, startDate, url",1,5965721,1.6762433241514312e-05
+"Superevent, alternatename, description, endDate, eventStatus, image, location, name, organizer, performer, sameAs, sport, startDate, subevent, url",1,5965721,1.6762433241514312e-05
+"about, description, endDate, eventStatus, image, location, name, price, startDate",1,5965721,1.6762433241514312e-05
+"eventStatus, startDate",1,5965721,1.6762433241514312e-05
+"endDate, image, location, name, price, startDate",1,5965721,1.6762433241514312e-05
+"disambiguatingDescription, endDate, eventAttendanceMode, image, location, name, organizer, performer, startDate",1,5965721,1.6762433241514312e-05
+"URL, description, endDate, image, location, name, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, isLiveBroadcast, location, name, offers, organizer, performer, potentialAction, startDate, videoFormat",1,5965721,1.6762433241514312e-05
+"description, name, url",1,5965721,1.6762433241514312e-05
+"awayTeam, homeTeam, location, logo, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"Duration, about, isAccessibleForFree, location, name, organizer, startDate, typicalAgeRange",1,5965721,1.6762433241514312e-05
+"awayTeam, competitor, description, eventStatus, homeTeam, name, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"dateCreated, dateModified, description, eventSchedule, identifier, image, keywords, location, name, organizer, provider, sourceOrganization, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, description, homeTeam, location, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"awayTeam, description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, homeTeam, image, name, offers, organizer, performer, sameAs, startDate, superEvent, url",1,5965721,1.6762433241514312e-05
+"location, name, offers, startDate, superEvent",1,5965721,1.6762433241514312e-05
+"competitor, endDate, eventStatus, location, name, performer, startDate, typicalAgeRange",1,5965721,1.6762433241514312e-05
+"competitor, endDate, keywords, location, name, startDate, typicalAgeRange",1,5965721,1.6762433241514312e-05
+"image, location, name, offers, startDate, superEvent",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventStatus, name, sport, startDate",1,5965721,1.6762433241514312e-05
+"awayteam, description, endDate, eventAttendanceMode, eventStatus, hometeam, image, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"Name, awayteam, description, endDate, hometeam, image, location, startdate, url",1,5965721,1.6762433241514312e-05
+"description, eventAttendanceMode, eventStatus, identifier, image, keywords, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"alternateName, description, inLanguage, name, url",1,5965721,1.6762433241514312e-05
+"description, endDate, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"awayTeam, competitor, description, eventStatus, homeTeam, name, sport, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventStatus, location, name, organizer, performer, url",1,5965721,1.6762433241514312e-05
+"enddate, eventAttendanceMode, eventStatus, headline, image, location, name, organizer, startdate, telephone, url",1,5965721,1.6762433241514312e-05
+"endDate, eventAttendanceMode, eventStatus, location, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventAttendanceMode, eventStatus, identifier, image, keywords, location, name, organizer, sport, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, location, name, organizer, sport, startDate, subEvent, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"alternateName, description, inLanguage, name, sameAs, url",1,5965721,1.6762433241514312e-05
+"eventStatus, name, sport, url",1,5965721,1.6762433241514312e-05
+"alternateName, description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, sameAs, startDate, url",1,5965721,1.6762433241514312e-05
+"alternateName, description, endDate, eventAttendanceMode, eventStatus, identifier, image, keywords, location, maximumAttendeeCapacity, name, organizer, sport, startDate, superEvent, url",1,5965721,1.6762433241514312e-05
+"category, description, endDate, name, startDate",1,5965721,1.6762433241514312e-05
+"about, awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, keywords, location, name, organizer, performers, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate, subEvent",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, name, organizer, startDate",1,5965721,1.6762433241514312e-05
+"broadcastService, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, startDate",1,5965721,1.6762433241514312e-05
+"about, description, image, location, name, url",1,5965721,1.6762433241514312e-05
+"EndDate, StartDate, competitor, description, image, location, name",1,5965721,1.6762433241514312e-05
+"SameAs, description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, startDate, subEvent, url",1,5965721,1.6762433241514312e-05
+"awayTeam, description, doorTime, eventAttendanceMode, eventStatus, homeTeam, location, name, organizer, performers, sponsor, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"alternateName, competitor, description, endDate, eventAttendanceMode, eventStatus, image, location, logo, name, performer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"Superevent, alternatename, description, endDate, eventStatus, image, location, name, organizer, sameAs, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, doorTime, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate",1,5965721,1.6762433241514312e-05
+"comment, competitor, endDate, eventAttendanceMode, homeTeam, location, name, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, description, duration, eventStatus, homeTeam, name, startDate, url",1,5965721,1.6762433241514312e-05
+"doorTime, image, location, startDate",1,5965721,1.6762433241514312e-05
+"description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, sameAs, startDate, subEvent, superEvent, url",1,5965721,1.6762433241514312e-05
+"description, doorTime, endDate, eventStatus, image, location, name, offers, organizer, performer, recordedIn, startDate, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, offers, organizer, performer, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, latitude, location, longitude, name, organizer, performer, startDate, url",1,5965721,1.6762433241514312e-05
+"about, endDate, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"eventAttendanceMode, eventStatus, image, location, offers, organizer, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, name, organizer, performer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, isAccessibleForFree, keywords, location, maximumPhysicalAttendeeCapacity, name, offers, organizer, sponsor, startDate, url",1,5965721,1.6762433241514312e-05
+"dateCreated, dateModified, datePublished, description, endDate, image, location, name, offers, sameAs, startDate, url",1,5965721,1.6762433241514312e-05
+"dateCreated, dateModified, datePublished, description, endDate, image, location, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, image, location, name, organizer, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, competitor, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"about, description, doorTime, duration, endDate, eventAttendanceMode, eventStatus, image, inLanguage, isAccessibleForFree, keywords, location, name, organizer, performer, startDate, url",1,5965721,1.6762433241514312e-05
+"enddate, image, location, name, organizer, startdate",1,5965721,1.6762433241514312e-05
+"competitor, description, eventAttendanceMode, eventStatus, location, name, offers, performer",1,5965721,1.6762433241514312e-05
+"description, disambiguatingDescription, endDate, eventAttendanceMode, location, name, organizer, performer, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, sponsor, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"aggregateRating, description, endDate, eventStatus, image, location, name, offers, organizer, sponsor, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, inLanguage, isAccessibleForFree, keywords, location, maximumVirtualAttendeeCapacity, name, offers, organizer, performer, startDate, url",1,5965721,1.6762433241514312e-05
+"EventStatus, description, endDate, eventAttendanceMode, image, location, name, offers, startDate, url",1,5965721,1.6762433241514312e-05
+"endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, startDate",1,5965721,1.6762433241514312e-05
+"SameAs, endDate, eventStatus, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, image, location, name, offers, priceRange, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, performer, previousStartDate, startDate",1,5965721,1.6762433241514312e-05
+"description, eventSchedule, location, name, offers, url",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventStatus, image, inLanguage, location, name, offers, organizer, performer, startDate, typicalAgeRange",1,5965721,1.6762433241514312e-05
+"alternativename, description, eventAttendanceMode, eventStatus, keywords, location, name, organizer, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"disambiguatingDescription, endDate, eventAttendanceMode, location, name, organizer, performer, startDate",1,5965721,1.6762433241514312e-05
+"duration, endDate, image, location, name, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventStatus, image, location, name, offers, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, eventAttendanceMode, eventStatus, location, name, offers, organizer, url",1,5965721,1.6762433241514312e-05
+"description, name, startDate, subEvent",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, potentialAction, startDate, subEvent, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, performer, startDate",1,5965721,1.6762433241514312e-05
+"endDate, eventAttendanceMode, name, startDate, url",1,5965721,1.6762433241514312e-05
+"endDate, eventAttendanceMode, eventStatus, funder, location, name, offers, organizer, performer, startDate, subEvent, url",1,5965721,1.6762433241514312e-05
+"about, description, endDate, eventAttendanceMode, eventStatus, isAccessibleForFree, location, name, startDate, subEvents",1,5965721,1.6762433241514312e-05
+"aggregateRating, description, endDate, eventAttendanceMode, eventStatus, image, location, name, review, url",1,5965721,1.6762433241514312e-05
+"competitor, description, eventStatus, location, name, sport, startDate",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventSchedule, eventStatus, image, isLiveBroadcast, location, name, organizer, startDate, videoFormat",1,5965721,1.6762433241514312e-05
+"image, logo, url",1,5965721,1.6762433241514312e-05
+"awayTeam, competitor, description, homeTeam, name, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, previousStartDate, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"endDate, image, location, name, url",1,5965721,1.6762433241514312e-05
+"aggregateRating, description, endDate, image, location, name, organizer, review, startDate, url",1,5965721,1.6762433241514312e-05
+"location, name, offers, performer, startDate",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventStatus, location, name, offers, organizer, startDate",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventStatus, location, name, performer, startDate, typicalAgeRange, url",1,5965721,1.6762433241514312e-05
+"date, location",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, maximumAttendeeCapacity, name, offers, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, performer, startDate, subEvent",1,5965721,1.6762433241514312e-05
+"description, endDate, mainEntityOfPage, name, organizer, sameAs, startDate",1,5965721,1.6762433241514312e-05
+"endDate, eventStatus, location, mainEntityOfPage, name, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"endDate, location, name, performers, startDate, subEvents",1,5965721,1.6762433241514312e-05
+"competitor, endDate, eventStatus, location, name, offers, startDate",1,5965721,1.6762433241514312e-05
+"author, copyrightHolder, copyrightYear, creator, endDate, eventAttendanceMode, eventStatus, headline, image, inLanguage, location, mainEntityOfPage, name, organizer, performers, publisher, startDate, url",1,5965721,1.6762433241514312e-05
+"contributor, description, endDate, eventAttendanceMode, eventStatus, height, image, location, logo, name, offers, organizer, performer, startDate, url, width",1,5965721,1.6762433241514312e-05
+"awayTeam, homeTeam, location, name, result, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, eventStatus, location, name, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, image, location, mainEntityOfPage, name, organizer, performer, sameAs, startDate, url",1,5965721,1.6762433241514312e-05
+"keywords, subEvent",1,5965721,1.6762433241514312e-05
+"about, awayTeam, description, endDate, homeTeam, location, mainEntityOfPage, name, startDate",1,5965721,1.6762433241514312e-05
+"description, image, inLanguage, name, sameAs, url",1,5965721,1.6762433241514312e-05
+"dateCreated, dateModified, description, eventSchedule, eventStatus, identifier, image, keywords, location, name, organizer, provider, sourceOrganization, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, endDate, homeTeam, location, name, performer, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, endDate, homeTeam, name, performer, startDate",1,5965721,1.6762433241514312e-05
+"description, image, location, name, startDate, subEvent, url",1,5965721,1.6762433241514312e-05
+"description, eventStatus, image, name, url",1,5965721,1.6762433241514312e-05
+"attendee, description, name, startDate",1,5965721,1.6762433241514312e-05
+"awayTeam, doorTime, eventAttendanceMode, eventStatus, homeTeam, image, location, name, organizer, performers, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"alternateName, awayTeam, description, homeTeam, image, inLanguage, keywords, location, mainEntityOfPage, name, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, location, name, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"enddate, image, location, name, startdate, url",1,5965721,1.6762433241514312e-05
+"description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, sameAs, startDate, subEvent, superEvent, url",1,5965721,1.6762433241514312e-05
+"awayTeam, description, eventAttendanceMode, eventStatus, homeTeam, location, name, startDate, superEvent, url",1,5965721,1.6762433241514312e-05
+"description, disambiguatingDescription, name, sport, url",1,5965721,1.6762433241514312e-05
+"availableLanguage, dateCreated, dateModified, description, endDate, eventSchedule, eventStatus, identifier, image, isAccessibleForFree, keywords, location, name, organizer, provider, sourceOrganization, startDate",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventStatus, image, location, name, offers, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, leaderboard, location, name, startDate, url",1,5965721,1.6762433241514312e-05
+"awayTeam, description, endDate, eventStatus, image, location, name, performer, startDate, url",1,5965721,1.6762433241514312e-05
+"description, name, organizer, startDate",1,5965721,1.6762433241514312e-05
+"description, doorTime, image, location, name, performer, startDate, url",1,5965721,1.6762433241514312e-05
+"duration, endDate, location, name, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"potentialAction, startDate",1,5965721,1.6762433241514312e-05
+"doorTime, duration, endDate, eventAttendanceMode, eventStatus, image, inLanguage, isAccessibleForFree, keywords, name, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"awayTeam, description, endDate, homeTeam, image, location, name, sport, startDate",1,5965721,1.6762433241514312e-05
+"description, duration, endDate, eventAttendanceMode, eventStatus, image, isAccessibleForFree, location, name, offers, organizer, startDate",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, image, location, name, performer, startDate",1,5965721,1.6762433241514312e-05
+"description, eventStatus, image, location, name, offers, organizer, startDate",1,5965721,1.6762433241514312e-05
+"endDate, isLiveBroadcast, location, name, startDate",1,5965721,1.6762433241514312e-05
+"endDate, location, name, sport, startDate, url",1,5965721,1.6762433241514312e-05
+"competitor, description, endDate, eventStatus, location, name, offers, organizer, startDate, url",1,5965721,1.6762433241514312e-05
+"endDate, eventAttendanceMode, eventStatus, image, location, name, startDate",1,5965721,1.6762433241514312e-05
+"additionalType, alternateName, headline, potentialAction",1,5965721,1.6762433241514312e-05
+"description, disambiguatingDescription, duration, endDate, eventAttendanceMode, eventStatus, image, location, name, offers, organizer, performer, sameAs, startDate, superEvent, url",1,5965721,1.6762433241514312e-05
+"awayTeam, homeTeam, sport, url",1,5965721,1.6762433241514312e-05
+"breadcrumb, description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, publisher, speakable, startDate, url",1,5965721,1.6762433241514312e-05
+"description, image, location, name, performer, startDate",1,5965721,1.6762433241514312e-05
+"description, endDate, location, maximumAttendeeCapacity, name, organizer, sport, startDate, typicalAgeRange",1,5965721,1.6762433241514312e-05
+"location, name, startdate",1,5965721,1.6762433241514312e-05
+"breadcrumb, description, eventAttendanceMode, eventStatus, image, location, name, organizer, publisher, speakable, startDate, url",1,5965721,1.6762433241514312e-05
+"description, endDate, eventAttendanceMode, eventStatus, location, name, organizer, review, startDate, url",1,5965721,1.6762433241514312e-05

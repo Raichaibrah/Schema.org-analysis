@@ -1,0 +1,16 @@
+C-Set,Count,Total entities,Percentage
+"location, name, startDate",1108798,5965721,18.586152453324587
+"competitor, location, startDate, url",931878,5965721,15.620542764235871
+"location, startDate, url",348572,5965721,5.842914879861127
+"Organization, awayTeam, description, eventStatus, homeTeam, location, name, startDate, url",248747,5965721,4.169604981526961
+"competitor, description, endDate, location, name, sport, startDate, url",233795,5965721,3.918973079699838
+"competitor, description, endDate, eventStatus, location, name, sport, startDate, url",163990,5965721,2.748871427275932
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, location, name, startDate",151802,5965721,2.544570890928356
+"competitor, location, name, startDate, url",143492,5965721,2.4052750706913715
+"endDate, location, name, offers, performer, startDate, url",143289,5965721,2.401872296743344
+"awayTeam, description, homeTeam, location, name, startDate",133084,5965721,2.2308116655136905
+"location, name, startDate, url",132676,5965721,2.223972592751153
+"endDate, location, name, startDate, url",88880,5965721,1.489845066505792
+"awayTeam, description, homeTeam, location, name, startDate, url",86589,5965721,1.4514423319494827
+"description, endDate, eventAttendanceMode, eventStatus, image, location, name, organizer, startDate, url",76268,5965721,1.2784372584638135
+"awayTeam, description, endDate, eventAttendanceMode, eventStatus, homeTeam, image, location, name, offers, organizer, performer, startDate, superEvent, url",75436,5965721,1.2644909140068736

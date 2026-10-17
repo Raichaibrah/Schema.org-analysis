@@ -1,0 +1,254 @@
+C-Set,Count,Total entities,Percentage
+"geo, iataCode, name",2107401,3602923,58.49142487918837
+"name, url",603400,3602923,16.747513060923033
+"iataCode, name",418812,3602923,11.624228438964696
+"geo, iataCode, name, url",230428,3602923,6.395584918134525
+iataCode,106296,3602923,2.9502712103478204
+,23644,3602923,0.6562449433418366
+"iataCode, icaoCode, name",22541,3602923,0.6256309113461487
+"iataCode, image, name",12434,3602923,0.3451086798135847
+name,10364,3602923,0.2876553287428013
+"geo, iataCode",8854,3602923,0.245744913227399
+"iataCode, name, terminal",8832,3602923,0.24513429790200902
+"address, iataCode, name, telephone",8822,3602923,0.2448567454813772
+"address, alternateName, geo, hasMap, iataCode, mainEntityOfPage, name, sameAs, telephone",5523,3602923,0.15329220191494516
+"address, alternateName, faxNumber, geo, hasMap, iataCode, icaoCode, mainEntityOfPage, name, sameAs, telephone",3858,3602923,0.10707972387974986
+"address, geo, icaoCode, name, url",3540,3602923,0.09825355690365851
+"address, alternateName, geo, hasMap, iataCode, icaoCode, mainEntityOfPage, name, sameAs, telephone",2934,3602923,0.0814338802133712
+"address, geo, iataCode, icaoCode, name, url",2323,3602923,0.064475427312768
+"geo, iataCode, icaoCode, name",1830,3602923,0.050792092975620075
+address,1814,3602923,0.05034800910260919
+"address, alternateName, faxNumber, geo, hasMap, iataCode, mainEntityOfPage, name, sameAs, telephone",1424,3602923,0.039523464697968844
+"description, name",1122,3602923,0.031141381594888374
+"description, iataCode, image, latitude, longitude, mainEntityOfPage, name, sku",945,3602923,0.02622870374970545
+"aggregateRating, description, hasMap, iatacode, isAccessibleForFree, name, publicAccess",867,3602923,0.02406379486877738
+"iataCode, icaoCode, latitude, longitude, name",851,3602923,0.023619710995766492
+"iataCode, icaoCode, name, url",844,3602923,0.02342542430132423
+"additionalProperty, address, alternateName, iataCode, icaoCode, openingHours",783,3602923,0.021732354535470226
+"image, name, url",738,3602923,0.020483368642627113
+"iataCode, latitude, longitude, name",688,3602923,0.019095606539468093
+"description, icaoCode, name, url",611,3602923,0.016958452900603202
+description,540,3602923,0.014987830714117398
+"containedInPlace, description, name",510,3602923,0.014155173452221986
+"address, url",445,3602923,0.012351082718115265
+"iataCode, icaoCode, latitude, logo, longitude, name, photo",416,3602923,0.011546180698283033
+"address, iataCode, name",413,3602923,0.011462914972093492
+"iataCode, latitude, longitude, name, publicAccess",340,3602923,0.009436782301481325
+"aggregateRating, name",318,3602923,0.008826166976091357
+"address, description, iataCode, name, url",316,3602923,0.008770656491964996
+"iataCode, name, openingHours",305,3602923,0.008465348829270013
+"address, iataCode, latitude, longitude, maximumAttendeeCapacity, name, openingHours, telephone, url",302,3602923,0.008382083103080471
+"address, faxNumber, geo, iataCode, icaoCode, name, openingHours, telephone, url",274,3602923,0.007604936325311421
+"address, name, telephone, url",261,3602923,0.007244118178490077
+"description, geo, hasMap, headline, iataCode, image, name",255,3602923,0.007077586726110993
+"address, geo, iataCode, icaoCode, image, name",237,3602923,0.006577992368973747
+"description, iataCode, icaoCode, image, latitude, longitude, mainEntityOfPage, name, sku",235,3602923,0.0065224818848473864
+"address, description, geo, image, name, review, url",216,3602923,0.0059951322856469594
+"geo, iataCode, icaoCode, image, name, url",210,3602923,0.005828600833267877
+"logo, name, url",191,3602923,0.00530125123406745
+"address, description, geo, iataCode, icaoCode, name, photo, url",190,3602923,0.00527349599200427
+"address, alternateName, description, geo, hasMap, iataCode, icaoCode, logo, mainEntityOfPage, name, openingHours, telephone, url",157,3602923,0.004357573003919318
+"description, iataCode, icaoCode, latitude, longitude, name, openingHours, telephone",149,3602923,0.004135531067413874
+"address, name, url",139,3602923,0.003857978646782071
+"address, name, sameAs, url",132,3602923,0.0036636919523398083
+"address, description, geo, hasMap, iataCode, icaoCode, image, logo, name, openingHours, telephone, url",122,3602923,0.0033861395317080047
+"address, iataCode, icaoCode, latitude, longitude, name, openingHours, sameAs, telephone, url",111,3602923,0.003080831869013021
+"geo, icaoCode, name",102,3602923,0.0028310346904443975
+"address, iataCode, icaoCode, name",99,3602923,0.0027477689642548563
+"address, geo, hasMap, iataCode, name, telephone",96,3602923,0.002664503238065315
+"address, alternateName, geo, hasMap, iataCode, name, telephone",95,3602923,0.002636747996002135
+"alternateName, name",94,3602923,0.0026089927539389548
+"address, geo, iataCode, icaoCode, image, keywords, name, openingHours, publicAccess, telephone, url",93,3602923,0.002581237511875774
+"address, description, geo, name",90,3602923,0.002497971785686233
+"address, aggregateRating, geo, name",87,3602923,0.0024147060594966923
+"address, geo, hasMap, iataCode, name",83,3602923,0.0023036850912439705
+"address, containedInPlace, iataCode, icaoCode, name",82,3602923,0.0022759298491807902
+geo,81,3602923,0.00224817460711761
+"containedInPlace, iataCode, icaoCode, name",80,3602923,0.0022204193650544293
+"address, name",78,3602923,0.002164908880928069
+"address, faxNumber, iataCode, icaoCode, name, telephone, url",77,3602923,0.0021371536388648882
+"address, description, geo, iataCode, icaoCode, name, url",75,3602923,0.0020816431547385273
+"geo, iatacode, icaoCode, name",71,3602923,0.001970622186485806
+"iataCode, icaoCode, latitude, longitude, maximumAttendeeCapacity, name, openingHours, telephone, url",71,3602923,0.001970622186485806
+"iataCode, icaoCode",71,3602923,0.001970622186485806
+"address, hasMap, iataCode, name",65,3602923,0.001804090734106724
+"address, iataCode, name, telephone, url",60,3602923,0.0016653145237908221
+"iataCode, name, url",59,3602923,0.0016375592817276417
+"address, description, geo, name, telephone, url",55,3602923,0.00152653831347492
+"address, alternateName, description, geo, iataCode, icaoCode, logo, name, openingHours, slogan, telephone, url",53,3602923,0.0014710278293485594
+"address, amenityFeature, geo, iatacode, icaocode",49,3602923,0.001360006861095838
+"address, iataCode, icaoCode, name, telephone",48,3602923,0.0013322516190326576
+"alternateName, geo, iatacode, icaoCode, name",47,3602923,0.0013044963769694774
+"iataCode, icaoCode, latitude, longitude, maximumAttendeeCapacity, name, openingHours",46,3602923,0.001276741134906297
+"address, geo, iataCode, icaoCode, image, keywords, name, openingHours, publicAccess, sameAs, telephone, url",45,3602923,0.0012489858928431165
+"address, geo, image, name, openingHours, telephone, url",43,3602923,0.0011934754087167558
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, logo, name, photo, sameAs, telephone, url",41,3602923,0.0011379649245903951
+"address, email, geo, image, name, openingHours, priceRange, sameAs, telephone, url",40,3602923,0.0011102096825272147
+"address, alternateName, geo, hasMap, icaoCode, image, logo, name, sameAs, url",40,3602923,0.0011102096825272147
+"description, iataCode, name",40,3602923,0.0011102096825272147
+"address, geo, iataCode, image, name",40,3602923,0.0011102096825272147
+"address, iataCode, name, url",38,3602923,0.001054699198400854
+"address, description, geo, image, name, telephone, url",37,3602923,0.0010269439563376735
+"address, iataCode, icaoCode, image, latitude, longitude, name, openingHours, telephone, url",37,3602923,0.0010269439563376735
+"address, iataCode, name, openingHours, telephone",35,3602923,0.0009714334722113129
+"address, geo, name",34,3602923,0.0009436782301481325
+"address, iataCode, icaoCode, latitude, longitude, maximumAttendeeCapacity, name, openingHours, sameAs, telephone, url",33,3602923,0.0009159229880849521
+"description, geo, icaoCode, name",32,3602923,0.0008881677460217717
+"alternateName, description, name",31,3602923,0.0008604125039585913
+"alternateName, description, image, mainEntityOfPage, name, sameAs, url",31,3602923,0.0008604125039585913
+"address, geo, name, photo, sameAs, telephone",30,3602923,0.0008326572618954111
+"alternateName, description, mainEntityOfPage, name, sameAs, url",30,3602923,0.0008326572618954111
+"address, description, image, name, url",30,3602923,0.0008326572618954111
+"icaoCode, name, telephone",28,3602923,0.0007771467777690504
+"address, hasMap, iataCode, icaoCode, name",25,3602923,0.0006938810515795091
+"address, description, name",25,3602923,0.0006938810515795091
+"address, description, geo, iataCode, name, photo, url",25,3602923,0.0006938810515795091
+"icaoCode, latitude, longitude, name",24,3602923,0.0006661258095163288
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, name, photo, sameAs, telephone, url",24,3602923,0.0006661258095163288
+"address, iataCode, latitude, longitude, name",23,3602923,0.0006383705674531485
+"address, geo, iataCode, name",23,3602923,0.0006383705674531485
+"description, iataCode, icaoCode, latitude, longitude, name, openingHours",23,3602923,0.0006383705674531485
+"address, iataCode, icaoCode, latitude, longitude, maximumAttendeeCapacity, name, openingHours, telephone, url",23,3602923,0.0006383705674531485
+"address, alternateName, iataCode, icaoCode, name, sameAs, telephone",22,3602923,0.0006106153253899681
+"address, amenityFeature, geo, icaocode",22,3602923,0.0006106153253899681
+"address, faxNumber, iataCode, icaoCode, name, telephone",21,3602923,0.0005828600833267877
+"iataCode, icaoCode, latitude, longitude, maximumAttendeeCapacity, name, openingHours, url",21,3602923,0.0005828600833267877
+"alternateName, description, geo, iataCode, name",20,3602923,0.0005551048412636073
+"departureAirport, iataCode",20,3602923,0.0005551048412636073
+"address, description, geo, iataCode, name, openingHours, publicAccess, telephone, url",19,3602923,0.000527349599200427
+"alternateName, geo, iataCode, icaoCode, name",17,3602923,0.00047183911507406626
+"address, iataCode, icaoCode, image, latitude, longitude, maximumAttendeeCapacity, name, openingHours, telephone, url",17,3602923,0.00047183911507406626
+"address, alternateName, description, geo, hasMap, iataCode, icaoCode, logo, name, openingHours, telephone, url",17,3602923,0.00047183911507406626
+"address, geo, iataCode, icaoCode, name",16,3602923,0.00044408387301088587
+"address, faxNumber, iataCode, icaoCode, name, url",15,3602923,0.00041632863094770553
+"image, name",14,3602923,0.0003885733888845252
+"address, geo, hasMap, iataCode, name, url",13,3602923,0.0003608181468213448
+"address, geo, iataCode, icaoCode, image, keywords, name, openingHours, publicAccess, url",13,3602923,0.0003608181468213448
+"faxNumber, iataCode, icaoCode, name, telephone, url",13,3602923,0.0003608181468213448
+"address, description, iataCode, icaoCode, image, logo, name, openingHours, sameAs, url",12,3602923,0.0003330629047581644
+"additionalType, address, description, geo, name, sameAs, telephone, url",12,3602923,0.0003330629047581644
+"address, description, geo, iataCode, icaoCode, logo, name, openingHours, sameAs, url",12,3602923,0.0003330629047581644
+"iataCode, icaoCode, name, telephone, url",11,3602923,0.00030530766269498406
+"address, hasMap, iataCode, name, url",11,3602923,0.00030530766269498406
+"address, faxNumber, geo, hasMap, iataCode, name, telephone",11,3602923,0.00030530766269498406
+"address, faxNumber, iataCode, icaoCode, name",10,3602923,0.00027755242063180367
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, name, photo, telephone, url",10,3602923,0.00027755242063180367
+"address, alternateName, faxNumber, geo, iataCode, icaoCode, logo, name, openingHours, url",9,3602923,0.00024979717856862333
+"iataCode, icaoCode, name, telephone",9,3602923,0.00024979717856862333
+"address, description, geo, image, name, url",9,3602923,0.00024979717856862333
+"address, geo, iataCode, icaoCode, image, keywords, name, openingHours, publicAccess, sameAs, url",8,3602923,0.00022204193650544293
+"address, faxNumber, iataCode, icaoCode, logo, name, telephone, url",8,3602923,0.00022204193650544293
+"geo, photo",8,3602923,0.00022204193650544293
+"address, geo, iataCode, icaoCode, image, name, telephone",7,3602923,0.0001942866944422626
+"Address, description, geo, iataCode, icaoCode, name, sameAs",7,3602923,0.0001942866944422626
+"description, geo, hasMap, iataCode, name",7,3602923,0.0001942866944422626
+"address, geo, iataCode, icaoCode, name, sameAs, url",6,3602923,0.0001665314523790822
+"faxNumber, iataCode, icaoCode, name, url",6,3602923,0.0001665314523790822
+"addressLocality, addressRegion, postalCode, streetAddress, telephone",6,3602923,0.0001665314523790822
+"openingHours, telephone",6,3602923,0.0001665314523790822
+"address, description, geo, iataCode, name",6,3602923,0.0001665314523790822
+"alternateName, mainEntityOfPage, name, sameAs, url",6,3602923,0.0001665314523790822
+"address, iataCode, icaoCode, latitude, longitude, name, openingHours, telephone, url",6,3602923,0.0001665314523790822
+"icaoCode, name",6,3602923,0.0001665314523790822
+"description, name, sameAs, url",5,3602923,0.00013877621031590183
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, name, photo, url",5,3602923,0.00013877621031590183
+"address, email, faxNumber, geo, iataCode, icaoCode, image, name, telephone",5,3602923,0.00013877621031590183
+"address, name, openingHours, url",4,3602923,0.00011102096825272147
+"alternateName, description, image, mainEntity, mainEntityOfPage, name, sameAs, url",4,3602923,0.00011102096825272147
+"address, iataCode, icaoCode, name, telephone, url",4,3602923,0.00011102096825272147
+"address, areaServed, containedInPlace, geo, image, logo, name, sameAs, telephone, url",4,3602923,0.00011102096825272147
+"address, aggregateRating, iataCode, name, telephone",4,3602923,0.00011102096825272147
+"address, description, iataCode, icaoCode, image, latitude, longitude, maximumAttendeeCapacity, name, openingHours, telephone, url",4,3602923,0.00011102096825272147
+"address, description, image, name, telephone, url",3,3602923,8.32657261895411e-05
+"address, description, geo, image, logo, name, telephone, url",3,3602923,8.32657261895411e-05
+"address, alternateName, geo, hasMap, iataCode, logo, name, openingHours, url",3,3602923,8.32657261895411e-05
+"address, geo, iataCode, icaoCode, image, keywords, name, openingHours, publicAccess",3,3602923,8.32657261895411e-05
+"additionalType, address, description, geo, image, name, photo, sameAs",3,3602923,8.32657261895411e-05
+"address, faxNumber, iataCode, icaoCode, logo, name, url",3,3602923,8.32657261895411e-05
+"address, description, email, faxNumber, image, name, telephone, url",3,3602923,8.32657261895411e-05
+"description, geo, map, name, url",3,3602923,8.32657261895411e-05
+"alternateName, description, mainEntityOfPage, name, url",3,3602923,8.32657261895411e-05
+"iataCode, name, telephone",3,3602923,8.32657261895411e-05
+"aggregateRating, image, name, review",3,3602923,8.32657261895411e-05
+"address, geo, iataCode, icaoCode, image, keywords, name, openingHours, publicAccess, telephone",3,3602923,8.32657261895411e-05
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, logo, name, photo, telephone, url",3,3602923,8.32657261895411e-05
+"address, description, geo, iataCode, icaoCode, image, name",3,3602923,8.32657261895411e-05
+"name, sameAs",3,3602923,8.32657261895411e-05
+"iataCode, icaoCode, maximumAttendeeCapacity, name, openingHours",3,3602923,8.32657261895411e-05
+"icaoCode, name, openingHours, telephone",3,3602923,8.32657261895411e-05
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, logo, name, photo, url",3,3602923,8.32657261895411e-05
+"geo, hasMap, logo, name, openingHours, url",3,3602923,8.32657261895411e-05
+"address, aggregateRating, iataCode, icaoCode, name, telephone",3,3602923,8.32657261895411e-05
+"address, description, geo, image, name, review, sameAs, telephone, url",2,3602923,5.5510484126360734e-05
+"geo, iataCode, image, name, url",2,3602923,5.5510484126360734e-05
+"address, email, geo, iataCode, icaoCode, image, name, telephone",2,3602923,5.5510484126360734e-05
+"address, description, geo, name, openingHours, telephone, url",2,3602923,5.5510484126360734e-05
+"address, description, email, faxNumber, geo, iataCode, icaoCode, image, name, telephone",2,3602923,5.5510484126360734e-05
+"address, description, geo, interactionCount, name",2,3602923,5.5510484126360734e-05
+"address, description, geo, image, isAccessibleForFree, name, publicAccess",2,3602923,5.5510484126360734e-05
+"address, description, iataCode, icaoCode, image, latitude, longitude, name, openingHours, telephone, url",2,3602923,5.5510484126360734e-05
+"containedIn, iataCode",2,3602923,5.5510484126360734e-05
+"description, geo, iataCode, name",2,3602923,5.5510484126360734e-05
+"logo, name, subjectOf, url",2,3602923,5.5510484126360734e-05
+"address, description, geo, iataCode, icaoCode, image, name, telephone",2,3602923,5.5510484126360734e-05
+"description, name, photo, url",2,3602923,5.5510484126360734e-05
+"name, sameAs, url",2,3602923,5.5510484126360734e-05
+"address, iataCode, icaoCode, logo, name, telephone, url",2,3602923,5.5510484126360734e-05
+"address, iataCode, logo, name, telephone, url",2,3602923,5.5510484126360734e-05
+"alternateName, image, mainEntityOfPage, name, sameAs, url",2,3602923,5.5510484126360734e-05
+"address, description, geo, iataCode, icaoCode, logo, name, openingHours, url",2,3602923,5.5510484126360734e-05
+url,1,3602923,2.7755242063180367e-05
+"description, image, name, url",1,3602923,2.7755242063180367e-05
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, logo, name, photo, sameAs, url",1,3602923,2.7755242063180367e-05
+"address, geo, iataCode, image, name, telephone",1,3602923,2.7755242063180367e-05
+"alternateName, description, iataCode, icaoCode, name",1,3602923,2.7755242063180367e-05
+"address, email, geo, iataCode, icaoCode, image, name",1,3602923,2.7755242063180367e-05
+"description, iataCode, icaoCode, name",1,3602923,2.7755242063180367e-05
+"address, containedInPlace, description, geo, iataCode, icaoCode, name, photo, sameAs, telephone, url",1,3602923,2.7755242063180367e-05
+"address, alternateName, faxNumber, geo, hasMap, iataCode, icaoCode, logo, name, openingHours, url",1,3602923,2.7755242063180367e-05
+"address, faxNumber, iataCode, name",1,3602923,2.7755242063180367e-05
+"description, image, name",1,3602923,2.7755242063180367e-05
+"address, description, geo, name, photo",1,3602923,2.7755242063180367e-05
+"address, aggregateRating, description, geo, name, telephone, url",1,3602923,2.7755242063180367e-05
+"amternateName, geo, iatacode, icaoCode, name",1,3602923,2.7755242063180367e-05
+"address, alternateName, containedInPlace, description, geo, iataCode, icaoCode, name, photo, sameAs, url",1,3602923,2.7755242063180367e-05
+"alternateName, geo, icaoCode, name",1,3602923,2.7755242063180367e-05
+"address, geo, iataCode, icaoCode, image, keywords, name, openingHours, publicAccess, sameAs",1,3602923,2.7755242063180367e-05
+"address, description, geo, iataCode, image, name",1,3602923,2.7755242063180367e-05
+"address, contactPoint, email, geo, image, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,3602923,2.7755242063180367e-05
+"address, coordinates, name",1,3602923,2.7755242063180367e-05
+"address, description, name, telephone",1,3602923,2.7755242063180367e-05
+"alternateName, containedInPlace, geo, icaoCode, name, sameAs",1,3602923,2.7755242063180367e-05
+"address, contactPoint, location, logo, name, openingHours, sameAs, url",1,3602923,2.7755242063180367e-05
+"description, iataCode, icaoCode, logo, name, sameAs, url",1,3602923,2.7755242063180367e-05
+"address, alternateName, breadcrumb, dateModified, datePublished, description, hasMap, iataCode, icaoCode, image, inLanguage, isPartOf, latitude, longitude, mainEntityOfPage, name, openingHours, potentialAction, primaryImageOfPage, publicAccess, sameAs, telephone, thumbnailUrl, url",1,3602923,2.7755242063180367e-05
+"address, email, geo, image, name, priceRange, sameAs, telephone, url",1,3602923,2.7755242063180367e-05
+"about, additionalType, address, amenityFeature, breadcrumb, dateModified, datePublished, description, geo, hasMap, iataCode, icaoCode, image, inLanguage, isPartOf, name, openingHoursSpecification, photo, potentialAction, primaryImageOfPage, telephone, thumbnailUrl, tourBookingPage, url",1,3602923,2.7755242063180367e-05
+"address, description, faxNumber, geo, iataCode, icaoCode, image, name, telephone",1,3602923,2.7755242063180367e-05
+"address, logo, name, openingHours, url",1,3602923,2.7755242063180367e-05
+"address, alternateName, description, email, legalName, mainEntityOfPage, name, sameAs, telephone, url",1,3602923,2.7755242063180367e-05
+"address, alternateName, description, geo, image, mainEntityOfPage, name, sameAs, url",1,3602923,2.7755242063180367e-05
+"alternateName, description, mainEntityOfPage, name",1,3602923,2.7755242063180367e-05
+"address, alternateName, description, image, mainEntityOfPage, name, sameAs, url",1,3602923,2.7755242063180367e-05
+"alternateName, description, geo, image, mainEntityOfPage, name, sameAs, url",1,3602923,2.7755242063180367e-05
+"alternateName, description, mainEntity, mainEntityOfPage, name, sameAs, url",1,3602923,2.7755242063180367e-05
+"address, alternateName, faxNumber, geo, hasMap, iataCode, name, telephone",1,3602923,2.7755242063180367e-05
+"address, iataCode, latitude, longitude, name, openingHours, telephone, url",1,3602923,2.7755242063180367e-05
+"address, alternateName, geo, hasMap, iataCode, name",1,3602923,2.7755242063180367e-05
+"address, containedInPlace, image, logo, name, priceRange, sameAs, telephone, url",1,3602923,2.7755242063180367e-05
+"iataCode, name, telephone, url",1,3602923,2.7755242063180367e-05
+"address, faxNumber, icaoCode, name, telephone",1,3602923,2.7755242063180367e-05
+"address, description, geo, interactionCount, name, url",1,3602923,2.7755242063180367e-05
+"address, faxNumber, icaoCode, name",1,3602923,2.7755242063180367e-05
+"faxNumber, iataCode, icaoCode, name, telephone",1,3602923,2.7755242063180367e-05
+"address, description, image, name, photo",1,3602923,2.7755242063180367e-05
+"address, description, geo, interactionCount, name, telephone, url",1,3602923,2.7755242063180367e-05
+"address, description, geo, image, logo, name, url",1,3602923,2.7755242063180367e-05
+"address, geo, iataCode, icaoCode, logo, openingHours, smokingAllowed, telephone",1,3602923,2.7755242063180367e-05
+"address, coordinates, description, name",1,3602923,2.7755242063180367e-05
+"additionalType, description, geo, name, sameAs",1,3602923,2.7755242063180367e-05
+"address, description, geo, image, name, review, telephone, url",1,3602923,2.7755242063180367e-05
+"address, availableLanguage, description, geo, hasMap, image, isAccessibleForFree, name, openingHours, publicAccess, telephone, url",1,3602923,2.7755242063180367e-05
+"additionalType, address, description, geo, image, name, photo, sameAs, url",1,3602923,2.7755242063180367e-05
+"address, description, geo, image, name, review, sameAs, url",1,3602923,2.7755242063180367e-05
+"address, description, geo, interactionCount, name, openingHours, url",1,3602923,2.7755242063180367e-05

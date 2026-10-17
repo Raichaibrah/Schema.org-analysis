@@ -1,0 +1,6 @@
+pandas
+matplotlib
+upsetplot
+requests
+httpx
+google-genai

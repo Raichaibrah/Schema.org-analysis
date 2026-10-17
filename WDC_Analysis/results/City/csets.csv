@@ -1,0 +1,511 @@
+C-Set,Count,Total entities,Percentage
+name,3147810,5356949,58.761246373635444
+"name, url",1249269,5356949,23.320531892314076
+"name, sameAs",297743,5356949,5.558070461376429
+"containedIn, name",90649,5356949,1.6921759008719328
+"name, sameAs, url",74898,5356949,1.3981465942647577
+"description, name, url",57171,5356949,1.0672306195186851
+"description, name",49860,5356949,0.9307536808731985
+"latitude, longitude, name",39138,5356949,0.7306024380668922
+"address, geo, name",37246,5356949,0.6952838266707412
+"address, identifier",33574,5356949,0.6267373462021012
+,33341,5356949,0.6223878554751968
+"geo, name",32668,5356949,0.6098247341910479
+"address, name",30753,5356949,0.5740767739248591
+"containedIn, name, url",18532,5356949,0.345943185197395
+"name, telephone",11549,5356949,0.21558913478549077
+"containedInPlace, geo, name",11480,5356949,0.21430108817537744
+"containedInPlace, name",10246,5356949,0.19126558793074191
+"address, addressCountry, addressLocality, addressRegion, description, postalCode",8272,5356949,0.1544162544761953
+"address, containedInPlace, latitude, longitude, name",7499,5356949,0.1399863989744909
+Name,6487,5356949,0.1210950486928287
+"image, name",6024,5356949,0.11245206926554649
+"address, containedInPlace, latitude, longitude, mainEntityOfPage, name",5869,5356949,0.10955863122833538
+"geo, name, population, url",4829,5356949,0.09014459536575764
+"address, geo",4567,5356949,0.08525375171576209
+"city, state",3946,5356949,0.0736613322247421
+"addressCountry, addressRegion, name",3894,5356949,0.07269063043161322
+"geo, hasMap, name",3528,5356949,0.06585838319535989
+"containedIn, isAccessibleForFree, name, publicAccess, url",3470,5356949,0.06477567734917768
+"containedInPlace, geo, hasMap, name, url",3108,5356949,0.058018099481626575
+"geo, hasMap, image, name",3096,5356949,0.05779409137551991
+"mainEntityOfPage, name",2895,5356949,0.05404195559823324
+"containedIn, geo, name, url",2550,5356949,0.04760172254766659
+"geo, mainEntityOfPage, name",2471,5356949,0.0461270025157977
+address,2445,5356949,0.04564165161923326
+"latitude, longitude, name, sameAs",2266,5356949,0.04230019736980883
+"address, alternateName, description, geo, name",2061,5356949,0.03847339222381994
+"address, name, telephone",2034,5356949,0.03796937398507994
+"containedInPlace, description, image, name, sameAs, url",1925,5356949,0.03593463368794438
+"address, geo, identifier, latitude, longitude, name, url",1835,5356949,0.03425457289214439
+"address, identifier, name, url",1782,5356949,0.033265203756839945
+"address, containedInPlace, image, name, url",1754,5356949,0.03274251817592439
+"description, geo, name",1703,5356949,0.031790483724971064
+"hasMap, name",1697,5356949,0.031678479671917725
+"address, containsPlace, geo, name",1621,5356949,0.030259761666575506
+"addressRegion, name",1618,5356949,0.03020375964004884
+"containedInPlace, containsPlace, name",1410,5356949,0.026320952467533288
+"address, description, image, name, slogan, telePhone, url",1302,5356949,0.024304879512573294
+"address, name, url",1239,5356949,0.023128836955513297
+"address, containsplace",1116,5356949,0.020832753867919968
+"description, geo, image, name, url",1057,5356949,0.01973138067956219
+"address, isAccessibleForFree, name, publicAccess, smokingAllowed, url",1044,5356949,0.01948870523127997
+"address, description",1010,5356949,0.01885401559731108
+"country, description, latitude, longitude, name",947,5356949,0.017677973040251083
+"address, event",812,5356949,0.015157881846551086
+"Name, url",765,5356949,0.014280516764299978
+"description, name, sameAs, url",611,5356949,0.011405746069264427
+"alternateName, latitude, longitude, name, url",598,5356949,0.011163070620982204
+"description, image, name, url",523,5356949,0.00976301995781554
+"address, description, event, name, url",509,5356949,0.009501677167357763
+"name, postalCode",502,5356949,0.009371005772128873
+"address, containedInPlace, name",495,5356949,0.009240334376899986
+"address, description, geo, hasMap, isAccessibleForFree, name, publicAccess, url",487,5356949,0.009090995639495541
+"Name, postalCode",478,5356949,0.008922989559915542
+"geo, name, sameAs",443,5356949,0.008269632583771098
+"name, position, url",439,5356949,0.008194963215068875
+"address, geo, name, url",421,5356949,0.007858951055908878
+"address, geo, hasMap, identifier, latitude, longitude, name, url",390,5356949,0.007280263448466655
+"description, image, name",384,5356949,0.007168259395413322
+"Name, sameAs",367,5356949,0.006850914578428878
+"containedInPlace, description, hasMap, image, name, url",352,5356949,0.006570904445795545
+"address, geo, hasMap, latitude, longitude, name, url",352,5356949,0.006570904445795545
+"description, headline, identifier, location, mainEntityOfPage, name, url",329,5356949,0.006141555575757768
+"containedInPlace, description, image, name, sameAs",324,5356949,0.006048218864879991
+"address, name, specialOpeningHoursSpecification",318,5356949,0.0059362148118266575
+"description, hasMap, name, state, url",315,5356949,0.005880212785299991
+addressCountry,300,5356949,0.005600202652666657
+"geo, name, url",297,5356949,0.005544200626139991
+"address, areaServed, description, email, geo, hasMap, image, location, logo, name, sameAs, telephone, url",286,5356949,0.00533885986220888
+"alternateName, containedIn, geo, name, url",285,5356949,0.005320192520033325
+"containsPlace, name",260,5356949,0.004853508965644436
+"address, containedInPlace, geo",257,5356949,0.00479750693911777
+"geo, hasMap",256,5356949,0.004778839596942214
+"datePublished, name",253,5356949,0.004722837570415548
+"containedInPlace, containsPlace, description, name",251,5356949,0.0046855028860644365
+"aggregateRating, name",243,5356949,0.004536164148659993
+"alternateName, containedInPlace, description, geo, name, url",235,5356949,0.004386825411255549
+containedInPlace,231,5356949,0.0043121560425533265
+"description, name, sameAs",230,5356949,0.004293488700377771
+"containedIn, geo, name",228,5356949,0.00425615401602666
+"URL, name, sameAs",227,5356949,0.004237486673851105
+"address, containedInPlace, name, url",226,5356949,0.004218819331675549
+"geo, name, sameAs, url",218,5356949,0.004069480594271105
+url,215,5356949,0.004013478567744438
+"description, image, title, url",213,5356949,0.003976143883393327
+"image, name, sameAs",212,5356949,0.003957476541217772
+"containedInPlace, description, name",206,5356949,0.003845472488164438
+"description, geo, isAccessibleForFree, name, potentialAction, publicAccess",198,5356949,0.003696133750759994
+geo,198,5356949,0.003696133750759994
+"alternateName, name, sameAs",189,5356949,0.0035281276711799947
+"containedInPlace, description, geo, name, url",189,5356949,0.0035281276711799947
+"address, mainEntityOfPage, name, url",180,5356949,0.003360121591599995
+"additionalType, name",177,5356949,0.0033041195650733283
+"aggregateRating, containedInPlace, containsPlace, description, name",170,5356949,0.0031734481698444394
+"address, description, geo, image, name",169,5356949,0.003154780827668884
+"AggregateRating, containedInPlace, name, review",167,5356949,0.003117446143317773
+"name, photo, url",160,5356949,0.002986774748088884
+"address, faxNumber, geo, hasMap, image, name, telephone",158,5356949,0.002949440063737773
+description,156,5356949,0.002912105379386662
+"description, eventStatus, identifier, image, location, name, url",156,5356949,0.002912105379386662
+"containedIn, name, publicAccess",150,5356949,0.0028001013263333286
+"address, logo, name, url",146,5356949,0.0027254319576311067
+"address, description, geo, name, sameAs, url",143,5356949,0.00266942993110444
+"containedinplace, name",143,5356949,0.00266942993110444
+"address, url",143,5356949,0.00266942993110444
+"address, alternateName, containedInPlace, name",143,5356949,0.00266942993110444
+"breadcrumb, dateModified, datePublished, description, inLanguage, isPartOf, name, potentialAction, url",140,5356949,0.0026134279045777736
+"name, sameAs, slogan, url",139,5356949,0.0025947605624022183
+"address, description, geo, hasMap, name, sameAs",135,5356949,0.002520091193699996
+"address, geo, logo, name",133,5356949,0.002482756509348885
+"address, containedInPlace, description, image, isAccessibleForFree, name, publicAccess, smokingAllowed, url",133,5356949,0.002482756509348885
+"containedInPlace, description, geo, name",133,5356949,0.002482756509348885
+"containedInPlace, containsPlace, name, url",132,5356949,0.0024640891671733295
+"aggregateRating, name, review",130,5356949,0.002426754482822218
+"address, containedInPlace, description, isAccessibleForFree, name, publicAccess, smokingAllowed, url",128,5356949,0.002389419798471107
+"address, description, hasMap, name, postalCode",126,5356949,0.0023520851141199963
+"additionalType, name, url",118,5356949,0.002202746376715552
+"name, starRating",118,5356949,0.002202746376715552
+"name, slogan, url",115,5356949,0.0021467443501888856
+"mainEntity, name, url",114,5356949,0.00212807700801333
+"address, aggregateRating, description, geo, name, telephone",109,5356949,0.0020347402971355524
+"coordinates, country, description, image, name, url",105,5356949,0.00196007092843333
+"address, email, logo, openingHours, sameAs, telephone, url",105,5356949,0.00196007092843333
+"address, geo, name, sameAs, url",103,5356949,0.001922736244082219
+"breadcrumb, dateModified, datePublished, description, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, thumbnailUrl, url",103,5356949,0.001922736244082219
+"image, name, reviewRating",101,5356949,0.0018854015597311081
+"address, containedInPlace, geo, name, url",101,5356949,0.0018854015597311081
+"alternateName, name",100,5356949,0.0018667342175555525
+"description, geo, hasMap, image, logo, name",99,5356949,0.001848066875379997
+"address, latitude, longitude, name",98,5356949,0.0018293995332044413
+"event, image, name, url",95,5356949,0.0017733975066777747
+"address, image, name, telephone, url",95,5356949,0.0017733975066777747
+"alternateName, containedInPlace, name, url",89,5356949,0.001661393453624442
+"alternateName, description, geo, hasMap, image, name, photo, url",88,5356949,0.0016427261114488863
+"description, geo, hasMap, keywords, name",85,5356949,0.0015867240849222197
+"containedInPlace, itemReviewed, name",85,5356949,0.0015867240849222197
+"address, alternateName, hasMap, image, logo, name, photo, photos",84,5356949,0.0015680567427466643
+"description, logo, name, sameAs, telephone, url",79,5356949,0.0014747200318688865
+"SameAs, name",78,5356949,0.001456052689693331
+"dateModified, description, hasMap, headline",78,5356949,0.001456052689693331
+"area, description, geo, name, population, url",78,5356949,0.001456052689693331
+"aggregateRating, geo, image, name, reviews",77,5356949,0.0014373853475177754
+"alternatename, containedInPlace, name, sameAs",74,5356949,0.001381383320991109
+"address, geo, name, telephone, url",73,5356949,0.0013627159788155534
+"address, alternateName, containedInPlace, geo, name, url",73,5356949,0.0013627159788155534
+"additionalType, description, name, url",71,5356949,0.0013253812944644425
+articleBody,71,5356949,0.0013253812944644425
+"alternateName, description, name, url",69,5356949,0.0012880466101133313
+"address, description, geo, image, name, telephone, url",67,5356949,0.0012507119257622202
+"description, image, name, sameAs",66,5356949,0.0012320445835866647
+"areaServed, hasMap, name",63,5356949,0.0011760425570599981
+"name, photo",61,5356949,0.001138707872708887
+"description, image, name, sameAs, url",61,5356949,0.001138707872708887
+"faxNumber, image, name, telephone, url",59,5356949,0.001101373188357776
+"address, description, geo, name, url",59,5356949,0.001101373188357776
+"containsPlace, description, event, image, name",57,5356949,0.001064038504006665
+"address, containedInPlace, description, keywords, name",57,5356949,0.001064038504006665
+"address, aggregateRating, name, telephone",57,5356949,0.001064038504006665
+"aggregateRating, description, name",56,5356949,0.0010453711618311095
+postalCode,56,5356949,0.0010453711618311095
+"description, logo, name, url",55,5356949,0.0010267038196555538
+"address, description, geo, hasMap, name",54,5356949,0.0010080364774799984
+"address, description, geo, hasMap, interactionCount, name, sameAs",54,5356949,0.0010080364774799984
+"address, description, name, photo",54,5356949,0.0010080364774799984
+"geo, image, name",53,5356949,0.000989369135304443
+"address, email, logo, name, telephone, url",53,5356949,0.000989369135304443
+"name, slogan, telephone, url",51,5356949,0.0009520344509533318
+"address, hasMap, name, telephone",49,5356949,0.0009146997666022207
+"description, name, photo, url",49,5356949,0.0009146997666022207
+"description, image, name, photo",48,5356949,0.0008960324244266652
+"alternateName, sameAs",46,5356949,0.0008586977400755543
+"logo, url",44,5356949,0.0008213630557244432
+"address, faxNumber, geo, image, name, telephone",43,5356949,0.0008026957135488877
+"address, aggregateRating, name",42,5356949,0.0007840283713733321
+"name, state",42,5356949,0.0007840283713733321
+"aggregateRating, geo, name",41,5356949,0.0007653610291977766
+"containedInPlace, description, geo, hasMap, image, name, photo, url",41,5356949,0.0007653610291977766
+"addressCountry, name",41,5356949,0.0007653610291977766
+"address, description, keywords, name",40,5356949,0.000746693687022221
+"description, name, telephone, url",39,5356949,0.0007280263448466655
+"address, description, geo, image, name, url",38,5356949,0.00070935900267111
+"name, value",38,5356949,0.00070935900267111
+"alternateName, description, name",37,5356949,0.0006906916604955545
+"containedInPlace, description, image, name, url",36,5356949,0.000672024318319999
+"hasMap, name, sameAs",35,5356949,0.0006533569761444434
+"containedInPlace, name, url",35,5356949,0.0006533569761444434
+"name, sameAs, sameas",34,5356949,0.0006346896339688879
+"containsPlace, description, image, name",33,5356949,0.0006160222917933324
+"containedInPlace, geo, hasMap, image, latitude, longitude, name, photo, url",32,5356949,0.0005973549496177768
+"containedInPlace, event, name",32,5356949,0.0005973549496177768
+"hasMap, name, url",32,5356949,0.0005973549496177768
+"description, eventStatus, identifier, image, location, name, openingHoursSpecification, url",31,5356949,0.0005786876074422212
+"description, hasMap, name",31,5356949,0.0005786876074422212
+"name, subArea",30,5356949,0.0005600202652666658
+"address, containedInPlace, description, name, url",29,5356949,0.0005413529230911103
+"description, name, price",29,5356949,0.0005413529230911103
+"contentLocation, geo, image, mainEntity, name",29,5356949,0.0005413529230911103
+"name, sameas",28,5356949,0.0005226855809155548
+"containedInPlace, hasMap, image, name, url",27,5356949,0.0005040182387399992
+"geoMidpoint, geoRadius, name",27,5356949,0.0005040182387399992
+"address, description, geo, image, name, review, url",26,5356949,0.0004853508965644437
+"address, description, hasMap, image, latitude, longitude, name, sameAs, url",26,5356949,0.0004853508965644437
+"description, geo, name, url",25,5356949,0.0004666835543888881
+"alternateName, containedInPlace, description, geo, image, name, photo, url",25,5356949,0.0004666835543888881
+"address, description, geo, name, photo",25,5356949,0.0004666835543888881
+"address, containsPlace, description, name",24,5356949,0.0004480162122133326
+"image, mainEntityOfPage, name, url",24,5356949,0.0004480162122133326
+"description, image, name, slogan, telePhone, url",23,5356949,0.00042934887003777714
+"address, alternateName, description, image, name",22,5356949,0.0004106815278622216
+"containedInPlace, image, name",22,5356949,0.0004106815278622216
+"geo, name, telephone, url",20,5356949,0.0003733468435111105
+"email, geo, image, name, telephone, url",20,5356949,0.0003733468435111105
+"name, slogan",20,5356949,0.0003733468435111105
+"image, name, url",19,5356949,0.000354679501335555
+"email, geo, image, name, telephone",19,5356949,0.000354679501335555
+"description, disambiguatingDescription, hasMap, name",18,5356949,0.0003360121591599995
+"address, containedInPlace, name, sameAs",18,5356949,0.0003360121591599995
+"address, email, faxNumber, legalName, telephone",18,5356949,0.0003360121591599995
+"description, geo, hasMap, keywords, name, sameAs, slogan, url",17,5356949,0.00031734481698444397
+"additionalType, description, geo, image, name, photo, url",17,5356949,0.00031734481698444397
+"containedIn, url",17,5356949,0.00031734481698444397
+"containedInPlace, description, image, name",17,5356949,0.00031734481698444397
+"aggregateRating, description, geo, name",16,5356949,0.0002986774748088884
+image,16,5356949,0.0002986774748088884
+"hasmap, name, url",16,5356949,0.0002986774748088884
+"author, breadcrumb, description, name, url",16,5356949,0.0002986774748088884
+"address, description, geo, hasMap, image, interactionCount, name, photos, sameAs",16,5356949,0.0002986774748088884
+"image, name, sameAs, url",16,5356949,0.0002986774748088884
+"address, name, sameAs",15,5356949,0.0002800101326333329
+"address, name, significantLink",15,5356949,0.0002800101326333329
+"description, image, mainEntityOfPage, name, potentialAction, url",15,5356949,0.0002800101326333329
+"geoContains, name, url",15,5356949,0.0002800101326333329
+"address, description, geo, hasMap, image, name, photos, sameAs",15,5356949,0.0002800101326333329
+"description, geo, hasMap, image, name",15,5356949,0.0002800101326333329
+"aggregateRating, description, hasMap, name",15,5356949,0.0002800101326333329
+"description, geo, hasMap, name",15,5356949,0.0002800101326333329
+"address, containedInPlace, image, latitude, longitude, name",14,5356949,0.0002613427904577774
+"address, email, geo, image, name, telephone, url",14,5356949,0.0002613427904577774
+"description, photo",14,5356949,0.0002613427904577774
+"Hasmap, description, image, map, name, sameAs, slogan, url",14,5356949,0.0002613427904577774
+"containedInPlace, description, name, photo, url",13,5356949,0.00024267544828222184
+"hasMap, latitude, longitude, name",13,5356949,0.00024267544828222184
+"address, description, geo, hasMap, image, name, url",13,5356949,0.00024267544828222184
+"address, description, geo, hasMap, interactionCount, name",13,5356949,0.00024267544828222184
+"alternateName, containedInPlace, hasMap, latitude, longitude, name, sameAs",13,5356949,0.00024267544828222184
+"address, geo, image, name, url",13,5356949,0.00024267544828222184
+"containedInPlace, description, geo, image, name, photo, url",12,5356949,0.0002240081061066663
+"address, areaServed, description, image, logo, name, openingHoursSpecification, priceRange, telephone, url",12,5356949,0.0002240081061066663
+"additionalType, description, name",11,5356949,0.0002053407639311108
+"geo, image, name, photo",11,5356949,0.0002053407639311108
+event,11,5356949,0.0002053407639311108
+"address, geo, name, sameAs",11,5356949,0.0002053407639311108
+"@name, name",11,5356949,0.0002053407639311108
+"hasMap, name, sameAs, url",11,5356949,0.0002053407639311108
+"alternateName, geo, hasMap, image, name, photo, url",10,5356949,0.00018667342175555525
+"containedInPlace, identifier, name",10,5356949,0.00018667342175555525
+"additionalType, addressCountry, addressLocality, addressRegion, name, postalCode, streetAddress",10,5356949,0.00018667342175555525
+"@name, hasmap, name, sameAs, url",10,5356949,0.00018667342175555525
+"address, description, hasMap, latitude, longitude, name, sameAs, url",10,5356949,0.00018667342175555525
+"additionalProperty, name",10,5356949,0.00018667342175555525
+"breadcrumb, dateModified, datePublished, inLanguage, isPartOf, name, potentialAction, url",10,5356949,0.00018667342175555525
+"additionalType, alternateName, mainEntityOfPage, name",10,5356949,0.00018667342175555525
+"address, description, image, name, telephone, url",10,5356949,0.00018667342175555525
+"geo, hasMap, name, url",9,5356949,0.00016800607957999974
+"address, branchCode, description, geo, hasMap, image, name, url",9,5356949,0.00016800607957999974
+"description, name, position",9,5356949,0.00016800607957999974
+"copyrightHolder, copyrightYear, description, name",9,5356949,0.00016800607957999974
+"additionalProperty, address, containedInPlace, description, geo, hasMap, name",9,5356949,0.00016800607957999974
+"address, containedInPlace, containsPlace, description, image, latitude, longitude, name",8,5356949,0.0001493387374044442
+@name,8,5356949,0.0001493387374044442
+"containedInPlace, containsPlace, description, image, name",8,5356949,0.0001493387374044442
+"address, name, telephone, url",8,5356949,0.0001493387374044442
+"additionalProperty, description, geo, image, name, url",8,5356949,0.0001493387374044442
+"additionalType, description, name, sameAs",8,5356949,0.0001493387374044442
+"containedInPlace, description, geo, image, name, url",7,5356949,0.0001306713952288887
+"additionalType, description, hasMap, name, url",7,5356949,0.0001306713952288887
+"hasmap, name",7,5356949,0.0001306713952288887
+"event, logo, url",7,5356949,0.0001306713952288887
+"breadcrumb, dateModified, datePublished, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, thumbnailUrl, url",7,5356949,0.0001306713952288887
+"description, image, name, photo, url",7,5356949,0.0001306713952288887
+"hasMap, mainEntityOfPage, name, sameAs, url",7,5356949,0.0001306713952288887
+"address, geo, hasmap, name, telephone",7,5356949,0.0001306713952288887
+"address, alternateName, containedInPlace, containsPlace, description, image, isAccessibleForFree, name, publicAccess, smokingAllowed, url",7,5356949,0.0001306713952288887
+"aggregateRating, description, hasMap, name, photo, photos",7,5356949,0.0001306713952288887
+"containedInPlace, image, latitude, longitude, name",7,5356949,0.0001306713952288887
+"addressLocality, description, email, hasOfferCatalog, name, postalCode, streetAddress, telephone, url",7,5356949,0.0001306713952288887
+"Description, Name, Url",7,5356949,0.0001306713952288887
+"faxNumber, image, name, telephone",7,5356949,0.0001306713952288887
+"@name, hasmap, name, url",6,5356949,0.00011200405305333315
+"description, geo, hasMap, keywords, name, sameAs",6,5356949,0.00011200405305333315
+"address, containedInPlace, description, image, latitude, longitude, name",6,5356949,0.00011200405305333315
+"address, alternateName, containedInPlace, name, sameAs",6,5356949,0.00011200405305333315
+"containedInPlace, geo, name, sameAs",6,5356949,0.00011200405305333315
+"additionalProperty, name, sameAs",6,5356949,0.00011200405305333315
+"address, description, image, name, url",6,5356949,0.00011200405305333315
+"alternateName, containedInPlace, geo, name, sameAs",5,5356949,9.333671087777763e-05
+"containsPlace, description, isAccessibleForFree, name, publicAccess",5,5356949,9.333671087777763e-05
+"name, position",5,5356949,9.333671087777763e-05
+"containedInPlace, description, name, sameAs, url",5,5356949,9.333671087777763e-05
+"containedInPlace, latitude, longitude, name",5,5356949,9.333671087777763e-05
+"containedInPlace, description, name, sameAs",5,5356949,9.333671087777763e-05
+"address, legalName",5,5356949,9.333671087777763e-05
+"address, description, latitude, longitude, name, sameAs, url",5,5356949,9.333671087777763e-05
+"address, description, geo, image, name, review, sameAs, url",5,5356949,9.333671087777763e-05
+"address, events, name",5,5356949,9.333671087777763e-05
+"containedInPlace, description, image, latitude, longitude, name",4,5356949,7.46693687022221e-05
+"areaServed, name",4,5356949,7.46693687022221e-05
+"hasmap, name, sameAs, url",4,5356949,7.46693687022221e-05
+"address, description, geo, name",4,5356949,7.46693687022221e-05
+"alternateName, description, name, sameAs",4,5356949,7.46693687022221e-05
+"geoMidpoint, name",4,5356949,7.46693687022221e-05
+"about, description, geo, mainEntityOfPage, name, photo, url",4,5356949,7.46693687022221e-05
+"containedinPlace, name",4,5356949,7.46693687022221e-05
+"dateModified, description, name",4,5356949,7.46693687022221e-05
+"about, breadcrumb, dateModified, datePublished, description, inLanguage, isPartOf, name, potentialAction, url",4,5356949,7.46693687022221e-05
+"containedInPlace, description, geo, hasMap, image, latitude, longitude, name, photo, url",4,5356949,7.46693687022221e-05
+"availableLanguage, name",4,5356949,7.46693687022221e-05
+"address, areaServed, email, geo, hasOfferCatalog, image, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, telephone, url",4,5356949,7.46693687022221e-05
+"addressLocality, description, hasOfferCatalog, name, postalCode, streetAddress, telephone, url",4,5356949,7.46693687022221e-05
+"about, breadcrumb, dateModified, datePublished, description, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, thumbnailUrl, url",4,5356949,7.46693687022221e-05
+containedIn,4,5356949,7.46693687022221e-05
+"address, name, sameAs, telephone, url",4,5356949,7.46693687022221e-05
+"\tsameAs, name",3,5356949,5.6002026526666575e-05
+"address, image, logo, maps, name, url",3,5356949,5.6002026526666575e-05
+"address, geo, name, publicAccess, review, sameAs",3,5356949,5.6002026526666575e-05
+"address, alternateName, description, hasMap, image, latitude, longitude, name, sameAs, url",3,5356949,5.6002026526666575e-05
+"address, geo, image, name",3,5356949,5.6002026526666575e-05
+"geo, image, potentialAction, sameAs, url",3,5356949,5.6002026526666575e-05
+"address, geo, name, photo, sameAs, telephone",3,5356949,5.6002026526666575e-05
+"name, sameAs, slogan",3,5356949,5.6002026526666575e-05
+"address, containedInPlace, containsPlace, name, sameAs, url",3,5356949,5.6002026526666575e-05
+"Name, name",3,5356949,5.6002026526666575e-05
+"description, image, mainEntityOfPage, name, url",3,5356949,5.6002026526666575e-05
+"containsPlace, geo, hasmap, name, url",3,5356949,5.6002026526666575e-05
+"additionalProperty, image, name",3,5356949,5.6002026526666575e-05
+"address, geo, image, name, openingHoursSpecification, sameAs, slogan, telephone, url",3,5356949,5.6002026526666575e-05
+"containedIn, description, name",3,5356949,5.6002026526666575e-05
+"containedInPlace, name, sameAs",3,5356949,5.6002026526666575e-05
+"description, name, sameas",3,5356949,5.6002026526666575e-05
+"Name, name, sameAs",3,5356949,5.6002026526666575e-05
+"geo, image, name, telephone",3,5356949,5.6002026526666575e-05
+"alternateName, geo, hasMap, image, keywords",3,5356949,5.6002026526666575e-05
+"alternateName, name, sameAs, url",3,5356949,5.6002026526666575e-05
+"alternateName, containedInPlace, name",3,5356949,5.6002026526666575e-05
+"address, containedInPlace, image, latitude, longitude, name, url",3,5356949,5.6002026526666575e-05
+"description, geo, name, photo, url",3,5356949,5.6002026526666575e-05
+"@sameAs, address, image, mainEntityOfPage, name, potentialAction, subjectOf, url",3,5356949,5.6002026526666575e-05
+"address, description, geo, hasMap, image, logo, name, sameAs, url",3,5356949,5.6002026526666575e-05
+"address, containedInPlace, description, image, latitude, longitude, name, url",3,5356949,5.6002026526666575e-05
+"geo, url",2,5356949,3.733468435111105e-05
+"name, sameAs, telephone",2,5356949,3.733468435111105e-05
+"name, sameas, url",2,5356949,3.733468435111105e-05
+"description, geo, hasMap, name, url",2,5356949,3.733468435111105e-05
+"address, description, name, url",2,5356949,3.733468435111105e-05
+"address, name, sameAs, slogan, url",2,5356949,3.733468435111105e-05
+"address, geo, hasMap, name, sameAs",2,5356949,3.733468435111105e-05
+"address, description, geo, hasMap, image, interactionCount, name, photos",2,5356949,3.733468435111105e-05
+"endDate, event, location, logo, url",2,5356949,3.733468435111105e-05
+"address, geo, image, name, openingHours, publicAccess, telephone",2,5356949,3.733468435111105e-05
+"containedInPlace, containsPlace, description, name, sameAs",2,5356949,3.733468435111105e-05
+"description, logo, name",2,5356949,3.733468435111105e-05
+"name, sameAs, slogan, telephone, url",2,5356949,3.733468435111105e-05
+"description, name, photo",2,5356949,3.733468435111105e-05
+"address, alternateName, description, geo, hasMap, image, mainEntityOfPage, name, sameAs",2,5356949,3.733468435111105e-05
+"breadcrumb, inLanguage, isPartOf, name, potentialAction, url",2,5356949,3.733468435111105e-05
+"address, containedInPlace, description, image, latitude, longitude, name, telephone, url",2,5356949,3.733468435111105e-05
+"additionalProperty, address, amenityFeature, author, dateCreated, dateModified, description, geo, identifier, image, keywords, name, provider, sourceOrganization, telephone, url",2,5356949,3.733468435111105e-05
+"address, description, geo, name, photo, url",2,5356949,3.733468435111105e-05
+"description, geo, image, name",2,5356949,3.733468435111105e-05
+"containedInPlace, geo, hasMap, latitude, longitude, name, url",2,5356949,3.733468435111105e-05
+"additionalType, description, geo, image, name, photo",2,5356949,3.733468435111105e-05
+"containedInPlace, containsPlace, description, image, latitude, longitude, name",2,5356949,3.733468435111105e-05
+"addressCountry, name, postalCode",2,5356949,3.733468435111105e-05
+"address, coordinates, name",2,5356949,3.733468435111105e-05
+"additionalType, addressCountry, addressLocality, addressRegion, name, postalCode",2,5356949,3.733468435111105e-05
+"containedInPlace, description, image, latitude, longitude, name, telephone",2,5356949,3.733468435111105e-05
+"additionalType, description, geo, name",2,5356949,3.733468435111105e-05
+"additionalProperty, address, amenityFeature, author, dateCreated, dateModified, description, geo, identifier, image, keywords, license, name, provider, sourceOrganization, telephone, url",2,5356949,3.733468435111105e-05
+"additionalType, address, aggregateRating, description, geo, image, isAccessibleForFree, name, priceRange, publicAccess, telephone, touristType, url",2,5356949,3.733468435111105e-05
+"author, breadcrumb, dateModified, datePublished, description, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, thumbnailUrl, url",2,5356949,3.733468435111105e-05
+"address, containedInPlace, image, name",2,5356949,3.733468435111105e-05
+"image, latitude, longitude, name",2,5356949,3.733468435111105e-05
+"containedInPlace, description, name, url",2,5356949,3.733468435111105e-05
+"additionalType, address, alternateName, description, disambiguatingDescription, hasMap, image, keywords, latitude, logo, longitude, mainEntityOfPage, map, sameAs, slogan, telephone",2,5356949,3.733468435111105e-05
+"address, description, geo, image, logo, name, telephone, url",2,5356949,3.733468435111105e-05
+"hasMap, image, logo, mainEntityOfPage, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"description, geocontains, geotouches, geowithin, name, url",1,5356949,1.8667342175555525e-05
+"brand, description, image, name, url",1,5356949,1.8667342175555525e-05
+"address, containedInPlace, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"address, containedInPlace, image, latitude, longitude, name, telephone",1,5356949,1.8667342175555525e-05
+"containedInPlace, image, latitude, longitude, name, url",1,5356949,1.8667342175555525e-05
+"containedInPlace, description, image, latitude, longitude, name, url",1,5356949,1.8667342175555525e-05
+"hasMap, logo, mainEntityOfPage, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"containedIn, description, name, url",1,5356949,1.8667342175555525e-05
+"address, description, geo, name, telephone, url",1,5356949,1.8667342175555525e-05
+"containedInPlace, description, geo, hasMap, image, name, publicAccess, sameAs, subjectOf, tourBookingPage, touristType",1,5356949,1.8667342175555525e-05
+"containsplace, geocontains, name",1,5356949,1.8667342175555525e-05
+"containedIn, description, name, sameAs",1,5356949,1.8667342175555525e-05
+"containedInPlace, hasMap, image, latitude, longitude, name",1,5356949,1.8667342175555525e-05
+"containedInPlace, latitude, longitude, name, url",1,5356949,1.8667342175555525e-05
+"description, geodisjoint, name",1,5356949,1.8667342175555525e-05
+"alternateName, hasMap, latitude, longitude, name, sameAs, slogan",1,5356949,1.8667342175555525e-05
+"description, geocontains, name",1,5356949,1.8667342175555525e-05
+"address, containedInPlace, containsPlace, description, image, latitude, longitude, name, telephone",1,5356949,1.8667342175555525e-05
+"description, geocontains, geodisjoint, name",1,5356949,1.8667342175555525e-05
+"address, description, hasOfferCatalog, name, telephone, url",1,5356949,1.8667342175555525e-05
+"addressLocality, description, email, hasOfferCatalog, name, postalCode, streetAddress, telephone",1,5356949,1.8667342175555525e-05
+"description, geocontains, geowithin, name",1,5356949,1.8667342175555525e-05
+"description, hasMap, image, logo, mainEntityOfPage, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"address, alternateName, description, geo, hasMap, image, mainEntityOfPage, name, sameAs, subjectOf",1,5356949,1.8667342175555525e-05
+"address, contactPoint, geo, hasMap, image, knowsAbout, name, openingHours, sameAs, telephone, url",1,5356949,1.8667342175555525e-05
+"containedInPlace, containsPlace, image, name",1,5356949,1.8667342175555525e-05
+"address, containedInPlace, description, latitude, longitude, name",1,5356949,1.8667342175555525e-05
+"aggregateRating, description, hasMap, name, video",1,5356949,1.8667342175555525e-05
+"address, description, image, name, openingHoursSpecification, priceRange, telephone, url",1,5356949,1.8667342175555525e-05
+"AggregateRating, containedInPlace, name, review, video",1,5356949,1.8667342175555525e-05
+"additionalType, addressCountry, addressLocality, addressRegion, name, postalCode, streetAddress, telephone, url",1,5356949,1.8667342175555525e-05
+"address, geo, image, name, openingHoursSpecification, telephone, url",1,5356949,1.8667342175555525e-05
+"address, description, geo, hasMap, image, name, photos",1,5356949,1.8667342175555525e-05
+"about, author, dateModified, datePublished, description, headline, image, isPartOf, keywords, mainEntityOfPage, name, publisher, url, wordCount",1,5356949,1.8667342175555525e-05
+"address, geo, map, name, openingHoursSpecification, telephone, url",1,5356949,1.8667342175555525e-05
+"address, aggregateRating, description, geo, hasMap, image, name, photos, sameAs",1,5356949,1.8667342175555525e-05
+"additionalType, addressCountry, addressLocality, addressRegion, description, name, postalCode, streetAddress",1,5356949,1.8667342175555525e-05
+"image, name, priceRange",1,5356949,1.8667342175555525e-05
+"address, alternateName, description, geo, image, name, url",1,5356949,1.8667342175555525e-05
+"address, geo, image, name, openingHoursSpecification, priceRange, telephone, url",1,5356949,1.8667342175555525e-05
+alternateName,1,5356949,1.8667342175555525e-05
+"addressCountry, addressRegion, area, geo, name, population, postalCode, timezone, url",1,5356949,1.8667342175555525e-05
+"containsPlace, name, sameAs",1,5356949,1.8667342175555525e-05
+"contentLocation, geo, image, name",1,5356949,1.8667342175555525e-05
+"SameAs, alternateName, containedIn, geo, name",1,5356949,1.8667342175555525e-05
+"alternateName, containedInPlace, geo, name",1,5356949,1.8667342175555525e-05
+"address, aggregateRating, description, geo, hasMap, image, interactionCount, name, photos, sameAs",1,5356949,1.8667342175555525e-05
+"address, geo, hasMap, image, logo, name, sameAs, telephone, url",1,5356949,1.8667342175555525e-05
+"alternateName, containedInPlace, containsPlace, description, hasMap, logo, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"address, breadcrumb, dateModified, datePublished, description, image, inLanguage, isPartOf, name, openingHoursSpecification, potentialAction, priceRange, telephone, url",1,5356949,1.8667342175555525e-05
+"about, address, alternateName, areaServed, breadcrumb, contactPoint, currenciesAccepted, dateModified, datePublished, description, disambiguatingDescription, geo, hasMap, hasOfferCatalog, image, inLanguage, isPartOf, itemListElement, knowsAbout, logo, name, openingHours, paymentAccepted, potentialAction, priceRange, primaryImageOfPage, sameAs, slogan, telephone, thumbnailUrl, url",1,5356949,1.8667342175555525e-05
+"description, image, mainEntityOfPage, name, subjectOf, url",1,5356949,1.8667342175555525e-05
+"address, geo, map, name, telephone, url",1,5356949,1.8667342175555525e-05
+"address, alternateName, description, geo, hasMap, image, logo, mainEntityOfPage, name, sameAs, subjectOf",1,5356949,1.8667342175555525e-05
+"address, aggregateRating, contactPoint, geo, image, name, openingHoursSpecification, priceRange, sameAs, slogan, telephone, url",1,5356949,1.8667342175555525e-05
+,1,5356949,1.8667342175555525e-05
+"name, postalCode, url",1,5356949,1.8667342175555525e-05
+"Hasmap, description, image, map, name, postalCode, sameAs, slogan, url",1,5356949,1.8667342175555525e-05
+"availableAtOrFrom, name",1,5356949,1.8667342175555525e-05
+"address, description, logo, name, sameAs, telephone, url",1,5356949,1.8667342175555525e-05
+"additionalType, name, sameAs",1,5356949,1.8667342175555525e-05
+"additionalType, alternateName, description, geo, hasMap, name, sameAs, slogan, url",1,5356949,1.8667342175555525e-05
+"additionalType, alternateName, description, geo, hasMap, name, sameAs",1,5356949,1.8667342175555525e-05
+"@namd, address, name",1,5356949,1.8667342175555525e-05
+"Name, address, name",1,5356949,1.8667342175555525e-05
+"containedInPlace, name, nickname, sameAs",1,5356949,1.8667342175555525e-05
+"containedInPlace, description, geo, mainEntityOfPage, name, url",1,5356949,1.8667342175555525e-05
+"address, geo, image, name, priceRange, sameAs, telephone, url",1,5356949,1.8667342175555525e-05
+"containsPlace, description, geo, image, name, publicAccess, sameAs",1,5356949,1.8667342175555525e-05
+"additionalType, alternateName, description, geo, hasMap, image, name, sameAs",1,5356949,1.8667342175555525e-05
+"containedIn, description, image, name, sameAs, touristType, url",1,5356949,1.8667342175555525e-05
+"additionalType, alternateName, description, geo, hasMap, image, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"aggregateRating, geo, hasmap, name, openingHoursSpecification",1,5356949,1.8667342175555525e-05
+"address, description, url",1,5356949,1.8667342175555525e-05
+"description, geo, hasMap, name, sameAs, slogan, url",1,5356949,1.8667342175555525e-05
+"geoMidpoint, geoRadius, name, sameAs, slogan, url",1,5356949,1.8667342175555525e-05
+"@name, name, sameAs",1,5356949,1.8667342175555525e-05
+"additionalType, alternatename, disambiguatingdescription, mainEntityOfPage, name, sameAs, sameas, slogan, url",1,5356949,1.8667342175555525e-05
+"address, geo, name, telephone",1,5356949,1.8667342175555525e-05
+"description, geo, hasMap, keywords, name, slogan, url",1,5356949,1.8667342175555525e-05
+"alternateName, image, name",1,5356949,1.8667342175555525e-05
+"containedInPlace, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"containsPlace, hasMap, name, sameAs",1,5356949,1.8667342175555525e-05
+"additionalProperty, address, amenityFeature, author, dateCreated, dateModified, description, geo, identifier, keywords, license, name, provider, sourceOrganization, telephone, url",1,5356949,1.8667342175555525e-05
+"alternateName, description, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"address, description, geo, hasMap, image, logo, name, sameAs, telephone, url",1,5356949,1.8667342175555525e-05
+"containedIn, description",1,5356949,1.8667342175555525e-05
+"address, areaServed, breadcrumb, contactPoint, currenciesAccepted, dateModified, datePublished, description, disambiguatingDescription, geo, hasMap, hasOfferCatalog, image, inLanguage, isPartOf, itemListElement, knowsAbout, logo, name, openingHours, paymentAccepted, potentialAction, priceRange, primaryImageOfPage, slogan, telephone, thumbnailUrl, url",1,5356949,1.8667342175555525e-05
+"hasMap, image, name, url",1,5356949,1.8667342175555525e-05
+"alternateName, hasMap, latitude, longitude, name, sameAs",1,5356949,1.8667342175555525e-05
+"address, aggregateRating, description, geo, hasMap, image, logo, name, openingHoursSpecification, paymentAccepted, priceRange, sameAs, telephone, url",1,5356949,1.8667342175555525e-05
+"about, additionalProperty, additionalType, address, alternateName, breadcrumb, contactPoint, currenciesAccepted, dateModified, datePublished, description, disambiguatingDescription, foundingDate, geo, hasMap, image, inLanguage, isPartOf, knowsAbout, logo, mainEntityOfPage, name, openingHours, paymentAccepted, potentialAction, priceRange, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",1,5356949,1.8667342175555525e-05
+"addressLocality, description, hasOfferCatalog, name, postalCode, streetAddress, telephone",1,5356949,1.8667342175555525e-05
+"address, image, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"description, hasMap, name, photo, sameAs",1,5356949,1.8667342175555525e-05
+"containedInPlace, description, geo, image, name, sameAs",1,5356949,1.8667342175555525e-05
+telephone,1,5356949,1.8667342175555525e-05
+"containsplace, description, image, name",1,5356949,1.8667342175555525e-05
+"containedInPlace, description, geo, hasMap, image, name, photo, publicAccess, sameAs, tourBookingPage, touristType",1,5356949,1.8667342175555525e-05
+"alternateName, hasMap, name",1,5356949,1.8667342175555525e-05
+"SameAs, alternateName, containedInPlace, description, geo, image, name, url",1,5356949,1.8667342175555525e-05
+"address, hasMap, name",1,5356949,1.8667342175555525e-05
+"containedInPlace, description, geo, identifier, name",1,5356949,1.8667342175555525e-05
+"containedInPlace, description, geo, hasMap, image, name, publicAccess, sameAs, subjectOf, touristType",1,5356949,1.8667342175555525e-05
+"areaServed, hasOfferCatalog, name",1,5356949,1.8667342175555525e-05
+"description, name, providesService, serviceLocation, serviceUrl, url",1,5356949,1.8667342175555525e-05
+"alternateName, description, image, name, photo, url",1,5356949,1.8667342175555525e-05
+"description, hasMap, maps, name",1,5356949,1.8667342175555525e-05
+"name, sameAs, sameas, url",1,5356949,1.8667342175555525e-05
+"address, description, geo, image, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"address, description, image, name, slogan, telephone, url",1,5356949,1.8667342175555525e-05
+"description, geo, hasMap, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"address, hasMap, latitude, longitude, name",1,5356949,1.8667342175555525e-05
+"additionalType, alternateName, containedInPlace, description, geo, hasMap, image, name, sameAs, url",1,5356949,1.8667342175555525e-05
+"address, alternateName, description, geo, image, name, sameAs, url",1,5356949,1.8667342175555525e-05

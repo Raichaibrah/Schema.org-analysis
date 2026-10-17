@@ -1,0 +1,1280 @@
+C-Set,Count,Total entities,Percentage
+name,2652907,3884675,68.29160740602495
+"name, url",261013,3884675,6.719043420620772
+"address, alternateName, description, founder, foundingDate, foundingLocation, image, logo, name, sameAs, telephone, url",222570,3884675,5.729436825474461
+"name, sameAs",77260,3884675,1.9888407653149878
+"address, alternateName, description, diversityPolicy, founder, foundingDate, foundingLocation, image, logo, name, sameAs, url",74190,3884675,1.9098122751581534
+address,57090,3884675,1.4696210107666665
+,40012,3884675,1.0299960743176713
+department,27405,3884675,0.7054644210905675
+"logo, name, url",24745,3884675,0.6369902244074471
+"alternateName, logo, name, sameAs, url",19675,3884675,0.5064773758422519
+"address, telephone",16346,3884675,0.42078166127153493
+"address, geo, name, url",14977,3884675,0.3855406179410118
+"address, name",14957,3884675,0.3850257743569282
+"address, contactPoint, logo, name, sameAs, url",11940,3884675,0.30736161969791553
+"image, logo, name, url",11433,3884675,0.294310334841396
+"logo, url",10261,3884675,0.26414050081409646
+"logo, name, sameAs, url",9782,3884675,0.25180999697529394
+telephone,9234,3884675,0.23770328277140299
+"address, image, logo, name, sameAs, url",9201,3884675,0.23685379085766506
+"alternateName, contactPoint, logo, name, sameAs, url",8988,3884675,0.23137070668717458
+"sameAs, url",8766,3884675,0.22565594290384652
+"address, logo, name, sameAs, telephone, url",8748,3884675,0.22519258367817127
+"name, sameAs, url",7272,3884675,0.18719712717280082
+"address, contactPoint, description, geo, hasMap, image, name, sameAs, url",6978,3884675,0.17962892648677173
+events,6735,3884675,0.17337357694015587
+"image, logo, name, sameAs, url",6193,3884675,0.15942131581149002
+"address, name, url",6052,3884675,0.15579166854370058
+"department, name, url",5951,3884675,0.15319170844407834
+"address, logo, name, url",5629,3884675,0.1449027267403322
+"address, logo, name, telephone",5398,3884675,0.13895628334416651
+"address, name, telephone, url",5359,3884675,0.13795233835520346
+"address, aggregateRating, brand, mainEntityOfPage, name, reviews",5174,3884675,0.13319003520243006
+"areaServed, description, image, location, name, review",5050,3884675,0.12999800498111166
+"description, image, location, name, review",4879,3884675,0.12559609233719682
+"contactPoint, logo, name, sameAs, url",4746,3884675,0.1221723825030408
+"department, location, telephone",4597,3884675,0.11833679780161789
+brand,3885,3884675,0.10000836620824136
+"address, name, telephone",3616,3884675,0.0930837200023168
+"aggregateRating, image, logo, name",3534,3884675,0.090972861307574
+"address, email, logo, name, telephone, url",3440,3884675,0.08855309646238102
+"address, description, name, sameAs, url",3265,3884675,0.08404821510164942
+"aggregateRating, image, logo, name, url",3263,3884675,0.08399673074324106
+"location, parentOrganization",3012,3884675,0.07753544376299176
+"address, logo, mainEntityOfPage, naics, name, sameAs, telephone, url",2892,3884675,0.0744463822584901
+"department, location",2891,3884675,0.07442064007928592
+"contactPoint, description, logo, name, sameAs, url",2858,3884675,0.07357114816554795
+headline,2830,3884675,0.0728503671478309
+"logo, name",2781,3884675,0.07158900036682606
+"address, description, email, logo, name, taxID, telephone, url",2610,3884675,0.06718708772291118
+"address, alternateName, logo, name, sameAs, telephone, url",2585,3884675,0.06654353324280667
+"description, image, name, review",2513,3884675,0.06469009634010567
+"additionalType, address, alternateName, awards, contactPoint, diversityPolicy, email, foundingDate, image, isicV4, logo, naics, name, sameAs, slogan, taxID, telephone, url",2422,3884675,0.062347558032525244
+"address, description, image, name, parentOrganization",2322,3884675,0.05977334011210719
+"address, name, sameAs, telephone",2256,3884675,0.05807435628463127
+"address, description, logo, makesOffer, name, url",2222,3884675,0.057199122191689135
+"description, name",2178,3884675,0.05606646630670519
+"description, image, mainEntityOfPage, name, url",2176,3884675,0.056014981948296835
+"address, alternateName, contactPoint, description, legalName, location, logo, mainEntityOfPage, name, sameAs, url",2151,3884675,0.05537142746819232
+"address, aggregateRating, email, logo, name, url",2108,3884675,0.05426451376241256
+"address, name, sameAs",2099,3884675,0.05403283414957493
+"address, contactPoint, legalName, logo, potentialAction, sameAs, url",2071,3884675,0.05331205313185788
+"description, name, sameAs",2000,3884675,0.05148435840836107
+"contactPoint, name, url",1923,3884675,0.049502210609639156
+"address, name, openingHours",1920,3884675,0.04942498407202662
+"geo, latitude, longitude",1901,3884675,0.04893588266714719
+"address, email, image, logo, name, telephone, url",1898,3884675,0.04885865612953464
+"address, logo, name, telephone, url",1897,3884675,0.048832913950330466
+"address, description, image, logo, name, telephone, url",1875,3884675,0.048266586007838494
+"email, location, parentOrganization, telephone",1784,3884675,0.04592404770025806
+"alternateName, logo, name, url",1780,3884675,0.04582107898344134
+"makesOffer, name, url",1775,3884675,0.04569236808742044
+"description, name, url",1763,3884675,0.04538346193697027
+"address, description, foundingDate, logo, name, url",1679,3884675,0.04322111888381911
+"address, alternateName, brand, description, foundingDate, name, sameAs, telephone",1631,3884675,0.04198549428201844
+"location, name",1629,3884675,0.04193400992361008
+"address, name, parentOrganization, potentialAction, url",1602,3884675,0.041238971085097206
+"address, geo, image, name, telephone, url",1433,3884675,0.0368885427995907
+email,1392,3884675,0.035833113452219297
+url,1380,3884675,0.03552420730176913
+"address, legalName",1376,3884675,0.035421238584952414
+"address, aggregateRating, email, logo, name, telephone, url",1316,3884675,0.03387670783270158
+"department, name",1292,3884675,0.033258895531801246
+"address, email, name, telephone",1268,3884675,0.03264108323090091
+"alternateName, description, image, location, logo, name, telephone, url",1259,3884675,0.032409403618063284
+"address, alumni, brand, description, employees, founder, image, legalName, location, makesOffer, name, sameAs, url",1223,3884675,0.031482685166712786
+"address, alternateName, contactPoint, logo, name, sameAs, url",1218,3884675,0.031353974270691885
+"email, faxNumber, location, parentOrganization, telephone",1214,3884675,0.031251005553875166
+"aggregateRating, name",1196,3884675,0.030787646328199914
+"description, location, name, review",1185,3884675,0.030504482356953924
+"address, description, name, sameAs, telephone, url",1165,3884675,0.029989638772870315
+"description, logo, name, url",1125,3884675,0.028959951604703098
+"logo, mainEntityOfPage, name, url",1100,3884675,0.02831639712459858
+"address, alternateName, faxNumber, logo, name, sameAs, slogan, telephone, url",1098,3884675,0.028264912766190222
+"areaServed, description, location, name, review",1082,3884675,0.027853037898923332
+"alternateName, contactPoint, logo, name, url",1078,3884675,0.02775006918210661
+"email, location, parentOrganization",1052,3884675,0.027080772522797916
+"address, department, diversityPolicy, email, faxNumber, foundingDate, hasCredential, hasMap, image, logo, name, photo, telephone, url",1029,3884675,0.026488702401101766
+"name, telephone, url",1019,3884675,0.02623128060905996
+"address, alternateName, logo, name, subOrganization, url",1013,3884675,0.02607682753383488
+"department, name, subOrganization",1008,3884675,0.025948116637813972
+"legalName, sameAs",975,3884675,0.025098624724076018
+memberOf,970,3884675,0.024969913828055117
+"legalName, sameAs, url",970,3884675,0.024969913828055117
+"legalName, parentOrganization, sameAs, url",970,3884675,0.024969913828055117
+"email, faxNumber, location, name, sameAs, telephone",931,3884675,0.023965968839092074
+"address, alternateName, logo, name, sameAs, url",914,3884675,0.023528351792621003
+"address, description, name",909,3884675,0.023399640896600103
+"itemListElement, itemListOrder, name, numberOfItems, url",900,3884675,0.023167961283762476
+"address, alternateName, description, foundingDate, logo, name, sameAs, url",890,3884675,0.02291053949172067
+"description, name, review",865,3884675,0.02226698501161616
+"address, alternateName, contactPoint, foundingDate, logo, name, sameAs, url",853,3884675,0.02195807886116599
+"address, email, geo, legalName, name, publicAccess, telephone, url",842,3884675,0.021674914889920006
+"address, aggregateRating, email, image, logo, name, telephone, url",839,3884675,0.021597688352307465
+"address, email, name, sameAs, telephone",832,3884675,0.0214174930978782
+"address, logo, name",829,3884675,0.021340266560265657
+"address, logo, name, sameAs",825,3884675,0.021237297843448934
+"address, description, logo, name, sameAs, telephone, url",820,3884675,0.021108586947428034
+"address, alumni, description, email, image, logo, name, potentialAction, sameAs, telephone, url",799,3884675,0.020568001184140244
+"geo, image",794,3884675,0.02043929028811934
+"description, image, name",783,3884675,0.020156126316873354
+"aggregateRating, image, name",778,3884675,0.020027415420852453
+"address, contactPoint, description, email, founder, foundingDate, foundingLocation, logo, name, numberOfEmployees, sameAs, telephone, url",765,3884675,0.019692767091198105
+SameAs,759,3884675,0.019538314015973023
+"address, description, image, name, sameAs, url",753,3884675,0.01938386094074794
+additionalType,737,3884675,0.01897198607348105
+"address, image, logo, name, telephone",727,3884675,0.018714564281439246
+"address, image, name, telephone, url",714,3884675,0.0183799159517849
+"address, alternateName, department, name, telephone, url",707,3884675,0.018199720697355634
+"location, parentOrganization, telephone",694,3884675,0.01786507236770129
+"address, department, telephone",664,3884675,0.017092806991575872
+"address, aggregateRating, contactPoint, description, email, hasMap, image, logo, name, openingHours, review, sameAs, url",659,3884675,0.016964096095554968
+"about, aggregateRating, description, educationalCredentialAwarded, educationalLevel, hasCourseInstance, hasPart, image, inLanguage, isAccessibleForFree, name, offers, provider, sameAs, timeRequired, url",642,3884675,0.0165264790490839
+"alternateName, description, foundingDate, name, sameAs, telephone, url",634,3884675,0.016320541615450455
+"address, aggregateRating, name, telephone",629,3884675,0.016191830719429555
+"address, email, telephone",615,3884675,0.015831440210571025
+"description, mainEntityOfPage, name, url",610,3884675,0.015702729314550124
+"address, alternateName, description, foundingDate, image, logo, name, sameAs, telephone, url",606,3884675,0.015599760597733402
+"address, department",592,3884675,0.015239370088874875
+"address, description, email, foundingDate, image, logo, name, sameAs, telephone, url",587,3884675,0.015110659192853971
+"additionalType, name, sameAs, url",583,3884675,0.015007690476037248
+"address, aggregateRating, logo, name, url",581,3884675,0.014956206117628889
+"address, description, email, legalName, logo, telephone, url",580,3884675,0.014930463938424707
+"address, email, foundingDate, name, sameAs, telephone",576,3884675,0.014827495221607985
+"contactPoint, logo, name, url",567,3884675,0.014595815608770359
+"additionalType, address, alternateName, description, email, foundingDate, image, logo, mainEntityOfPage, name, sameAs, slogan, telephone, url",565,3884675,0.014544331250361999
+"address, aggregateRating, description, image, name, sameAs, url",565,3884675,0.014544331250361999
+"address, contactPoint, description, logo, name, sameAs, telephone, url",561,3884675,0.014441362533545277
+"contactPoint, description, name, telephone, url",555,3884675,0.014286909458320195
+"address, image, logo, name, openingHours, sameAs, slogan, telephone, url",549,3884675,0.014132456383095111
+"address, email, faxNumber, name, telephone",549,3884675,0.014132456383095111
+"address, description, email, name, vatID",543,3884675,0.013978003307870027
+"name, telephone",531,3884675,0.013669097157419862
+"address, description, email, logo, name, telephone, url",523,3884675,0.013463159723786417
+"legalName, logo, name, url",523,3884675,0.013463159723786417
+"address, description, name, url",509,3884675,0.01310276921492789
+"hasCredential, name",494,3884675,0.012716636526865182
+"address, contactPoint, name, sameAs, url",487,3884675,0.012536441272435918
+"address, aggregateRating, mainEntityOfPage, name, telephone, url",487,3884675,0.012536441272435918
+"location, makesOffer, name, url",479,3884675,0.012330503838802473
+"address, duns, foundingDate, logo, name, telephone, url",477,3884675,0.012279019480394114
+"address, description, name, telephone, url",472,3884675,0.01215030858437321
+"address, email, logo, name, telephone",472,3884675,0.01215030858437321
+"areaServed, description, location, name",470,3884675,0.012098824225964849
+"address, contactPoint, email, logo, name, openingHours, sameAs, telephone, url",467,3884675,0.012021597688352308
+"address, email, image, name, sameAs, telephone, url",467,3884675,0.012021597688352308
+"address, email, logo, name",467,3884675,0.012021597688352308
+"address, sameAs",463,3884675,0.011918628971535585
+"additionalType, address, name, telephone, url",460,3884675,0.011841402433923044
+"address, brand, name, sameAs, subOrganization",456,3884675,0.011738433717106322
+"address, contactPoint, email, foundingDate, foundingLocation, logo, name, parentOrganization, sameAs, url",452,3884675,0.0116354650002896
+"address, identifier, name",448,3884675,0.011532496283472877
+"address, email, logo, sameAs, telephone, url",447,3884675,0.011506754104268697
+"Name, address, duns, foundingDate, url",443,3884675,0.011403785387451975
+"address, alumni, description, email, image, logo, name, telephone, url",442,3884675,0.011378043208247793
+"description, location, name",440,3884675,0.011326558849839434
+"address, email, logo, name, review, sameAs, telephone, url",425,3884675,0.010940426161776725
+"address, foundingDate, name, sameAs, telephone",422,3884675,0.010863199624164183
+"description, image, mainEntityOfPage, name, potentialAction, url",410,3884675,0.010554293473714017
+"address, aggregateRating, email, name, telephone, url",408,3884675,0.010502809115305656
+"degree, name",408,3884675,0.010502809115305656
+"address, alternateName, contactPoint, description, email, foundingDate, hasMap, image, knowsAbout, name, sameAs, telephone, url",394,3884675,0.010142418606447129
+"address, contactPoint, description, email, foundingDate, logo, name, sameAs, url",394,3884675,0.010142418606447129
+"degree, major, minor, name",386,3884675,0.009936481172813684
+"address, alternateName, contactPoint, description, geo, logo, name, sameAs, url",386,3884675,0.009936481172813684
+"email, hasCredential, logo, name, telephone, url",380,3884675,0.009782028097588602
+"address, alternateName, description, email, logo, name, telephone, url",379,3884675,0.00975628591838442
+"address, contactPoint, datePublished, logo, name, sameAs, url",376,3884675,0.00967905938077188
+"image, name, url",371,3884675,0.009550348484750977
+"address, email, name, telephone, url",371,3884675,0.009550348484750977
+"address, aggregateRating, description, email, hasMap, name, telephone, url",363,3884675,0.009344411051117532
+"address, email, logo, name, sameAs, telephone, url",357,3884675,0.00918995797589245
+"address, aggregateRating, email, logo, name, sameAs, telephone, url",356,3884675,0.009164215796688269
+"address, contactPoint, geo, logo, name, sameAs, url",347,3884675,0.008932536183850644
+"SameAs, name",345,3884675,0.008881051825442283
+"mainEntityOfPage, name, url",340,3884675,0.008752340929421381
+"address, alternateName, description, email, image, location, logo, name, sameAs, url",338,3884675,0.00870085657101302
+"address, email, hasCredential, hasMap, logo, name, telephone, url",337,3884675,0.008675114391808838
+sameAs,337,3884675,0.008675114391808838
+"address, description, hasCredential, legalName, logo, url",335,3884675,0.008623630033400477
+"address, alternateName, contactPoint, description, image, logo, name, sameAs, url",330,3884675,0.008494919137379575
+"address, geo, name",329,3884675,0.008469176958175395
+"address, location, name",322,3884675,0.00828898170374613
+"department, events",317,3884675,0.008160270807725228
+"contactPoint, location, name, url",313,3884675,0.008057302090908505
+"address, contactPoint, description, geo, logo, name, potentialAction, sameAs, url",311,3884675,0.008005817732500144
+"address, alternateName, description, faxNumber, foundingDate, image, logo, name, sameAs, telephone, url",309,3884675,0.007954333374091785
+alumni,308,3884675,0.007928591194887603
+"email, logo, name, sameAs, telephone, url",308,3884675,0.007928591194887603
+"image, location, logo, name, sameAs, url",291,3884675,0.0074909741484165335
+"address, alternateName, description, name, sameAs, telephone, url",289,3884675,0.007439489790008172
+"address, description, email, name, sameAs, telephone, url",285,3884675,0.0073365210731914515
+"address, alternateName, name, openingHours, telephone, url",281,3884675,0.007233552356374729
+"description, image, location, name",276,3884675,0.007104841460353826
+"address, description, faxNumber, foundingDate, image, logo, name, sameAs, telephone, url",268,3884675,0.006898904026720382
+"address, contactPoint, image, logo, name, sameAs, telephone, url",265,3884675,0.00682167748910784
+"address, description, email, geo, name, sameAs, telephone, url",257,3884675,0.006615740055474397
+"address, contactPoint, name, url",256,3884675,0.0065899978762702155
+"address, alternateName, description, geo, hasCredential, hasMap, image, legalName, logo, name, parentOrganization, sameAs, telephone, url",256,3884675,0.0065899978762702155
+"country, description, logo, name, type",256,3884675,0.0065899978762702155
+"address, containedInPlace, department, description, email, foundingDate, geo, image, logo, name, sameAs, telephone, url",256,3884675,0.0065899978762702155
+"image, name",251,3884675,0.006461286980249313
+"address, contactPoint, description, logo, name, sameAs",244,3884675,0.00628109172582005
+"address, description, logo, name, url",238,3884675,0.006126638650594966
+"address, description, logo, name, sameAs, url",232,3884675,0.005972185575369883
+"address, description, foundingDate, logo, memberOf, name, sameAs, url",230,3884675,0.005920701216961522
+"alternateName, areaServed, name",229,3884675,0.0058949590377573415
+"alternateName, brand, logo, name, sameAs, url",226,3884675,0.0058177325001448
+"address, alumni, description, email, location, logo, name, review, url",224,3884675,0.005766248141736438
+"course, name, url",223,3884675,0.005740505962532258
+"address, alternateName, description, foundingDate, logo, memberOf, name, sameAs, url",223,3884675,0.005740505962532258
+"address, email, hasMap, logo, name, telephone, url",222,3884675,0.005714763783328077
+"address, description, identifier, name",222,3884675,0.005714763783328077
+"address, department, logo, sameAs, telephone",211,3884675,0.005431599812082091
+"address, image, logo, name, url",210,3884675,0.005405857632877911
+"address, description, image, name, telephone, url",209,3884675,0.00538011545367373
+"address, aggregateRating, description, email, logo, name, telephone, url",204,3884675,0.005251404557652828
+"address, aggregateRating, description, hasMap, name, telephone",201,3884675,0.005174178020040286
+"address, logo, name, sameAs, url",198,3884675,0.005096951482427745
+"address, contactPoint, description, logo, name, sameAs, url",197,3884675,0.0050712093032235644
+"address, aggregateRating, name, openingHours, telephone, url",194,3884675,0.004993982765611023
+"address, alternateName, description, email, founder, foundingDate, name, sameAs, telephone, url",193,3884675,0.004968240586406842
+"address, contactPoint, geo, image, name, openingHoursSpecification, sameAs, telephone, url",192,3884675,0.004942498407202662
+"logo, name, sameAs",191,3884675,0.004916756227998482
+"address, description, email, founder, foundingDate, foundingLocation, image, legalName, location, logo, member, name, sameAs, telephone, url",190,3884675,0.004891014048794301
+"contactPoint, description, email, hasCredential, logo, mainEntityOfPage, name, openingHours, url",188,3884675,0.00483952969038594
+"contactPoint, description, logo, name, url",187,3884675,0.004813787511181759
+"address, geo, hasMap, logo, name, url",183,3884675,0.004710818794365038
+"address, alternateName, contactPoint, department, geo, image, logo, name, openingHoursSpecification, sameAs, slogan, telephone, url",183,3884675,0.004710818794365038
+"address, alternateName, contactPoint, description, logo, name, potentialAction, sameAs, url",183,3884675,0.004710818794365038
+"contactPoint, email, logo, telephone, url",181,3884675,0.004659334435956676
+"aggregateRating, description, image, name, sameAs, telephone",177,3884675,0.004556365719139954
+"address, alternateName, contactPoint, department, logo, name, sameAs, telephone, url",175,3884675,0.004504881360731593
+logo,175,3884675,0.004504881360731593
+"alternateName, logo, name, potentialAction, sameAs, url",169,3884675,0.00435042828550651
+"address, aggregateRating, description, name, sameAs, url",169,3884675,0.00435042828550651
+"address, description, image, name, url",169,3884675,0.00435042828550651
+"address, alumni, description, email, location, logo, name, url",167,3884675,0.004298943927098149
+"address, description, geo, identifier, name, telephone",165,3884675,0.004247459568689787
+"address, aggregateRating, name, telephone, url",164,3884675,0.004221717389485607
+"address, addressLocality, addressRegion, department, geo, latitude, longitude, name, postalCode, streetAddress, telephone",160,3884675,0.004118748672668885
+"aggregateRating, alternateName, logo, name, sameAs, url",159,3884675,0.004093006493464705
+"address, geo, image, name, sameAs, telephone, url",155,3884675,0.003990037776647982
+"faxNumber, location, parentOrganization, telephone",154,3884675,0.0039642955974438015
+"Address, Department, Telephone, alternateName, name, sameAs, url",153,3884675,0.003938553418239621
+"address, description, geo, image, name, telephone, url",152,3884675,0.00391281123903544
+"address, contactPoint, description, geo, hasMap, legalName, name, url",152,3884675,0.00391281123903544
+"brand, description, name, url",151,3884675,0.0038870690598312597
+"award, foundingDate, location, name, subOrganization, subjectOf, url",149,3884675,0.0038355847014228993
+"address, description, foundingDate, image, logo, name, sameAs, telephone, url",145,3884675,0.003732615984606177
+"aggregateRating, description, email, image, logo, name, telephone, url",145,3884675,0.003732615984606177
+"address, contactPoint, description, name, url",144,3884675,0.0037068738054019962
+"name, provider, sourceOrganization",143,3884675,0.0036811316261978156
+"contactPoint, logo, name, potentialAction, sameAs, url",141,3884675,0.0036296472677894544
+"contactPoint, name, sameAs, url",141,3884675,0.0036296472677894544
+"image, logo, name",140,3884675,0.003603905088585274
+"address, image, name",139,3884675,0.0035781629093810936
+"address, email, logo, name, openingHours, telephone, url",139,3884675,0.0035781629093810936
+"member, name",130,3884675,0.003346483296543469
+"address, alternateName, description, image, name, telephone, url",128,3884675,0.0032949989381351077
+"copy, name",126,3884675,0.0032435145797267465
+"additionalProperty, foundingDate, logo, name, sameAs, url",124,3884675,0.003192030221318386
+"address, department, email, name, parentOrganization, url",124,3884675,0.003192030221318386
+"address, geo, name, sameAs",123,3884675,0.0031662880421142055
+"address, department, diversityPolicy, email, faxNumber, foundingDate, hasCredential, hasMap, logo, name, photo, telephone, url",121,3884675,0.0031148036837058443
+"address, email, geo, image, name",121,3884675,0.0031148036837058443
+"address, alumni, email, faxNumber, logo, name, sameAs, telephone, url",120,3884675,0.0030890615045016637
+"address, contactPoint, description, geo, hasMap, legalName, logo, name, telephone, url",111,3884675,0.0028573818916640386
+"address, aggregateRating, alternateName, contactPoint, description, geo, image, logo, name, openingHoursSpecification, telephone, url",111,3884675,0.0028573818916640386
+"address, contactPoint, description, email, image, logo, name, telephone",109,3884675,0.002805897533255678
+"address, contactPoint, description, email, image, logo, memberOf, name, telephone",109,3884675,0.002805897533255678
+"address, alternateName, email, faxNumber, image, logo, name, parentOrganization, telephone, url",108,3884675,0.002780155354051497
+"alternateName, foundingDate, location, name, sameAs, telephone, url",108,3884675,0.002780155354051497
+"aggregateRating, name, review, url",105,3884675,0.0027029288164389553
+"address, description, hasCredential, legalName, url",104,3884675,0.002677186637234775
+"alternateName, description, image, logo, name, sameAs, url",103,3884675,0.0026514444580305946
+"image, name, telephone",103,3884675,0.0026514444580305946
+"(2016-2017), City, Digital, Financial, Forensic, Forensics, Grads, Name, Psychology, School, Science, Total",102,3884675,0.002625702278826414
+"address, alternateName, contactPoint, department, logo, name, telephone, url",102,3884675,0.002625702278826414
+"graduationYear, name, url",99,3884675,0.0025484757412138725
+"contactPoint, description, location, logo, name, url",99,3884675,0.0025484757412138725
+"author, description, inLanguage, logo, name, url",96,3884675,0.002471249203601331
+"description, logo, name, sameAs, url",94,3884675,0.00241976484519297
+"address, aggregateRating, description, hasMap, name",93,3884675,0.0023940226659887893
+"aggregateRating, logo, name, url",92,3884675,0.002368280486784609
+"aggregateRating, description, logo, name, url",92,3884675,0.002368280486784609
+"address, alternateName, contactPoint, description, logo, name, sameAs, url",92,3884675,0.002368280486784609
+"alternateName, name, sameAs",90,3884675,0.002316796128376248
+"additionalType, contactPoint, logo, name, sameAs, telephone, url",90,3884675,0.002316796128376248
+"hasCredential, name, sameAs, url",89,3884675,0.0022910539491720673
+"address, contactPoint, name",88,3884675,0.0022653117699678866
+"address, description, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",87,3884675,0.002239569590763706
+"address, aggregateRating, alternateName, brand, contactPoint, department, description, email, foundingDate, member, name, telephone",85,3884675,0.0021880852323553452
+"address, alternateName, diversityPolicy, hasMap, image, logo, name, sameAs, telephone, tourBookingPage, url",85,3884675,0.0021880852323553452
+"address, description, image, logo, name, url",83,3884675,0.002136600873946984
+"address, hasCredential, name, sameAs, telephone, url",82,3884675,0.0021108586947428034
+"name, review",81,3884675,0.0020851165155386228
+"address, areaServed, brand, contactPoint, description, geo, hasCredential, hasMap, image, logo, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",80,3884675,0.0020593743363344426
+"address, description, foundingDate, logo, name, sameAs, url",79,3884675,0.002033632157130262
+"address, alternateName, contactPoint, email, foundingDate, logo, name, potentialAction, sameAs, telephone, url",79,3884675,0.002033632157130262
+"aggregateRating, name, reviews",78,3884675,0.0020078899779260814
+"address, aggregateRating, logo, name, telephone, url",78,3884675,0.0020078899779260814
+"jobTitle, name",78,3884675,0.0020078899779260814
+"address, department, image, logo, name, url",77,3884675,0.0019821477987219008
+"description, name, sameAs, url",75,3884675,0.0019306634403135395
+"address, alternateName, contactPoint, description, email, hasMap, logo, name, openingHours, sameAs, url",75,3884675,0.0019306634403135395
+"address, description, email, faxNumber, foundingDate, logo, name, sameAs, url",75,3884675,0.0019306634403135395
+"additionalType, address, alternateName, description, email, foundingDate, logo, name, sameAs, telephone, url",75,3884675,0.0019306634403135395
+"areaServed, description, image, location, name",75,3884675,0.0019306634403135395
+"address, description, email, hasMap, image, logo, name, openingHoursSpecification, sameAs, telephone, url",75,3884675,0.0019306634403135395
+location,74,3884675,0.0019049212611093594
+"name, organization",74,3884675,0.0019049212611093594
+"address, email, logo, name, slogan, url",73,3884675,0.0018791790819051787
+"address, alternateName, description, logo, name, sameAs, url",73,3884675,0.0018791790819051787
+"address, geo, logo, name, review, sameAs, url",72,3884675,0.0018534369027009981
+"address, areaServed, contactPoint, description, geo, hasCredential, hasMap, image, logo, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",72,3884675,0.0018534369027009981
+"address, logo",72,3884675,0.0018534369027009981
+"address, brand, name, subOrganization",71,3884675,0.0018276947234968175
+"address, email, geo, name, sameAs, telephone",70,3884675,0.001801952544292637
+"address, description, geo, logo, name, telephone, url",69,3884675,0.0017762103650884565
+"address, description, email, image, legalName, logo, name, telephone, url",69,3884675,0.0017762103650884565
+"address, alternateName, description, email, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",69,3884675,0.0017762103650884565
+"description, disambiguatingdescription, name, sameAs",68,3884675,0.001750468185884276
+"address, aggregateRating, description, logo, mainEntityOfPage, name, numberOfEmployees, url",67,3884675,0.0017247260066800955
+"address, alternateName, contactPoint, description, geo, hasMap, image, logo, name, openingHours, sameAs, url",66,3884675,0.001698983827475915
+"hasCredential, location, name",65,3884675,0.0016732416482717345
+"address, image, legalName, name",65,3884675,0.0016732416482717345
+"address, aggregateRating, alternateName, logo, name, url",65,3884675,0.0016732416482717345
+"address, description, logo, mainEntityOfPage, name, url",64,3884675,0.0016474994690675539
+"address, description, email, hasCredential, image, name, telephone, url",64,3884675,0.0016474994690675539
+"articleSection, author, dateModified, datePublished, headline, image, inLanguage, isPartOf, mainEntityOfPage, publisher, thumbnailUrl, wordCount",64,3884675,0.0016474994690675539
+"address, image, name, sameAs, telephone, url",63,3884675,0.0016217572898633733
+"email, location, logo, name, sameAs, telephone, url",63,3884675,0.0016217572898633733
+"address, alternateName, description, geo, image, name, sameAs, telephone, url",62,3884675,0.001596015110659193
+"brand, description, image, name, url",62,3884675,0.001596015110659193
+"address, email, faxNumber, name, telephone, url",61,3884675,0.0015702729314550125
+"address, aggregateRating, description, email, image, logo, name, telephone, url",61,3884675,0.0015702729314550125
+"address, contactPoint, department, logo, name, potentialAction, sameAs, url",61,3884675,0.0015702729314550125
+"address, email, faxNumber, logo, name, telephone, url",60,3884675,0.0015445307522508318
+"address, description, email, geo, image, logo, name, photos, priceRange, sameAs, telephone, url",60,3884675,0.0015445307522508318
+"aggregateRating, description, email, logo, name, telephone, url",58,3884675,0.0014930463938424708
+"address, aggregateRating, mainEntityOfPage, name, telephone",58,3884675,0.0014930463938424708
+"contactPoint, image, logo, name, sameAs, url",58,3884675,0.0014930463938424708
+"address, hasCredential, legalName, logo, url",57,3884675,0.0014673042146382902
+"address, aggregateRating, description, email, hasMap, name, telephone",57,3884675,0.0014673042146382902
+"address, makesOffer, name, url",57,3884675,0.0014673042146382902
+"address, contactPoint, description, geo, hasMap, im\u5E74\u9F84, name, sameAs, url",56,3884675,0.0014415620354341096
+hasCredential,56,3884675,0.0014415620354341096
+"address, areaServed, br\u548C, contactPoint, description, geo, hasMap, logo, name, parentOrganization, sameAs, telephone, url",55,3884675,0.0014158198562299292
+"address, description, email, geo, hasMap, image, logo, name, openingHours, sameAs, telephone, url",55,3884675,0.0014158198562299292
+"address, mainEntityOfPage, name, telephone, url",55,3884675,0.0014158198562299292
+"address, logo, sameAs, url",55,3884675,0.0014158198562299292
+"address, dateModified, datePublished, geo, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",55,3884675,0.0014158198562299292
+"address, alternateName, department, email, logo, name, telephone, url",54,3884675,0.0013900776770257486
+Copy,53,3884675,0.001364335497821568
+"address, areaServed, br\u548C, contactPoint, description, geo, hasCredential, hasMap, image, logo, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",53,3884675,0.001364335497821568
+"address, affiliation, alternateName, award, description, email, geo, hasCredential, hasMap, logo, name, sameAs, telephone, url",53,3884675,0.001364335497821568
+"address, description, logo, mainEntityOfPage, name, telephone, url",52,3884675,0.0013385933186173876
+"email, location, name",52,3884675,0.0013385933186173876
+"actionableFeedbackPolicy, address, alternateName, areaServed, department, description, image, location, logo, name, sameAs, telephone, url",52,3884675,0.0013385933186173876
+"address, description, image, name, sameAs, telephone, url",52,3884675,0.0013385933186173876
+"contactPoint, image, logo, name, sameAs, telephone, url",52,3884675,0.0013385933186173876
+"address, geo, name, parentOrganization, url",51,3884675,0.001312851139413207
+"address, brand, department, employee, events, foundingDate, sameAs, subOrganization",51,3884675,0.001312851139413207
+"additionalType, address, contactPoint, description, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",51,3884675,0.001312851139413207
+"address, image, name, telephone",51,3884675,0.001312851139413207
+"address, geo",50,3884675,0.0012871089602090264
+"description, name, sameAs, telephone, url",50,3884675,0.0012871089602090264
+"address, description, name, parentOrganization, url",49,3884675,0.001261366781004846
+"location, member, name, url",49,3884675,0.001261366781004846
+"address, alternateName, br\u548C, description, foundingDate, name, sameAs, telephone",48,3884675,0.0012356246018006656
+"address, aggregateRating, description, hasMap, name, telephone, url",47,3884675,0.001209882422596485
+"degree, honors, name",47,3884675,0.001209882422596485
+"degree, honors, major, name",47,3884675,0.001209882422596485
+"address, alternateName, description, foundingDate, logo, name, url",47,3884675,0.001209882422596485
+"image, mainEntityOfPage, name, url",46,3884675,0.0011841402433923046
+"areaServed, location, name",46,3884675,0.0011841402433923046
+"aggregateRating, description, image, logo, name, url",46,3884675,0.0011841402433923046
+"alternateName, contactPoint, logo, name, potentialAction, sameAs, url",45,3884675,0.001158398064188124
+"address, contactPoint, description, logo, name, url",45,3884675,0.001158398064188124
+"additionalProperty, logo, name, sameAs, url",45,3884675,0.001158398064188124
+"address, areaServed, foundingDate, name, sameAs, telephone",45,3884675,0.001158398064188124
+"alternateName, description, image, name, sameAs, url",44,3884675,0.0011326558849839433
+"additionalProperty, foundingDate, logo, name, numberOfEmployees, sameAs, url",44,3884675,0.0011326558849839433
+"location, name, sameAs",43,3884675,0.001106913705779763
+"address, brand, email, logo, memberOf, sameAs, sponsor, telephone, url",43,3884675,0.001106913705779763
+"address, aggregateRating, contactPoint, department, description, logo, name, subOrganization, url",43,3884675,0.001106913705779763
+"address, dateModified, datePublished, geo, image, inLanguage, isPartOf, name, potentialAction, sameAs, telephone, url",42,3884675,0.0010811715265755823
+"address, email, image, name, telephone, url",42,3884675,0.0010811715265755823
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, sameAs, url",42,3884675,0.0010811715265755823
+"email, location, name, telephone, url",41,3884675,0.0010554293473714017
+"address, brand, department, employee, foundingDate, sameAs, subOrganization",40,3884675,0.0010296871681672213
+"address, department, name",40,3884675,0.0010296871681672213
+"email, location, name, telephone",40,3884675,0.0010296871681672213
+"aggregateRating, name, url",40,3884675,0.0010296871681672213
+"address, brand, contactPoint, url",39,3884675,0.0010039449889630407
+"address, alternateName, email, name, url",39,3884675,0.0010039449889630407
+"address, alternateName, contactPoint, email, founder, logo, name, sameAs, url",39,3884675,0.0010039449889630407
+"address, department, email, name, parentOrganization, telephone",38,3884675,0.00097820280975886
+"foundingDate, name, sameAs, url",38,3884675,0.00097820280975886
+"award, foundingDate, location, name, subOrganization, subjectOf",38,3884675,0.00097820280975886
+"address, description, email, keywords, logo, memberOf, name, url",37,3884675,0.0009524606305546797
+"address, geo, hasMap, image, name, sameAs, telephone, url",37,3884675,0.0009524606305546797
+"contactPoint, name",37,3884675,0.0009524606305546797
+"address, image, isAccessibleForFree, logo, name, url",37,3884675,0.0009524606305546797
+"address, hasCredential, hasMap, logo, name, telephone, url",37,3884675,0.0009524606305546797
+"\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\u01B5, address, alternateName, description, foundingDate, foundingLocation, image, logo, name, sameAs, telephone, url",36,3884675,0.0009267184513504991
+"email, name, telephone",36,3884675,0.0009267184513504991
+"address, alternateName, award, hasCredential, logo, name, sameAs, slogan, telephone, url",36,3884675,0.0009267184513504991
+"logo, name, sameAs, sponsor, url",36,3884675,0.0009267184513504991
+"description, image, name, url",35,3884675,0.0009009762721463184
+"address, identifier, legalName, logo, telephone, url",35,3884675,0.0009009762721463184
+"address, description, email, image, name, telephone, url",35,3884675,0.0009009762721463184
+"author, dateModified, datePublished, description, hasPart, headline, inLanguage, isAccessibleForFree, logo, mainEntityOfPage, name, publisher, url",35,3884675,0.0009009762721463184
+Name,35,3884675,0.0009009762721463184
+"address, areaServed, brand, contactPoint, description, geo, hasMap, logo, name, parentOrganization, sameAs, telephone, url",35,3884675,0.0009009762721463184
+"addressLocality, email, faxNumber, name, review, streetAddress, telephone",35,3884675,0.0009009762721463184
+"location, name, url",33,3884675,0.0008494919137379575
+"address, alternateName, description, email, geo, image, logo, name, sameAs, telephone, url",33,3884675,0.0008494919137379575
+"address, alternateName, containedInPlace, description, image, name, telephone, url",33,3884675,0.0008494919137379575
+"address, alternateName, alumni, award, description, employee, founder, foundingDate, foundingLocation, geo, image, legalName, logo, memberOf, name, sameAs, subOrganization, telephone, url",33,3884675,0.0008494919137379575
+"address, containedInPlace, description, image, name, telephone, url",33,3884675,0.0008494919137379575
+"address, description, geo, name, telephone, url",33,3884675,0.0008494919137379575
+"address, aggregateRating, contactPoint, description, image, logo, name, review, url",33,3884675,0.0008494919137379575
+"address, contactPoint, geo, name, sameAs, telephone, url",32,3884675,0.0008237497345337769
+"name, rating, reviewCount, reviewRating",32,3884675,0.0008237497345337769
+"address, alternateName, email, founder, foundingDate, logo, name, sameAs, telephone, url",32,3884675,0.0008237497345337769
+"address, aggregateRating, alternateName, contactPoint, description, image, logo, name, sameAs, url",31,3884675,0.0007980075553295965
+"address, areaServed, containedInPlace, geo, image, logo, name, sameAs, url",31,3884675,0.0007980075553295965
+"areaServed, description, name",31,3884675,0.0007980075553295965
+"address, aggregateRating, image, name, review, telephone",31,3884675,0.0007980075553295965
+"contactPoint, logo, name, sameAs, telephone, url",31,3884675,0.0007980075553295965
+"address, contactPoint, description, geo, hasMap, legalName, logo, name, url",31,3884675,0.0007980075553295965
+"address, geo, image, name",30,3884675,0.0007722653761254159
+"areaServed, description, image, name, review",30,3884675,0.0007722653761254159
+"address, alternateName, description, logo, memberOf, name, sameAs, url",29,3884675,0.0007465231969212354
+"address, image, logo, name, telephone, url",29,3884675,0.0007465231969212354
+"address, aggregateRating, description, image, name, review, telephone, url",29,3884675,0.0007465231969212354
+"address, alternateName, description, faxNumber, foundingDate, logo, name, sameAs, telephone, url",29,3884675,0.0007465231969212354
+"address, alternateName, description, email, foundingDate, foundingLocation, geo, image, logo, name, telephone, url",29,3884675,0.0007465231969212354
+"address, areaServed, containedInPlace, geo, image, logo, name, sameAs, telephone, url",29,3884675,0.0007465231969212354
+"address, contactPoint, description, legalName, logo, name, sameAs, url",29,3884675,0.0007465231969212354
+"address, hoursAvailable, image, name, telephone",28,3884675,0.0007207810177170548
+"address, contactPoint, logo, name, sameAs, telephone, url",28,3884675,0.0007207810177170548
+"address, contactPoint, department, email, logo, name, sameAs, url",28,3884675,0.0007207810177170548
+"address, alternateName, description, faxNumber, foundingDate, name, sameAs, telephone, url",28,3884675,0.0007207810177170548
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",27,3884675,0.0006950388385128743
+"address, areaServed, description, geo, image, name, url",27,3884675,0.0006950388385128743
+"\u56FE\u50CF, address, contactPoint, description, geo, hasMap, name, sameAs, url",27,3884675,0.0006950388385128743
+"address, alternateName, hasMap, keywords, location, name, sameAs, url",27,3884675,0.0006950388385128743
+"address, alternateName, description, foundingDate, image, logo, name, sameAs, url",27,3884675,0.0006950388385128743
+"address, description, geo, image, name, review, sameAs, telephone, url",27,3884675,0.0006950388385128743
+"address, contactPoint, department, logo, name, sameAs, url",27,3884675,0.0006950388385128743
+"address, alternateName, department, logo, name, sameAs, url",27,3884675,0.0006950388385128743
+"address, description, image, logo, name, sameAs, telephone, url",27,3884675,0.0006950388385128743
+"address, contactPoint, legalName, logo, name, sameAs, url",27,3884675,0.0006950388385128743
+"address, alternateName, description, faxNumber, foundingDate, image, name, sameAs, telephone, url",26,3884675,0.0006692966593086938
+"address, contactPoint, description, name",26,3884675,0.0006692966593086938
+"branchCode, memberOf, name",25,3884675,0.0006435544801045132
+"memberOf, name",25,3884675,0.0006435544801045132
+"affiliation, author, brand, contactPoint, description, familyName, givenName, inLanguage, logo, name, sameAs, url",25,3884675,0.0006435544801045132
+"address, alternateName, contactPoint, logo, name, url",25,3884675,0.0006435544801045132
+"branchCode, name",25,3884675,0.0006435544801045132
+"address, alternateName, description, logo, name, sameAs, telephone, url",24,3884675,0.0006178123009003328
+"address, aggregateRating, geo, name",24,3884675,0.0006178123009003328
+member,24,3884675,0.0006178123009003328
+"address, brand, contactPoint, event, url",24,3884675,0.0006178123009003328
+"description, name, useRightsUrl",23,3884675,0.0005920701216961523
+"address, description, geo, image, name, url",23,3884675,0.0005920701216961523
+"alternateName, email, foundingDate, location, name, telephone, url",23,3884675,0.0005920701216961523
+"address, aggregateRating, description, email, hasMap, name, url",23,3884675,0.0005920701216961523
+"address, contactPoint, description, founder, foundingDate, foundingLocation, image, logo, name, numberOfEmployees, sameAs, telephone, url",23,3884675,0.0005920701216961523
+"address, alternateName, contactPoint, image, logo, name, sameAs, url",23,3884675,0.0005920701216961523
+"address, hasCredential, legalName, url",22,3884675,0.0005663279424919717
+"address, founder, foundingdate, foundinglocation, logo, name, sameAs, telephone, url",22,3884675,0.0005663279424919717
+"address, containedInPlace, image, logo, name, sameAs, telephone, url",22,3884675,0.0005663279424919717
+"address, foundingDate, logo, name, potentialAction, sameAs, telephone, url",22,3884675,0.0005663279424919717
+"description, image, mainEntityOfPage, url",22,3884675,0.0005663279424919717
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, sameAs, telephone, url",22,3884675,0.0005663279424919717
+"address, alternateName, description, email, logo, name, sameAs, url",22,3884675,0.0005663279424919717
+"contactPoint, image, name, sameAs, url",21,3884675,0.0005405857632877912
+"Contactpoint, image, name, url",21,3884675,0.0005405857632877912
+"description, logo, mainEntityOfPage, name, sameAs, telephone, url",21,3884675,0.0005405857632877912
+"address, aggregateRating, alumni, brand, description, email, established, mobile, name, region, telephone, url",21,3884675,0.0005405857632877912
+"address, description, foundingDate, logo, name, sameAs, telephone, url",21,3884675,0.0005405857632877912
+"address, description, hasCredential, image, name, telephone",20,3884675,0.0005148435840836107
+"address, email, hasCredential, name, telephone, url",20,3884675,0.0005148435840836107
+"address, contactPoint, description, name, sameAs, url",20,3884675,0.0005148435840836107
+"address, description, name, telephone",20,3884675,0.0005148435840836107
+"address, aggregateRating, contactPoint, founders, foundingDate, legalName, logo, name, sameAs, url",20,3884675,0.0005148435840836107
+"address, description, geo, image, logo, name, telephone, url",20,3884675,0.0005148435840836107
+"additionalProperty, name, sameAs, url",20,3884675,0.0005148435840836107
+"address, image, logo, name, sameAs",20,3884675,0.0005148435840836107
+"address, alternateName, description, email, foundingDate, foundingLocation, geo, image, logo, name, sameAs, telephone, url",20,3884675,0.0005148435840836107
+"mainEntityOfPage, url",20,3884675,0.0005148435840836107
+"address, contactpoint, description, name",20,3884675,0.0005148435840836107
+"description, location, logo, mainEntityOfPage, name, sameAs, url",20,3884675,0.0005148435840836107
+"address, alternateName, email, faxNumber, geo, image, logo, name, openingHours, sameAs, telephone, url",19,3884675,0.00048910140487943
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, sameAs, url",19,3884675,0.00048910140487943
+"address, email, image, name, telephone",19,3884675,0.00048910140487943
+"mainEntityOfPage, name, potentialAction, url",19,3884675,0.00048910140487943
+"address, aggregateRating, name",19,3884675,0.00048910140487943
+"address, description, image, name, telephone",19,3884675,0.00048910140487943
+"address, aggregateRating, areaServed, award, contactPoint, foundingDate, name, numberOfEmployees, url",19,3884675,0.00048910140487943
+"additionalType, contactPoint, description, image, logo, name, sameAs, telephone, url",18,3884675,0.00046335922567524953
+"address, description, email, itemListElement, logo, name, telephone, url",18,3884675,0.00046335922567524953
+"address, email, endDate, image, name, price, startDate, telephone",18,3884675,0.00046335922567524953
+"email, location, name, url",18,3884675,0.00046335922567524953
+"address, contactPoint, description, foundingDate, image, logo, name, openingHours, priceRange, sameAs, slogan, telephone, url",18,3884675,0.00046335922567524953
+"address, description, duns, founder, foundingDate, foundingLocation, image, logo, name, sameAs, telephone, url",18,3884675,0.00046335922567524953
+"address, aggregateRating, email, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, telePhone, url",18,3884675,0.00046335922567524953
+"degree, location, name",17,3884675,0.000437617046471069
+"aggregateRating, alternateName, contactPoint, logo, name, sameAs, url",17,3884675,0.000437617046471069
+"address, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",17,3884675,0.000437617046471069
+"address, faxNumber, name, telephone",17,3884675,0.000437617046471069
+"dateGraduated, degree, location, name",17,3884675,0.000437617046471069
+"address, aggregateRating, telephone, url",17,3884675,0.000437617046471069
+"brand, description, image, logo, name, url",17,3884675,0.000437617046471069
+"location, logo, name, sameAs, telephone, url",16,3884675,0.00041187486726688847
+"address, aggregateRating, name, url",16,3884675,0.00041187486726688847
+"address, alternateName, department, description, image, logo, name, sameAs, telephone, url",16,3884675,0.00041187486726688847
+"address, image, name, url",16,3884675,0.00041187486726688847
+"email, name, telephone, url",16,3884675,0.00041187486726688847
+"address, description, geo, image, name, review, sameAs, url",16,3884675,0.00041187486726688847
+"address, aggregateRating, description, image, logo, name, telephone, url",16,3884675,0.00041187486726688847
+"address, brand, contactPoint, description, geo, isAccessibleForFree, logo, name, openingHoursSpecification, publisher, sameAs, telephone, url",15,3884675,0.00038613268806270796
+"areaServed, description, name, review",15,3884675,0.00038613268806270796
+"alumni, hasCredential, location, name",15,3884675,0.00038613268806270796
+"address, foundingDate, logo, name, parentOrganization, url",15,3884675,0.00038613268806270796
+"description, name, position, url",15,3884675,0.00038613268806270796
+"address, alternateName, email, faxNumber, name, telephone, url",15,3884675,0.00038613268806270796
+"address, alternateName, description, hasMap, logo, name, sameAs, telephone, url",15,3884675,0.00038613268806270796
+"address, containedInPlace, image, logo, name, sameAs, url",14,3884675,0.0003603905088585274
+"name, sameAS",14,3884675,0.0003603905088585274
+"address, sameAs, telephone",14,3884675,0.0003603905088585274
+"award, name, sameAs",14,3884675,0.0003603905088585274
+"address, telephone, url",14,3884675,0.0003603905088585274
+"address, areaServed, knowsAbout, logo, name, sameAs, url",14,3884675,0.0003603905088585274
+"address, contactPoint, email, location, logo, name, sameAs, url",14,3884675,0.0003603905088585274
+"address, alternateName, description, image, logo, name, sameAs, url",14,3884675,0.0003603905088585274
+"address, aggregateRating, description, name, telephone",14,3884675,0.0003603905088585274
+"address, branchCode, contactPoints, description, keywords, logo, memberOf, name, url",14,3884675,0.0003603905088585274
+"address, aggregateRating, mainEntityOfPage, name, url",14,3884675,0.0003603905088585274
+"address, geo, image, inLanguage, isPartOf, name, sameAs, telephone, url",13,3884675,0.0003346483296543469
+"address, description, faxNumber, image, logo, name, sameAs, telephone, url",13,3884675,0.0003346483296543469
+"address, description, email, geo, image, name, sameAs, telephone, url",13,3884675,0.0003346483296543469
+"address, email, geo, image, name, telephone, url",13,3884675,0.0003346483296543469
+"address, department, email, image, name, telephone, url",13,3884675,0.0003346483296543469
+"address, image, logo, name, sameAs, telephone, url",13,3884675,0.0003346483296543469
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, priceRange, sameAs, telephone, url",13,3884675,0.0003346483296543469
+"address, contactPoint, description, image, logo, name, sameAs, telephone, url",13,3884675,0.0003346483296543469
+"address, aggregateRating, description, email, logo, name, sameAs, telephone, url",13,3884675,0.0003346483296543469
+"alternateName, member, name, sameAs, url",13,3884675,0.0003346483296543469
+"areaServed, image, location, name, review",12,3884675,0.0003089061504501664
+"address, alumni, contactPoint, department, logo, name, url",12,3884675,0.0003089061504501664
+"address, email, geo, image, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, telePhone, url",12,3884675,0.0003089061504501664
+"address, email, image, name",12,3884675,0.0003089061504501664
+"description, name, telephone, url",12,3884675,0.0003089061504501664
+"\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\uFFFD\u01B5, address, alternateName, description, diversityPolicy, foundingDate, foundingLocation, image, logo, name, sameAs, url",12,3884675,0.0003089061504501664
+"hasOfferCatalog, name, numberOfEmployees",12,3884675,0.0003089061504501664
+"address, alternateName, description, geo, image, logo, name, sameAs, telephone, url",11,3884675,0.00028316397124598583
+"address, aggregateRating, email, logo, name, negativeNotes, positiveNotes, telephone, url",11,3884675,0.00028316397124598583
+"address, description, email, headline, image, name, organizer, price, telephone",11,3884675,0.00028316397124598583
+"alternateName, description, logo, name, sameAs, url",11,3884675,0.00028316397124598583
+description,11,3884675,0.00028316397124598583
+"\u975E\u8425\u5229\u7EC4\u7EC7Status, address, areaServed, br\u548C, brand, contactPoint, description, founder, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, sameAs, slogan, subOrganization, telephone, url",11,3884675,0.00028316397124598583
+"author, description, doorTime, endDate, eventAttendanceMode, eventStatus, inLanguage, location, logo, name, organizer, startDate, url",11,3884675,0.00028316397124598583
+"address, alternateName, logo, name, url",10,3884675,0.0002574217920418053
+"address, alternateName, contactPoint, description, email, foundingDate, geo, logo, name, sameAs, url",10,3884675,0.0002574217920418053
+"address, description, faxNumber, foundingDate, logo, name, sameAs, telephone, url",10,3884675,0.0002574217920418053
+"address, alternateName, foundingDate, logo, name, sameAs, telephone, url",10,3884675,0.0002574217920418053
+"address, author, breadcrumb, description, geo, inLanguage, isAccessibleForFree, name, publisher, sameAs, url",10,3884675,0.0002574217920418053
+"department, employee, name, parentOrganization",10,3884675,0.0002574217920418053
+"description, location, logo, name, url",10,3884675,0.0002574217920418053
+"description, email, founder, foundingDate, foundingLocation, legalName, location, logo, member, name, sameAs, telephone, url",10,3884675,0.0002574217920418053
+"address, contactPoint, geo, logo, name, sameAs, telephone, url",10,3884675,0.0002574217920418053
+"alumni, name, sameAs",10,3884675,0.0002574217920418053
+"address, description, faxNumber, foundingDate, name, sameAs, telephone, url",10,3884675,0.0002574217920418053
+"alternateName, contactPoint, description, logo, name, sameAs, url",10,3884675,0.0002574217920418053
+"address, founder, logo, name, sameAs, telephone",10,3884675,0.0002574217920418053
+"address, aggregateRating, email, logo, name, positiveNotes, telephone, url",10,3884675,0.0002574217920418053
+"alternateName, image, logo, name, url",10,3884675,0.0002574217920418053
+"address, email, name, subOrganization, telephone",10,3884675,0.0002574217920418053
+"aggregateRating, alternateName, hasCredential, name, sameAs, url",10,3884675,0.0002574217920418053
+"additionalType, contactPoint, image, logo, name, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"address, brand, email, logo, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"address, hasMap, logo, name, telephone, url",9,3884675,0.00023167961283762477
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, priceRange, sameAs, url",9,3884675,0.00023167961283762477
+"address, alternateName, description, faxNumber, image, logo, name, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"address, email, telephone, url",9,3884675,0.00023167961283762477
+"address, alternateName, description, foundingDate, logo, name, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"ContactPoint, logo, name, sameAs, url",9,3884675,0.00023167961283762477
+"areaServed, logo, name, sameAs, url",9,3884675,0.00023167961283762477
+"address, containedInPlace, image, logo, name, openingHoursSpecification, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, priceRange, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"address, aggregateRating, award, description, email, logo, name, telephone, url",9,3884675,0.00023167961283762477
+"address, alternateName, contactPoint, description, foundingDate, geo, image, logo, name, sameAs, url",9,3884675,0.00023167961283762477
+"alternateName, description, location, logo, name, sameAs, url",9,3884675,0.00023167961283762477
+"\u975E\u8425\u5229\u7EC4\u7EC7Status, address, areaServed, contactPoint, description, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"address, description, email, image, logo, name, sameAs, telephone, url",9,3884675,0.00023167961283762477
+"address, description, email, faxNumber, logo, name, openingHours, telephone, url",9,3884675,0.00023167961283762477
+"address, contactPoint, email, location, logo, name, url",8,3884675,0.00020593743363344423
+"breadcrumb, description, inLanguage, isAccessibleForFree, name, sameAs, speakable, url",8,3884675,0.00020593743363344423
+"address, alternateName, description, email, geo, image, logo, name, telephone, url",8,3884675,0.00020593743363344423
+"email, name",8,3884675,0.00020593743363344423
+"address, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, name, potentialAction, sameAs, telephone, url",8,3884675,0.00020593743363344423
+"department, name, sameAs, url",8,3884675,0.00020593743363344423
+"email, image, name, telephone",8,3884675,0.00020593743363344423
+"address, description, geo, name, openingHours, telephone, url",8,3884675,0.00020593743363344423
+"address, alumni, contactPoint, department, description, foundingDate, logo, name, numberOfStudents, offers, sameAs, url",8,3884675,0.00020593743363344423
+"address, alternateName, description, foundingDate, name, sameAs, telephone, url",8,3884675,0.00020593743363344423
+"address, aggregateRating, mainEntityOfPage, name",8,3884675,0.00020593743363344423
+"author, description, isAccessibleForFree, name, publisher, url",8,3884675,0.00020593743363344423
+"department, url",8,3884675,0.00020593743363344423
+"address, aggregateRating, description, image, name, telephone",8,3884675,0.00020593743363344423
+"address, email, logo, member, name, telephone, url",8,3884675,0.00020593743363344423
+"name, subOrganization",8,3884675,0.00020593743363344423
+"alternateName, name, sameAs, url",8,3884675,0.00020593743363344423
+"address, description, logo, name, telephone, url",8,3884675,0.00020593743363344423
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, priceRange, sameAs, url",8,3884675,0.00020593743363344423
+"aggregateRating, logo, name, sameAs, url",8,3884675,0.00020593743363344423
+"areaServed, brand, hasCredential, name",8,3884675,0.00020593743363344423
+"address, alternateName, areaServed, description, logo, name, url",8,3884675,0.00020593743363344423
+"address, alternateName, contactPoint, email, logo, name, sameAs, url",8,3884675,0.00020593743363344423
+"address, alternateName, email, faxNumber, name, url",8,3884675,0.00020593743363344423
+"alternateName, contactPoint, name, sameAs, url",8,3884675,0.00020593743363344423
+"address, description, geo, image, name, review, url",8,3884675,0.00020593743363344423
+"Address, contactPoint, description, logo, name, url",8,3884675,0.00020593743363344423
+"address, email, founder, logo, name, sameAs, telephone, url",7,3884675,0.0001801952544292637
+"caption, copyrightHolder, description, name, video",7,3884675,0.0001801952544292637
+"address, department, name, url",7,3884675,0.0001801952544292637
+"address, description, email, headline, image, name, organizer, telephone",7,3884675,0.0001801952544292637
+"address, description, image, isAccessibleForFree, logo, name, url",7,3884675,0.0001801952544292637
+"address, description, hasOfferCatalog, name, url",7,3884675,0.0001801952544292637
+"address, description, duration, email, headline, image, name, organizer, telephone",7,3884675,0.0001801952544292637
+"address, image, logo, name",7,3884675,0.0001801952544292637
+"address, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, sameAs, url",7,3884675,0.0001801952544292637
+"address, aggregateRating, containedInPlace, image, logo, name, sameAs, telephone, url",7,3884675,0.0001801952544292637
+"breadcrumb, description, hasOfferCatalog, name, speakable, url",7,3884675,0.0001801952544292637
+"location, name, telephone",7,3884675,0.0001801952544292637
+"aggregateRating, image, logo, name, sameAs, url",7,3884675,0.0001801952544292637
+"address, alternateName, geo, hasMap, image, logo, name, sameAs, slogan, telephone, tourBookingPage, url",7,3884675,0.0001801952544292637
+"department, funding, hasCredential, location, logo, name, photo, url",7,3884675,0.0001801952544292637
+"address, alternateName, contactPoint, email, founder, logo, name, potentialAction, sameAs, url",7,3884675,0.0001801952544292637
+"address, email, faxNumber, name, url",7,3884675,0.0001801952544292637
+"address, areaServed, containedInPlace, geo, image, logo, name, priceRange, sameAs, telephone, url",7,3884675,0.0001801952544292637
+"URL, name",7,3884675,0.0001801952544292637
+"alternateName, logo, name, potentialAction, url",6,3884675,0.0001544530752250832
+"address, alternateName, description, faxNumber, foundingDate, logo, name, telephone, url",6,3884675,0.0001544530752250832
+"image, logo, name, sameAs",6,3884675,0.0001544530752250832
+"address, description, email, endDate, headline, image, name, organizer, price, startDate, telephone",6,3884675,0.0001544530752250832
+"AlternateName, address, logo, name, sameAs, url",6,3884675,0.0001544530752250832
+"foundingDate, location, name, parentOrganization, url",6,3884675,0.0001544530752250832
+"address, description, logo, name, parentOrganization, sameAs, url",6,3884675,0.0001544530752250832
+"description, email, headline, image, name, organizer, price, telephone",6,3884675,0.0001544530752250832
+"address, contactPoint, description, image, logo, name, sameAs, title, url",6,3884675,0.0001544530752250832
+"address, email, foundingDate, logo, name, parentOrganization, telephone, url",6,3884675,0.0001544530752250832
+"address, logo, name, url, vatID",6,3884675,0.0001544530752250832
+"address, description, hasMap, logo, name, sameAs, url",6,3884675,0.0001544530752250832
+"aggregateRating, description, name, review",6,3884675,0.0001544530752250832
+"address, alternateName, description, email, image, logo, name, sameAs, telephone, url",6,3884675,0.0001544530752250832
+"address, image, logo, name, openingHours, telephone, url",6,3884675,0.0001544530752250832
+"copy, employeeQualification, genExperience, name, profDevelopment, specExperience, teachingLevel, teachingQual, teachingStaff",6,3884675,0.0001544530752250832
+"address, email, logo, name, url",6,3884675,0.0001544530752250832
+"address, geo, image, inLanguage, isPartOf, name, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",6,3884675,0.0001544530752250832
+"address, alternateName, description, foundingDate, logo, mainEntityOfPage, name, sameAs, url",6,3884675,0.0001544530752250832
+"address, alternateName, description, image, logo, name, sameAs, telephone, url",6,3884675,0.0001544530752250832
+"address, email, logo, name, startDate, telephone, url",6,3884675,0.0001544530752250832
+"address, logo, name, openingHoursSpecification, telephone, url",6,3884675,0.0001544530752250832
+"aggregateRating, name, owns, review, url",6,3884675,0.0001544530752250832
+"aggregateRating, description, image, name, telephone",6,3884675,0.0001544530752250832
+"address, alternateName, description, geo, hasCredential, image, logo, name, potentialAction, sameAs, telephone, url",6,3884675,0.0001544530752250832
+"additionalType, address, name, url",6,3884675,0.0001544530752250832
+"hasMap, name",6,3884675,0.0001544530752250832
+"address, award, geo, image, logo, name, telephone, url",6,3884675,0.0001544530752250832
+"description, info, name",6,3884675,0.0001544530752250832
+"address, aggregateRating, alternateName, contactPoint, description, geo, logo, name, sameAs, url",6,3884675,0.0001544530752250832
+"address, name, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"address, location, logo, name, url",5,3884675,0.00012871089602090266
+"address, alternateName, image, logo, name, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"address, email, image, makesOffer, name, telephone",5,3884675,0.00012871089602090266
+"additionalProperty, alternateName, description, foundingDate, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"contactPoint, email, employee, logo, telephone, url",5,3884675,0.00012871089602090266
+"address, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, priceRange, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"address, name, parentOrganization, potentialAction, sameAs, url",5,3884675,0.00012871089602090266
+"address, email, logo, name, sameAs, startDate, telephone, url",5,3884675,0.00012871089602090266
+"areaServed, email, geo, image, logo, mainEntityOfPage, name, openingHoursSpecification, parentOrganization, telephone, url",5,3884675,0.00012871089602090266
+"keywords, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"address, founder, logo, name, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"address, aggregateRating, description, hasCredential, image, name, review, telephone",5,3884675,0.00012871089602090266
+"address, aggregateRating, description, email, hasMap, name, review, telephone, url",5,3884675,0.00012871089602090266
+"description, email, image, location, name, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"address, foundingDate, logo, name, parentOrganization, telephone, url",5,3884675,0.00012871089602090266
+"email, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"address, alternateName, contactPoint, department, description, founder, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"contactPoint, founder, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"address, description, geo, name, review, telephone, url",5,3884675,0.00012871089602090266
+"contactPoint, logo, url",5,3884675,0.00012871089602090266
+"department, description, funding, hasCredential, location, logo, name, photo, url",5,3884675,0.00012871089602090266
+"address, description, geo, image, name, openingHours, review, sameAs, url",5,3884675,0.00012871089602090266
+"address, alternateName, brand, founder, foundingDate, hasMap, hasOfferCatalog, image, logo, name, openingHours, sameAs, specialOpeningHoursSpecification, url",5,3884675,0.00012871089602090266
+"address, description, foundingDate, image, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"Image, address, hasMenu, mainEntityOfPage, name, openingHours, telephone",5,3884675,0.00012871089602090266
+"alt, contactPoint, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"address, alternateName, contactPoint, description, foundingDate, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"address, geo, name, sameAs, url",5,3884675,0.00012871089602090266
+"address, aggregateRating, email, image, logo, name, reviews, telephone, url",5,3884675,0.00012871089602090266
+"address, containedInPlace, image, logo, name, openingHoursSpecification, sameAs, url",5,3884675,0.00012871089602090266
+"address, alternateName, description, email, faxNumber, geo, image, logo, name, openingHours, openingHoursSpecification, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"name, position, url",5,3884675,0.00012871089602090266
+"address, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, priceRange, sameAs, url",5,3884675,0.00012871089602090266
+"address, email, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"aggregateRating, areaServed, award, contactPoint, foundingDate, name, numberOfEmployees, url",5,3884675,0.00012871089602090266
+"branchCode, description, logo, memberOf, name, url",5,3884675,0.00012871089602090266
+"address, name, parentOrganization, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"alternateName, contactPoint, description, email, location, logo, name, sameAs, url",5,3884675,0.00012871089602090266
+"address, description, foundingDate, name, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"address, br\u548C, brand, contactPoint, description, geo, isAccessibleForFree, logo, name, openingHoursSpecification, publisher, sameAs, telephone, url",5,3884675,0.00012871089602090266
+"areaServed, description, image, name",5,3884675,0.00012871089602090266
+"address, alternateName, containedInPlace, description, image, name, sameAs, telephone, url",4,3884675,0.00010296871681672212
+"name, numberOfEmployees, url",4,3884675,0.00010296871681672212
+"email, founder, foundingDate, location, logo, memberOf, name, owns, parentOrganization, sameAs, telephone, url, vatID",4,3884675,0.00010296871681672212
+"address, alternateName, alumni, award, description, employee, founder, foundingDate, foundingLocation, geo, hasCredential, image, legalName, logo, memberOf, name, sameAs, subOrganization, telephone, url",4,3884675,0.00010296871681672212
+"description, image, name, parentOrganization, sameAs, url",4,3884675,0.00010296871681672212
+"address, description, image, name",4,3884675,0.00010296871681672212
+"address, alternateName, contactPoint, description, geo, hasCredential, hasMap, image, logo, name, sameAs, url",4,3884675,0.00010296871681672212
+"address, location, logo, name, sameAs, url",4,3884675,0.00010296871681672212
+"address, name, sameAs, subOrganization, url",4,3884675,0.00010296871681672212
+"address, breadcrumb, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",4,3884675,0.00010296871681672212
+"@title, contactPoint, description, logo, name, sameAs, url",4,3884675,0.00010296871681672212
+"address, aggregateRating, alternateName, contactPoint, email, logo, name, review, url",4,3884675,0.00010296871681672212
+"ContactPoint, logo, name, url",4,3884675,0.00010296871681672212
+"address, description, geo, interactionCount, name, telephone, url",4,3884675,0.00010296871681672212
+"address, alternateName, geo, image, name, sameAs, telephone, url",4,3884675,0.00010296871681672212
+"address, description, geo, logo, name, publisher, telephone, url",4,3884675,0.00010296871681672212
+"name, primaryImageOfPage, publisher, text",4,3884675,0.00010296871681672212
+"address, contactPoint, location, logo, name, url",4,3884675,0.00010296871681672212
+"alternateName, name, url",4,3884675,0.00010296871681672212
+"address, alternateName, email, name, telephone, url",4,3884675,0.00010296871681672212
+"description, email, headline, image, name, organizer, telephone",4,3884675,0.00010296871681672212
+"address, aggregateRating, contactPoint, legalName, logo, name, sameAs, url",4,3884675,0.00010296871681672212
+"address, url",4,3884675,0.00010296871681672212
+"address, aggregateRating, alumni, description, logo, name, sameAs, url",4,3884675,0.00010296871681672212
+"address, contactPoint, description, image, logo, name, sameAs, url",4,3884675,0.00010296871681672212
+"address, description, foundingDate, logo, name, numberOfEmployees, sameAs, url",4,3884675,0.00010296871681672212
+"name, parentOrganization, sameAs",4,3884675,0.00010296871681672212
+"description, email, image, name, telephone",4,3884675,0.00010296871681672212
+"description, endDate, headline, image, organizer, price, startDate",4,3884675,0.00010296871681672212
+"address, contactPoint, geo, hasMap, legalName, name, url",4,3884675,0.00010296871681672212
+"address, faxNumber, name, telephone, url",4,3884675,0.00010296871681672212
+"address, areaServed, containedInPlace, geo, image, logo, name, priceRange, sameAs, url",4,3884675,0.00010296871681672212
+"address, contactPoint, description, geo, name, telephone, url",4,3884675,0.00010296871681672212
+"description, logo, name, telephone, url",4,3884675,0.00010296871681672212
+"logo, sameAs",4,3884675,0.00010296871681672212
+"email, founder, foundingDate, image, location, logo, name, parentOrganization, sameAs, telephone, url, vatID",4,3884675,0.00010296871681672212
+"address, mainEntityOfPage, name, url",4,3884675,0.00010296871681672212
+"address, aggregateRating, containedInPlace, image, logo, name, sameAs, url",4,3884675,0.00010296871681672212
+"foundingDate, location, name, url",4,3884675,0.00010296871681672212
+"address, contactPoint, description, logo, maps, name, potentialAction, sameAs, url",4,3884675,0.00010296871681672212
+"\u975E\u8425\u5229\u7EC4\u7EC7Status, address, areaServed, brand, contactPoint, description, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",4,3884675,0.00010296871681672212
+"address, contactPoint, email, logo, name, url",3,3884675,7.72265376125416e-05
+"address, alternateName, contactPoint, geo, hasOfferCatalog, keywords, knowsAbout, logo, name, openingHoursSpecification, sameAs, url",3,3884675,7.72265376125416e-05
+"address, alternateName, email, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",3,3884675,7.72265376125416e-05
+"areaServed, image, location, name",3,3884675,7.72265376125416e-05
+"address, alternateName, description, email, image, logo, name, telephone, url",3,3884675,7.72265376125416e-05
+"PostalAddress, contactPoint, legalName, logo, name, sameAs, url",3,3884675,7.72265376125416e-05
+"alumni, name",3,3884675,7.72265376125416e-05
+"address, hasOfferCatalog, name, url",3,3884675,7.72265376125416e-05
+"additionalType, contactPoint, name, sameAs, telephone, url",3,3884675,7.72265376125416e-05
+"address, alternateName, contactPoint, department, description, logo, name, sameAs, url",3,3884675,7.72265376125416e-05
+"address, foundingDate, name, sameAs",3,3884675,7.72265376125416e-05
+"address, image, logo, name, openingHoursSpecification, sameAs, url",3,3884675,7.72265376125416e-05
+"areaServed, contactPoint, description, disambiguatingDescription, hasCredential, image, legalName, location, logo, name, nonprofitStatus, sameAs, url",3,3884675,7.72265376125416e-05
+"address, contactPoint, legalName, logo, potential\u884C\u4E3Aion, sameAs, url",3,3884675,7.72265376125416e-05
+"address, description, location, name, sameAs, telephone, url",3,3884675,7.72265376125416e-05
+"contactPoint, department, email, name",3,3884675,7.72265376125416e-05
+"address, contactPoint, description, email, foundingDate, name, sameAs, sponsor, telephone, url",3,3884675,7.72265376125416e-05
+"address, areaServed, email, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",3,3884675,7.72265376125416e-05
+"address, aggregateRating, alternateName, alumni, contactPoint, course, description, foundingDate, logo, name, sameAs, url",3,3884675,7.72265376125416e-05
+"address, hasCredential, latitude, logo, longitude, name, telephone, url",3,3884675,7.72265376125416e-05
+"applicationDeadline, description, educationalCredentialAwarded, educationalProgramMode, name, occupationalCategory, programPrerequisites, provider, startDate, timeToComplete, url",3,3884675,7.72265376125416e-05
+"address, aggregateRating, email, logo, name, telephone",3,3884675,7.72265376125416e-05
+"address, email, name, url",3,3884675,7.72265376125416e-05
+"address, aggregateRating, alternateName, contactPoint, description, email, geo, logo, name, sameAs, url",3,3884675,7.72265376125416e-05
+"address, contactPoint, description, geo, legalName, logo, name, url",3,3884675,7.72265376125416e-05
+"description, isAccessibleForFree, name, publisher, url",3,3884675,7.72265376125416e-05
+"address, contactPoint, geo, hasMap, legalName, logo, name, telephone, url",3,3884675,7.72265376125416e-05
+"address, contactPoint, email, foundingDate, foundingLocation, image, location, logo, name, sameAs, telephone, url",3,3884675,7.72265376125416e-05
+"address, alternateName, description, email, logo, name, sameAs, slogan, telephone, url",3,3884675,7.72265376125416e-05
+"location, logo, name, url",3,3884675,7.72265376125416e-05
+"address, description, foundingDate, logo, name, telephone, url",3,3884675,7.72265376125416e-05
+"aggregateRating, image, name, review",3,3884675,7.72265376125416e-05
+"address, aggregateRating, email, logo, name, positiveNotes, url",3,3884675,7.72265376125416e-05
+"address, email, name",3,3884675,7.72265376125416e-05
+"description, image, logo, name, url",3,3884675,7.72265376125416e-05
+"address, branchCode, contactPoints, description, logo, memberOf, name, url",3,3884675,7.72265376125416e-05
+"department, name, parentOrganization",3,3884675,7.72265376125416e-05
+"aggregateRating, logo, name",3,3884675,7.72265376125416e-05
+"\u6DFB\u52A0ress, address, br\u548C, brand, contactPoint, description, geo, isAccessibleForFree, logo, name, openingHoursSpecification, publisher, sameAs, telephone, url",3,3884675,7.72265376125416e-05
+"breadcrumb, inLanguage, isAccessibleForFree, name, sameAs, speakable, url",3,3884675,7.72265376125416e-05
+"description, image, name, telephone",3,3884675,7.72265376125416e-05
+"address, name, sameAs, url",3,3884675,7.72265376125416e-05
+"address, email, location, logo, name, sameAs, url",3,3884675,7.72265376125416e-05
+"address, aggregateRating, url",3,3884675,7.72265376125416e-05
+"address, breadcrumb, dateModified, datePublished, geo, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",3,3884675,7.72265376125416e-05
+openingHours,3,3884675,7.72265376125416e-05
+"address, areaServed, brand, contactPoint, description, founder, geo, hasCredential, hasMap, image, logo, name, nonprofitStatus, sameAs, slogan, subOrganization, telephone, url",3,3884675,7.72265376125416e-05
+"address, areaServed, contactPoint, description, hasCredential, hasMap, im\u5E74\u9F84, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",3,3884675,7.72265376125416e-05
+"address, contactPoint, description, faxNumber, foundingDate, logo, name, telephone, url",3,3884675,7.72265376125416e-05
+"contactPoint, founders, foundingDate, legalName, logo, name, sameAs, url",3,3884675,7.72265376125416e-05
+"alternateName, department, name",3,3884675,7.72265376125416e-05
+"description, email, faxNumber, logo, name, telephone, url",3,3884675,7.72265376125416e-05
+"address, description, email, logo, name, telephone",3,3884675,7.72265376125416e-05
+"address, areaServed, email, image, location, logo, name, telephone, url",2,3884675,5.148435840836106e-05
+"alternateName, location, name, sameAs",2,3884675,5.148435840836106e-05
+"address, alternateName, description, foundingDate, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, alternateName, description, logo, name, url",2,3884675,5.148435840836106e-05
+"description, headline, image, organizer, price",2,3884675,5.148435840836106e-05
+"aggregateRating, email, name, telephone",2,3884675,5.148435840836106e-05
+"\u975E\u8425\u5229\u7EC4\u7EC7Status, address, areaServed, br\u548C, contactPoint, description, founder, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, sameAs, slogan, subOrganization, telephone, url",2,3884675,5.148435840836106e-05
+"@name, address, alternateName, diversityPolicy, hasMap, image, logo, sameAs, telephone, tourBookingPage, url",2,3884675,5.148435840836106e-05
+"additionalType, address, contactPoint, description, name",2,3884675,5.148435840836106e-05
+"address, hasMap, logo, name, url",2,3884675,5.148435840836106e-05
+"member, name, sameAs",2,3884675,5.148435840836106e-05
+"address, areaServed, br\u548C, brand, contactPoint, description, founder, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, sameAs, slogan, telephone, url",2,3884675,5.148435840836106e-05
+"address, brand, contactPoint, description, geo, logo, name, openingHoursSpecification, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, contactPoint, logo, name, url",2,3884675,5.148435840836106e-05
+"actionableFeedbackPolicy, address, alternateName, areaServed, award, contactPoint, description, disambiguatingDescription, foundingDate, knowsAbout, legalName, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, alternateName, diversityPolicy, hasMap, image, logo, name, telephone, tourBookingPage, url",2,3884675,5.148435840836106e-05
+"address, alternateName, description, foundingDate, url",2,3884675,5.148435840836106e-05
+"alternateName, contactPoint, image, name, sameAs, url",2,3884675,5.148435840836106e-05
+"aggregateRating, description, email, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, department, description, name, telephone, url",2,3884675,5.148435840836106e-05
+"\u975E\u8425\u5229\u7EC4\u7EC7Status, address, areaServed, br\u548C, contactPoint, description, founder, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, sameAs, slogan, telephone, url",2,3884675,5.148435840836106e-05
+"address, alumni, campusSize, description, foundingDate, hasMap, hasOfferCatalog, image, name, review, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, alternateName, description, foundingDate, logo, name, telephone, url",2,3884675,5.148435840836106e-05
+"alternateName, contactPoint, description, hasCredential, location, name, sameAs, url",2,3884675,5.148435840836106e-05
+"department, member, name",2,3884675,5.148435840836106e-05
+"Organization, WebSite, alternateName, logo, name, url",2,3884675,5.148435840836106e-05
+"location, sameAs, url",2,3884675,5.148435840836106e-05
+"award, description, name",2,3884675,5.148435840836106e-05
+"brand, contactPoint, logo, mainEntityOfPage, sameAs, url",2,3884675,5.148435840836106e-05
+"address, alternateName, description, email, geo, hasMap, image, logo, name, openingHoursSpecification, priceRange, review, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, areaServed, email, faxNumber, image, legalName, location, logo, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, name, potentialAction, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",2,3884675,5.148435840836106e-05
+"address, description, email, headline, image, organizer, price, telephone",2,3884675,5.148435840836106e-05
+"address, image, logo, name, openingHoursSpecification, url",2,3884675,5.148435840836106e-05
+"address, email, geo, name, telephone",2,3884675,5.148435840836106e-05
+"alternateName, description, email, faxNumber, foundingDate, logo, mainEntityOfPage, name, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, email, geo, image, inLanguage, isPartOf, logo, mainEntityOfPage, name, openingHoursSpecification, publisher, telephone, url",2,3884675,5.148435840836106e-05
+"Image, Name, address, alternateName, description, disambiguatingDescription, keywords, knowsAbout, legalName, location, map, maps, openingHours, telephone, url",2,3884675,5.148435840836106e-05
+"author, datePublished, description",2,3884675,5.148435840836106e-05
+"audience, datePublished, description, email, endDate, headline, image, name, organizer, startDate",2,3884675,5.148435840836106e-05
+"address, alternateName, areaServed, geo, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, contactPoint, location, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"breadcrumb, contactPoint, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, legalName, logo, name, photo, photos, potentialAction, sameAs, url",2,3884675,5.148435840836106e-05
+"description, email, image, location, name, parentOrganization, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"description, image, location, name, parentOrganization, sameAs, url",2,3884675,5.148435840836106e-05
+"name, parentOrganization, url",2,3884675,5.148435840836106e-05
+"image, logo, url",2,3884675,5.148435840836106e-05
+"address, image, name, sameAs, url",2,3884675,5.148435840836106e-05
+"areaServed, email, image, logo, mainEntityOfPage, name, openingHoursSpecification, parentOrganization, telephone, url",2,3884675,5.148435840836106e-05
+"address, contactPoint, description, foundingDate, logo, name, potentialAction, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, aggregateRating, description, hasMap, name, review, telephone",2,3884675,5.148435840836106e-05
+"address, geo, image, itemListElement, name, openingHoursSpecification, telephone, url",2,3884675,5.148435840836106e-05
+"address, description, logo, name",2,3884675,5.148435840836106e-05
+"address, aggregateRating, description, email, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, brand, department, employee, foundingDate, subOrganization",2,3884675,5.148435840836106e-05
+"address, geo, image, logo, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, alternateName, contactPoint, geo, hasOfferCatalog, knowsAbout, logo, name, openingHoursSpecification, sameAs, url",2,3884675,5.148435840836106e-05
+"branchCode, description, keywords, logo, memberOf, name, url",2,3884675,5.148435840836106e-05
+"address, geo, name, telephone",2,3884675,5.148435840836106e-05
+"description, name, provider, sameAs, url",2,3884675,5.148435840836106e-05
+"address, description, duration, email, endDate, headline, image, name, organizer, price, startDate, telephone",2,3884675,5.148435840836106e-05
+"academStat, copy, degree, email, employeeQualification, fio, genExperience, name, nameRep, post, profDevelopment, qualification, rucovodstvoRep, specExperience, teachingDiscipline, teachingLevel, teachingOp, teachingQual, teachingStaff, telephone",2,3884675,5.148435840836106e-05
+"address, description, faxNumber, foundingDate, logo, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, description, email, image, legalName, logo, name, url",2,3884675,5.148435840836106e-05
+"contactPoint, email, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, description, email, foundingDate, geo, image, logo, name, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, contactPoint, email, geo, hasMap, image, legalName, logo, name, photo, telephone, url",2,3884675,5.148435840836106e-05
+"email, image, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"aggregateRating, description, image, name, url",2,3884675,5.148435840836106e-05
+"description, event, location, logo, mainEntityOfPage, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, logo, name, sameAs, url, vatID",2,3884675,5.148435840836106e-05
+"additionalProperty, logo, name, numberOfEmployees, sameAs, url",2,3884675,5.148435840836106e-05
+"address, description, email, faxNumber, foundingDate, hasMap, image, latitude, legalName, longitude, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, contactPoint, department, founder, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, description, email, name, sameAs, telephone",2,3884675,5.148435840836106e-05
+"alternateName, contactPoint, foundingDate, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, description, geo, name, url",2,3884675,5.148435840836106e-05
+"currenciesAccepted, description, email, logo, name, openingHours, openingHoursSpecification, priceRange, publicAccess, telephone, url",2,3884675,5.148435840836106e-05
+"alternateName, itemListElement, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"Brand, address, alternateName, contactPoint, description, email, employee, founder, foundingDate, logo, name, sameAs, slogan, taxID, url",2,3884675,5.148435840836106e-05
+"email, name, url",2,3884675,5.148435840836106e-05
+"brand, description, hasCredential, isAccessibleForFree, logo, name, openingHours, slogan, telephone, url",2,3884675,5.148435840836106e-05
+"address, aggregateRating, description, email, geo, image, logo, name, photos, priceRange, review, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, alternateName, faxNumber, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, containedInPlace, description, geo, image, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, areaServed, brand, description, geo, geoRadius, hasMap, isAccessibleForFree, logo, name, openingHours, slogan, telephone, url",2,3884675,5.148435840836106e-05
+legalName,2,3884675,5.148435840836106e-05
+"address, areaServed, brand, contactPoint, description, disambiguatingDescription, email, geo, hasCredential, hasMap, image, logo, map, memberOf, name, openingHours, openingHoursSpecification, parentOrganization, sameAs, subjectOf, telephone, url",2,3884675,5.148435840836106e-05
+"mainEntityOfPage, name",2,3884675,5.148435840836106e-05
+"aggregateRating, mainEntityOfPage, name, telephone, url",2,3884675,5.148435840836106e-05
+"description, image, location, logo, mainEntityOfPage, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, faxNumber, name, url",2,3884675,5.148435840836106e-05
+"address, description, founder, foundingDate, legalName, logo, name, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, department, logo, name, url",2,3884675,5.148435840836106e-05
+"address, alternateName, contactPoint, description, email, founder, foundingDate, image, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"name, sameas",2,3884675,5.148435840836106e-05
+"email, image, logo, name, sameAs, telephone, url",2,3884675,5.148435840836106e-05
+"address, alternateName, description, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, description, geo, name, review, url",2,3884675,5.148435840836106e-05
+"address, aggregateRating, logo, name, negativeNotes, positiveNotes, telephone, url",2,3884675,5.148435840836106e-05
+"alternatename, name",2,3884675,5.148435840836106e-05
+"address, alternateName, alumni, award, description, legalName, logo, name, sameAs, subOrganization, url",2,3884675,5.148435840836106e-05
+"@name, address, alternateName, diversityPolicy, hasMap, image, logo, telephone, tourBookingPage, url",2,3884675,5.148435840836106e-05
+"address, areaServed, contactPoint, email, image, logo, name, telephone, url",2,3884675,5.148435840836106e-05
+"address, alternateName, contactPoint, description, logo, name, url",2,3884675,5.148435840836106e-05
+"inLanguage, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, contactPoint, geo, logo, name, openingHoursSpecification, sameAs, url",2,3884675,5.148435840836106e-05
+"address, alternateName, email, geo, image, logo, name, openingHoursSpecification, sameAs, taxID, telephone, url, vatID",2,3884675,5.148435840836106e-05
+"address, alternateName, brand, description, foundingDate, name, sameAs, teleph\u4E00\u4E2A",2,3884675,5.148435840836106e-05
+"address, alumni, description, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, email, hasCredential, hasMap, name, telephone, url",2,3884675,5.148435840836106e-05
+"additionalProperty, foundingDate, name, sameAs, url",2,3884675,5.148435840836106e-05
+"address, educationCredentialAwarded, name, sameAs",2,3884675,5.148435840836106e-05
+"address, alternateName, description, email, image, logo, name, sameAs, url",2,3884675,5.148435840836106e-05
+"description, hasCredential, name",2,3884675,5.148435840836106e-05
+"breadcrumb, description, name, speakable, url",2,3884675,5.148435840836106e-05
+"address, contactPoint, description, email, foundingDate, legalName, location, logo, name, numberOfEmployees, sameAs, url",1,3884675,2.574217920418053e-05
+"About, description, educationalCredentialAwarded, hasCourseInstance, hasPart, image, inLanguage, isAccessible, name, offers, provider, sameAs, timeRequired, url",1,3884675,2.574217920418053e-05
+"accreditationDocLink, address, addressFil, addressPlace, addressPlaceDop, addressPlaceGia, addressPlaceOppo, addressPlacePodg, addressPlacePrac, addressPlaceSet, addressRep, addressUchred, copy, email, emailFil, emailRep, fax, filInfo, fullName, fullnameUchred, licenseDocLink, mailUchred, name, nameFil, nameRep, nameUchred, regDate, repInfo, shortName, telUchred, telephone, telephoneFil, telephoneRep, uchredLaw, websiteFil, websiteRep, websiteUchred, workTime, workTimeFil, workTimeRep",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, image, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, geo, image, name, telephone",1,3884675,2.574217920418053e-05
+"name, ratingValue",1,3884675,2.574217920418053e-05
+"about, additionalType, address, aggregateRating, alternatename, areaServed, awards, brand, breadcrumb, contactPoint, dateModified, datePublished, department, description, disambiguatingdescription, email, founder, foundingDate, geo, hasMap, image, inLanguage, isPartOf, keywords, mainEntityOfPage, memberOf, name, openingHours, potentialAction, primaryImageOfPage, sameAs, slogan, telephone, thumbnailUrl, url",1,3884675,2.574217920418053e-05
+"address, email, faxNumber, image, location, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, email, image, logo, name, sameAs, taxID, telephone, url",1,3884675,2.574217920418053e-05
+"address, areaServed, email, image, location, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, email, foundingDate, geo, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"articleSection, author, dateModified, datePublished, headline, image, inLanguage, isPartOf, keywords, mainEntityOfPage, publisher, thumbnailUrl, wordCount",1,3884675,2.574217920418053e-05
+"address, email, geo, image, logo, name, openingHoursSpecification, opening\u5C0F\u65F6Specification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"name, publisher, url",1,3884675,2.574217920418053e-05
+"department, inLanguage, isPartOf, mainEntity, name, publisher, sameAs, url",1,3884675,2.574217920418053e-05
+"accreditationDocLink, address, addressPlace, addressPlaceDop, addressPlaceGia, addressPlaceOppo, addressPlacePodg, addressPlacePrac, addressPlaceSet, email, fullName, licenseDocLink, regDate, shortName, telephone, uchredLaw, workTime",1,3884675,2.574217920418053e-05
+"additionalType, contactPoint, description, image, logo, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, hasMap, image, knowsabout, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, areaServed, contactPoint, description, disambiguatingDescription, email, geo, image, logo, name, openingHours, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, description, geo, image, name, review, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"ContactPoint, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, email, location, logo, name, url",1,3884675,2.574217920418053e-05
+"email, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, email, logo, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, description, name, telephone, url",1,3884675,2.574217920418053e-05
+"copy, eduCode, eduCourse, eduForm, eduLevel, eduName, eduProf, name, numberBFVacant, numberBMVacant, numberBRVacant, numberPVacant, vacant",1,3884675,2.574217920418053e-05
+"actionableFeedbackPolicy, address, alternateName, contactPoint, correctionsPolicy, description, email, ethicsPolicy, foundingDate, geo, image, legalName, logo, name, openingHoursSpecification, ownershipFundingInfo, publishingPrinciples, taxID, url",1,3884675,2.574217920418053e-05
+"address, alternateName, areaServed, description, foundingDate, foundingLocation, image, location, logo, name, sameAs, serviceArea, telephone, url",1,3884675,2.574217920418053e-05
+"about, contactPoint, description, image, inLanguage, isPartOf, logo, name, potentialAction, primaryImageOfPage, publisher, sameAs, url",1,3884675,2.574217920418053e-05
+"actionableFeedbackPolicy, additionalType, address, alternateName, areaServed, branchCode, description, disambiguatingDescription, email, faxNumber, founder, hasMap, identifier, image, knowsAbout, knowsLanguage, latitude, legalName, location, logo, longitude, mainEntityOfPage, map, maps, name, sameAs, slogan, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, geo, image, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"Address, email, name, telephone",1,3884675,2.574217920418053e-05
+"address, description, image, interactionStatistic, name, priceRange, telephone",1,3884675,2.574217920418053e-05
+"address, aggregateRating, image, name, review, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, location, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, email, geo, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, areaServed, foundingDate, image, location, logo, memberOf, name, sameas, telephone, url, video",1,3884675,2.574217920418053e-05
+"address, aggregateRating, alternateName, description, email, logo, name, numberOfEmployees, parentOrganization, potentialAction, sameAs, url",1,3884675,2.574217920418053e-05
+"additionalType, contactPoint, description, image, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, image, logo, name, openingHoursSpecification, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, alumni, awards, contactPoint, founder, foundingDate, foundingLocation, logo, makesOffer, name, parentOrganization, sameAs, seeks, slogan, url",1,3884675,2.574217920418053e-05
+"Logo, address, contactPoint, name, url",1,3884675,2.574217920418053e-05
+"address, description, geo, image, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, description, image, isAccessibleForFree, name, publisher, telephone, url",1,3884675,2.574217920418053e-05
+"contactPoint, description, logo, name, parentOrganization, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, email, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, geo, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"Address, E-mail, RegDate, WorkTime, faxNumber, foundingDate, name, telephone",1,3884675,2.574217920418053e-05
+"address, email, geo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"name, primaryImageOfPage, provider, text",1,3884675,2.574217920418053e-05
+"location, name, parentOrganization",1,3884675,2.574217920418053e-05
+"copy, dateEnd, dogReg, eduCode, eduName, internationalAccr, internationalDog, name, orgName, stateName",1,3884675,2.574217920418053e-05
+"address, alternateName, description, email, founder, foundingDate, foundingLocation, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, duns, geo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"aggregateRating, alternateName, award, brand, contactPoint, description, foundingDate, foundingLocation, hasCredential, hasMap, image, location, logo, name, openingHours, sameAs, slogan, url",1,3884675,2.574217920418053e-05
+"address, areaServed, brand, contactPoint, department, description, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"contactPoint, email, logo, name, url",1,3884675,2.574217920418053e-05
+"address, areaServed, contactPoint, description, image, logo, naics, name, sameAs, slogan, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, email, foundingDate, geo, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, alumni, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, contactPoint, email, foundingDate, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, duns, email, foundingDate, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"description, image, name, sameAs, url",1,3884675,2.574217920418053e-05
+"description, detailedDescription, identifier, image, name, url",1,3884675,2.574217920418053e-05
+"contributor, name, primaryImageOfPage, text",1,3884675,2.574217920418053e-05
+"description, hasCredential, image, name, telephone",1,3884675,2.574217920418053e-05
+"actionableFeedbackPolicy, address, areaServed, contactPoint, correctionsPolicy, description, diversityPolicy, diversityStaffingReport, email, ethicsPolicy, faxNumber, foundingDate, geo, image, legalName, logo, mainEntityOfPage, name, numberOfEmployees, openingHoursSpecification, ownershipFundingInfo, publishingPrinciples, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"contactPoint, department, description, foundingDate, image, location, logo, member, name, parentOrganization, sameAs, url",1,3884675,2.574217920418053e-05
+"telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, geo, hasCredential, image, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, geo, image, name, paymentAccepted, relatedLink, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"copyrightHolder, copyrightYear, name, provider, sourceOrganization",1,3884675,2.574217920418053e-05
+"address, containedInPlace, image, logo, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, datePublished, founder, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, faxNumber, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, faxNumber, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, location, logo, name, url",1,3884675,2.574217920418053e-05
+"address, image, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, description, name, review, telephone, url",1,3884675,2.574217920418053e-05
+"URL, address, areaServed, contactPoint, description, founder, identifier, image, interactionStatistic, keywords, name, openingHours, sameAs, telephone",1,3884675,2.574217920418053e-05
+"address, description, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, email, faxNumber, logo, name, telephone",1,3884675,2.574217920418053e-05
+"address, geo, hasMap, name, url",1,3884675,2.574217920418053e-05
+"address, description, foundingDate, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, faxNumber, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, foundingDate, memberOf, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, email, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, areaServed, br\u548C, contactPoint, description, founder, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, sameAs, slogan, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, faxNumber, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"License_DocLink, Mode_DocLink, PaidEdu_DocLink, Perevod_DocLink, Priem_DocLink, ReportEdu_DocLink, Tek_kontrol_DocLink, Ustav_DocLink, Voz_DocLink, copy, localActCollec, localActOrder, localActStud, modeDocLink, name, paidEduDocLink, paidEduDogDocLink, paidEduStoimDocLink, paidSt, perevodDocLink, prescriptionDocLink, prescriptionOtchetDocLink, priemDocLink, reportEduDocLink, tekKontrolDocLink, ustavDocLink, vozDocLink",1,3884675,2.574217920418053e-05
+"address, description, faxNumber, foundingDate, image, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"copy, health, meals, name, objAddress, objCnt, objName, objOvz, objSq",1,3884675,2.574217920418053e-05
+"description, endDate, image, name, startDate",1,3884675,2.574217920418053e-05
+"department, mainEntityOfPage, name, url",1,3884675,2.574217920418053e-05
+"address, name, review, telephone",1,3884675,2.574217920418053e-05
+"address, description, hasMap, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, logo, name, openingHours, telephone, url",1,3884675,2.574217920418053e-05
+"busgovFinRec, copy, finBFVolume, finBMVolume, finBRVolume, finPVolume, finPlanDocLink, finPost, finRas, finRec, finYear, name, planFinRec, volume",1,3884675,2.574217920418053e-05
+"copy, email, fio, name, nameFil, nameRep, post, rucovodstvo, rucovodstvoFil, rucovodstvoRep, rucovodstvoZam, telephone",1,3884675,2.574217920418053e-05
+"contactPoint, location, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, description, geo, interactionCount, name",1,3884675,2.574217920418053e-05
+"datePublished, description, email, endDate, headline, image, name, organizer, startDate",1,3884675,2.574217920418053e-05
+"address, contactPoint, foundingDate, name, telephone",1,3884675,2.574217920418053e-05
+"address, department, description, email, image, name, telephone",1,3884675,2.574217920418053e-05
+"address, description, geo, interactionCount, name, openingHours, telephone, url",1,3884675,2.574217920418053e-05
+"description, mainEntityOfPage, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, description, logo, name, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, faxNumber, foundingDate, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, brand, department, employee, events, foundingDate, subOrganization",1,3884675,2.574217920418053e-05
+"address, alternateName, description, faxNumber, foundingDate, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, foundingDate, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, email, location, name, url",1,3884675,2.574217920418053e-05
+"additionalType, address, alternateName, description, disambiguatingDescription, faxNumber, identifier, image, member, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, email, legalName, logo, mainEntityOfPage, name, sameAs, url",1,3884675,2.574217920418053e-05
+"alternateName, name",1,3884675,2.574217920418053e-05
+"address, alternateName, description, name, telephone, url",1,3884675,2.574217920418053e-05
+"\u975E\u8425\u5229\u7EC4\u7EC7Status, address, areaServed, contactPoint, description, hasCredential, hasMap, im\u5E74\u9F84, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, image, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"foundingDate, location, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, alumni, department, legalName, subOrganization, url",1,3884675,2.574217920418053e-05
+"address, alternateName, areaServed, description, foundingDate, hasMap, identifier, image, keywords, latitude, legalName, logo, longitude, map, maps, name, openingHours, sameAs, slogan, telephone, tourBookingPage, url",1,3884675,2.574217920418053e-05
+"address, br\u548C, contactPoint, description, geo, logo, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"alumni, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, description, hasMap, name, url",1,3884675,2.574217920418053e-05
+"address, description, email, founders, geo, logo, name, openingHours, sameAs, startDate, subOrganization, telephone, url",1,3884675,2.574217920418053e-05
+"\u4F4D\u7F6E, contactPoint, name, url",1,3884675,2.574217920418053e-05
+"contactPoint, image, legalName, logo, name, url",1,3884675,2.574217920418053e-05
+"additionalType, logo, name",1,3884675,2.574217920418053e-05
+"address, aggregateRating, description, email, hasMap, name",1,3884675,2.574217920418053e-05
+"address, contactPoint, inLangu\u5E74\u9F84, inLanguage, in\u8BED\u8A00, logo, name, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, email, reviewRating, telephone",1,3884675,2.574217920418053e-05
+"address, aggregateRating, description, hasMap, name, review, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, name, telephone, url",1,3884675,2.574217920418053e-05
+"image, logo, name, openingHoursSpecification, sameAs, url",1,3884675,2.574217920418053e-05
+"department, location, name, sameAs",1,3884675,2.574217920418053e-05
+"hasCredential, image, name",1,3884675,2.574217920418053e-05
+"address, alternateName, email, logo, name, sameAs, slogan, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, email, endDate, headline, image, organizer, price, startDate, telephone",1,3884675,2.574217920418053e-05
+"address, alumni, email, image, logo, name, url",1,3884675,2.574217920418053e-05
+"address, alternateName, faxNumber, geo, image, logo, mainEntityOfPage, name, openingHoursSpecification, sameAs, taxID, telephone, url, vatID",1,3884675,2.574217920418053e-05
+"inLanguage, logo, name, publisher, sameAs",1,3884675,2.574217920418053e-05
+"aggregateRating, email, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, geo, image, logo, name, openingHours, priceRange, telephone, url",1,3884675,2.574217920418053e-05
+"\u975E\u8425\u5229\u7EC4\u7EC7Status, address, areaServed, brand, contactPoint, description, geo, hasCredential, hasMap, im\u5E74\u9F84, logo, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, name, parentOrganization, url",1,3884675,2.574217920418053e-05
+"additionalType, address, contactPoint, description, foundingDate, hasMap, knowsAbout, mainEntityOfPage, name, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, geo, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"description, email, endDate, headline, image, name, organizer, price, startDate",1,3884675,2.574217920418053e-05
+"address, logo, url",1,3884675,2.574217920418053e-05
+"RegDate, accreditationDocLink, address, addressPlace, department, email, fax, fullName, licenceDocLink, regDate, shortName, telephone, uchredLaw, workTime",1,3884675,2.574217920418053e-05
+"additionalType, address, aggregateRating, alternatename, areaServed, brand, contactPoint, description, disambiguatingdescription, email, founder, foundingDate, hasMap, image, mainEntityOfPage, member, memberOf, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"name, primaryImageOfPage, text",1,3884675,2.574217920418053e-05
+"address, areaServed, contactPoint, description, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, openingHoursSpecification, parentOrganization, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, areaServed, br\u548C, brand, contactPoint, description, founder, geo, hasCredential, hasMap, im\u5E74\u9F84, image, logo, name, nonprofitStatus, sameAs, slogan, subOrganization, telephone, url",1,3884675,2.574217920418053e-05
+"email, logo, name, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, foundingDate, foundingLocation, hasMap, latitude, legalName, longitude, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, description, email, foundingDate, geo, hasCredential, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"ContactPoint, description, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, email, faxNumber, name",1,3884675,2.574217920418053e-05
+"address, aggregateRating, email, logo, name, sameAs, startDate, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, containedInPlace, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, description, email, image, logo, name, sameAs, slogan, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, contactPoint, description, hasCourse, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, description, legalName, logo, url",1,3884675,2.574217920418053e-05
+"address, faxNumber, name, parentOrganization, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, logo, name, parentOrganization, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, contactPoint, description, hasCredential, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, department, geo, image, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, logo, name, telephone",1,3884675,2.574217920418053e-05
+"accreditedBy, areaServed, description, image, keywords, location, name, offers, offersFinancialAid",1,3884675,2.574217920418053e-05
+"degree, name, sameAs",1,3884675,2.574217920418053e-05
+"address, aggregateRating, containedInPlace, image, logo, name, priceRange, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, description, email, foundingDate, logo, mainEntityOfPage, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, address, alternateName, description, logo, name, openingHours, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"URL, address, name, telephone",1,3884675,2.574217920418053e-05
+"additionalType, contactPoint, description, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"additionalType, address, alternateName, alumni, areaServed, brand, contactPoint, description, disambiguatingDescription, email, employee, founder, foundingDate, image, knowsAbout, legalName, logo, mainEntityOfPage, makesOffer, naics, name, openingHours, photo, potentialAction, sameAs, slogan, telephone, url",1,3884675,2.574217920418053e-05
+"image, name, openingHoursSpecification, telephone",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, description, hasMap, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alumni, description, foundingDate, location, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"acceptsReservations, additionalType, contactPoint, description, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, address, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alumni, email, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, brand, contactPoint, description, educationalCredentialAwarded, hasOfferCatalog, image, isAccessibleForFree, name, review, sameAs, url",1,3884675,2.574217920418053e-05
+"address, areaServed, contactPoint, foundingDate, hasCredential, logo, memberOf, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, course, description, founder, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, founder, foundingDate, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, image, name, openingHoursSpecification, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, description, hasCredential, image, logo, name, openingHours, sameAs, url",1,3884675,2.574217920418053e-05
+"description, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"contactPoint, description, hasOfferCatalog, location, name, url",1,3884675,2.574217920418053e-05
+"address, alternateName, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, email, legalName, location, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, inLanguage, logo, name, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, email, founders, foundingDate, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, department, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, faxNumber, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, email, image, logo, mainEntityOfPage, name, sameAs, taxID, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, contactPoint, description, image, logo, name, review, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, geo, logo, name, openingHours, sameAs, url",1,3884675,2.574217920418053e-05
+"address, mainEntityOfPage, name, telephone",1,3884675,2.574217920418053e-05
+"address, campus, contactPoint, description, educationalCredentialAwarded, hasOfferCatalog, image, isAccessibleForFree, name, review, sameAs, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, containedInPlace, image, logo, name, openingHoursSpecification, sameAs, url",1,3884675,2.574217920418053e-05
+"endDate, location, name, startDate",1,3884675,2.574217920418053e-05
+"areaServed, name",1,3884675,2.574217920418053e-05
+"address, alternateName, email, faxNumber, name, telephone",1,3884675,2.574217920418053e-05
+"address, aggregateRating, logo, name, positiveNotes, telephone, url",1,3884675,2.574217920418053e-05
+"department, description, funding, hasCredential, location, name, photo, url",1,3884675,2.574217920418053e-05
+"address, alternateName, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, geo, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, foundingDate, hasMap, image, latitude, legalName, longitude, sameAs, url",1,3884675,2.574217920418053e-05
+"address, description, legalName, url",1,3884675,2.574217920418053e-05
+"address, description, geo, image, name, openingHours, review, url",1,3884675,2.574217920418053e-05
+"address, description, hasOfferCatalog, logo, mainEntityOfPage, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, legalName, url",1,3884675,2.574217920418053e-05
+"foundingDate, location, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"description, email, foundingDate, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, hasMap, image, latitude, legalName, longitude, name, sameAs, url",1,3884675,2.574217920418053e-05
+"founder, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, email, faxNumber, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, hasCredential, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"Name, sameAs",1,3884675,2.574217920418053e-05
+"address, legalName, logo, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, contactPoint, description, email, faxNumber, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, email, foundingLocation, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, fax, name, parentOrganization, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, areaServed, image, parentOrganization",1,3884675,2.574217920418053e-05
+"alternateName, description, foundingDate, logo, mainEntityOfPage, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, foundingDate, foundingLocation, hasMap, image, latitude, legalName, longitude, name, sameAs, url",1,3884675,2.574217920418053e-05
+"aggregateRating, description, email, name, url",1,3884675,2.574217920418053e-05
+"aggregateRating, description, email, image, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description",1,3884675,2.574217920418053e-05
+"address, aggregateRating, description, email, name, url",1,3884675,2.574217920418053e-05
+"address, mainEntityOfPage, name",1,3884675,2.574217920418053e-05
+"address, alternateName, areaServed, description, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, containedInPlace, image, logo, name, priceRange, sameAs, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, contactPoint, department, description, name, url",1,3884675,2.574217920418053e-05
+"address, alternateName, logo, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, email, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"about, address, breadcrumb, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, name, potentialAction, priceRange, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",1,3884675,2.574217920418053e-05
+"address, branchCode, contactPoints, logo, memberOf, name, url",1,3884675,2.574217920418053e-05
+"address, description, email, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, areaServed, email, geo, image, logo, name, openingHoursSpecification, telephone, url",1,3884675,2.574217920418053e-05
+"breadcrumb, contactPoint, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, legalName, logo, name, photo, photos, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, address, description, email, geo, hasMap, image, knowsAbout, location, logo, mainEntityOfPage, name, openingHours, openingHoursSpecification, sameAs, slogan, telePhone, url",1,3884675,2.574217920418053e-05
+"address, geo, image, name, relatedLink, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"description, email, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, faxNumber, name, sameAs, telephone",1,3884675,2.574217920418053e-05
+"contactPoint, description, image, jobTitle, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, description, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, email, geo, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"description, headline, image",1,3884675,2.574217920418053e-05
+"address, email, geo, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, geo, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"breadcrumb, contactPoint, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, legalName, logo, name, photo, photos, potentialAction, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",1,3884675,2.574217920418053e-05
+"breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, image, inLanguage, isPartOf, legalName, logo, name, photo, photos, potentialAction, telephone, url",1,3884675,2.574217920418053e-05
+"breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, image, inLanguage, isPartOf, legalName, logo, name, photo, photos, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"breadcrumb, contactPoint, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, legalName, logo, name, photo, potentialAction, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",1,3884675,2.574217920418053e-05
+"address, alternateName, areaServed, email, geo, image, logo, name, openingHoursSpecification, taxID, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, description, name, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, disambiguatingDescription, geo, hasMap, keywords, knowsAbout, legalName, logo, mainEntityOfPage, name, sameAs, url",1,3884675,2.574217920418053e-05
+"alternateName, description, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, alternateName, contactPoint, geo, hasOfferCatalog, keywords, knowsAbout, logo, name, openingHoursSpecification, sameAs, url",1,3884675,2.574217920418053e-05
+"address, affiliation, alternateName, contactPoint, description, educationalCredentialAwarded, identifier, logo, name, parentOrganization, programs, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, areaServed, email, founder, foundingDate, foundingLocation, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, email, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, image, name, telephone, title",1,3884675,2.574217920418053e-05
+"address, alternateName, description, email, foundingDate, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"inLanguage, logo, name, publisher, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, email, founder, foundingDate, foundingLocation, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, email, founder, foundingDate, foundingLocation, geo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, description, image, logo, name, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"founder, member, name",1,3884675,2.574217920418053e-05
+"address, breadcrumb, dateModified, datePublished, geo, image, inLanguage, isPartOf, name, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"description, foundingDate, logo, name, url",1,3884675,2.574217920418053e-05
+"address, areaServed, image, logo, name, openingHoursSpecification, sameAs, url",1,3884675,2.574217920418053e-05
+"address, description, name, openingHours, telephone, url",1,3884675,2.574217920418053e-05
+"address, areaServed, contactPoint, description, email, hasCredential, hasMap, logo, name, openingHours, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"additionalType, address, contactPoint, description, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, email, hasPos, image, mainEntityOfPage, name, openingHours, paymentAccepted, priceRange, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, aggregateRating, areaServed, award, contactPoint, faxNumber, foundingDate, name, numberOfEmployees, url",1,3884675,2.574217920418053e-05
+"address, email, faxNumber, image, logo, mainEntityOfPage, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, description, email, foundingDate, hasMap, legalName, location, logo, name, sameAs, slogan, url",1,3884675,2.574217920418053e-05
+"address, description, email, founder, foundingDate, foundingLocation, geo, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"areaServed, contactPoint, description, disambiguatingDescription, hasCredential, image, knowsAbout, legalName, location, logo, name, nonprofitStatus, sameAs, url",1,3884675,2.574217920418053e-05
+"logo, name, publisher, sameAs, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, email, location, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"alternateName, hasMap, name, sameAs, url",1,3884675,2.574217920418053e-05
+"hasMap, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, geo, hasMap, legalName, logo, name, url",1,3884675,2.574217920418053e-05
+"breadcrumb, description, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, geo, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, email, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"additionalType, address, brand, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, award, foundingDate, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, email, foundingDate, foundingLocation, logo, mainEntityOfPage, name, sameAs, subOrganization, telephone, url",1,3884675,2.574217920418053e-05
+"address, brand, description, geo, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"about, address, breadcrumb, dateModified, datePublished, description, inLanguage, isPartOf, logo, name, potentialAction, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, geo, hasMap, image, logo, name, openingHours, sameAs, url",1,3884675,2.574217920418053e-05
+"image, location, logo, name, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"\u540D\u5B57, address, contactPoint, description, geo, hasMap, image, sameAs, url",1,3884675,2.574217920418053e-05
+"description, dissolutionDate, email, foundingDate, image, location, logo, mainEntityOfPage, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, description, foundingDate, logo, mainEntityOfPage, name, sameAs, url",1,3884675,2.574217920418053e-05
+"alternateName, contactPoint, hasCredential, location, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, alternateName, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, description, email, foundingDate, legalName, location, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"address, contactPoint, email, geo, image, logo, mainEntityOfPage, name, openingHoursSpecification, parentOrganization, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, contactPoint, email, geo, image, logo, mainEntityOfPage, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, email, location, logo, name, url",1,3884675,2.574217920418053e-05
+"Image, Name, address, alternateName, description, disambiguatingDescription, knowsAbout, legalName, location, map, maps, openingHours, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, description, email, image, logo, name, url",1,3884675,2.574217920418053e-05
+"address, description, email, geo, image, logo, name, telephone, url",1,3884675,2.574217920418053e-05
+"LegalName, address, alternateName, contactPoint, department, disambiguatingDescription, logo, name, parentOrganization, subOrganization, url",1,3884675,2.574217920418053e-05
+"address, description, email, geo, image, logo, name, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, email, geo, name, telephone, url",1,3884675,2.574217920418053e-05
+"alternateName, email, image, logo, mainEntityOfPage, name, openingHoursSpecification, sameAs, telephone, url",1,3884675,2.574217920418053e-05
+"description, location, logo, mainEntityOfPage, name, url",1,3884675,2.574217920418053e-05
+"\u540D\u5B57, contactPoint, url",1,3884675,2.574217920418053e-05
+"address, areaServed, email, geo, image, logo, mainEntityOfPage, name, openingHoursSpecification, parentOrganization, telephone, url",1,3884675,2.574217920418053e-05
+"address, alternateName, description, email, geo, image, logo, name, sameAs, url",1,3884675,2.574217920418053e-05
+"description, inLanguage, name, potentialAction, publisher, sameAs, url",1,3884675,2.574217920418053e-05
+"alternateName, description, image, logo, name, url",1,3884675,2.574217920418053e-05
+"address, description, name, openingHoursSpecification, telephone, url",1,3884675,2.574217920418053e-05
+"address, email, foundingDate, geo, name, telephone, url",1,3884675,2.574217920418053e-05
+"address, description, geo, image, logo, name, url",1,3884675,2.574217920418053e-05
+"address, alternateName, location, sameAs",1,3884675,2.574217920418053e-05

@@ -1,0 +1,37 @@
+\begin{table}[H]
+\centering
+\caption{Top 20 des propriétés selon leur complétude imbriquée}
+\label{tab:top20-nested-completeness}
+\small
+\begin{tabular}{p{2.4cm} p{4.2cm} p{2.4cm} r r p{1.5cm}}
+\toprule
+\makecell{\textbf{Classe}\\\textbf{parente}} &
+\makecell{\textbf{Classes descendantes}\\\textbf{considérées}} &
+\makecell{\textbf{Propriété}} &
+\makecell{\textbf{Entités}} &
+\makecell{\textbf{Occurrences}} &
+\makecell{\textbf{Complétude}\\\textbf{(\%)}} \\
+\midrule
+Event & SportsEvent & startDate & 5\,965\,721 & 5\,845\,341 & 97.98 \\
+Event & SportsEvent & location & 5\,965\,721 & 5\,604\,960 & 93.95 \\
+Thing & Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie & name & 76\,940\,751 & 71\,392\,461 & 92.79 \\
+Airport & Airport & iataCode & 3\,602\,923 & 2\,952\,676 & 81.95 \\
+Organization & Hotel, CollegeOrUniversity, Hospital, Restaurant & address & 13\,154\,975 & 8\,693\,345 & 66.08 \\
+FoodEstablishment & Restaurant & servesCuisine & 2\,964\,313 & 1\,844\,122 & 62.21 \\
+Movie & Movie & director & 4\,585\,940 & 2\,476\,644 & 54.01 \\
+LocalBusiness & Hotel, Hospital, Restaurant & priceRange & 9\,270\,300 & 4\,600\,131 & 49.62 \\
+Organization & Hotel, CollegeOrUniversity, Hospital, Restaurant & telephone & 13\,154\,975 & 5\,777\,273 & 43.92 \\
+LodgingBusiness & Hotel & starRating & 5\,880\,560 & 2\,529\,328 & 43.01 \\
+CreativeWork & Book, Movie & author & 16\,052\,347 & 5\,348\,741 & 33.32 \\
+Event & SportsEvent & endDate & 5\,965\,721 & 1\,934\,728 & 32.43 \\
+SportsEvent & SportsEvent & competitor & 5\,965\,721 & 1\,877\,882 & 31.48 \\
+Book & Book & isbn & 11\,466\,407 & 2\,983\,848 & 26.02 \\
+Thing & Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie & url & 76\,940\,751 & 19\,314\,263 & 25.10 \\
+SportsEvent & SportsEvent & homeTeam & 5\,965\,721 & 1\,488\,877 & 24.96 \\
+SportsEvent & SportsEvent & awayTeam & 5\,965\,721 & 1\,468\,721 & 24.62 \\
+Event & SportsEvent & eventStatus & 5\,965\,721 & 1\,443\,232 & 24.19 \\
+Thing & Airport, Hotel, Book, City, CollegeOrUniversity, Country, Hospital, Restaurant, SportsEvent, Movie & image & 76\,940\,751 & 17\,763\,463 & 23.09 \\
+Organization & Hotel, CollegeOrUniversity, Hospital, Restaurant & aggregateRating & 13\,154\,975 & 2\,832\,945 & 21.54 \\
+\bottomrule
+\end{tabular}
+\end{table}

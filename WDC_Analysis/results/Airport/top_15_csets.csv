@@ -1,0 +1,16 @@
+C-Set,Count,Total entities,Percentage
+"geo, iataCode, name",2107401,3602923,58.49142487918837
+"name, url",603400,3602923,16.747513060923033
+"iataCode, name",418812,3602923,11.624228438964696
+"geo, iataCode, name, url",230428,3602923,6.395584918134525
+iataCode,106296,3602923,2.9502712103478204
+,23644,3602923,0.6562449433418366
+"iataCode, icaoCode, name",22541,3602923,0.6256309113461487
+"iataCode, image, name",12434,3602923,0.3451086798135847
+name,10364,3602923,0.2876553287428013
+"geo, iataCode",8854,3602923,0.245744913227399
+"iataCode, name, terminal",8832,3602923,0.245134297902009
+"address, iataCode, name, telephone",8822,3602923,0.2448567454813772
+"address, alternateName, geo, hasMap, iataCode, mainEntityOfPage, name, sameAs, telephone",5523,3602923,0.1532922019149451
+"address, alternateName, faxNumber, geo, hasMap, iataCode, icaoCode, mainEntityOfPage, name, sameAs, telephone",3858,3602923,0.1070797238797498
+"address, geo, icaoCode, name, url",3540,3602923,0.0982535569036585

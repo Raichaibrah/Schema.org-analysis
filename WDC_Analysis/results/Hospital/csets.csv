@@ -1,0 +1,1083 @@
+C-Set,Count,Total entities,Percentage
+"address, name",57575,425427,13.533461674975966
+name,47885,425427,11.255750105188435
+"address, image, location, name, telephone",40273,425427,9.466488962853791
+"address, image, name, priceRange, telephone",38440,425427,9.035627734017822
+"address, image, legalName, name",26317,425427,6.186020163271254
+"address, image, name",18711,425427,4.398169368657843
+"name, url",17097,425427,4.018785831646793
+"address, description, hasMap, image, name, priceRange, telephone, url",9816,425427,2.3073288719333753
+"address, currenciesAccepted, geo, hasMap, image, medicalSpecialty, name, openingHours, paymentAccepted, photo, priceRange, telephone, url",6892,425427,1.620019415786962
+"address, description, image, name, priceRange, telephone, url",6869,425427,1.614613082855578
+"address, geo, image, name, priceRange, telephone, url",5481,425427,1.2883526433442165
+"image, name, url",5017,425427,1.179285752902378
+"image, name",4872,425427,1.1452023496393036
+"address, name, telephone",4548,425427,1.0690435726928473
+"address, image, name, priceRange, telephone, url",4478,425427,1.0525895159451564
+"description, image, name, url",4185,425427,0.983717535558392
+"currenciesAccepted, name, smokingAllowed",4158,425427,0.9773709708128538
+"address, currenciesAccepted, image, name, priceRange, telephone",4085,425427,0.9602117402045474
+"address, email, faxNumber, image, logo, name, telephone, url",3509,425427,0.8248183589664032
+,3233,425427,0.7599423637897924
+"address, aggregateRating, currenciesAccepted, description, image, logo, name, openingHours, priceRange, telephone, url",2747,425427,0.6457041983701082
+"address, contactPoint, description, faxNumber, image, logo, name, sameAs, telephone, url",2648,425427,0.6224334609698021
+"address, aggregateRating, availableService, description, geo, image, medicalSpecialty, name, priceRange, review, url",2471,425427,0.5808282031934974
+"address, hasMap, name, paymentAccepted, url",2430,425427,0.5711908270984212
+"address, geo, name",2238,425427,0.5260597000190397
+"legalName, name",2171,425427,0.5103108171319638
+"address, name, telephone, url",2040,425427,0.47951822521842763
+address,1822,425427,0.4282755913470466
+"address, hasMap, name",1770,425427,0.4160525777630475
+"address, description, image, logo, name, telephone, url",1762,425427,0.4141721141347399
+"address, image, location, name",1702,425427,0.4000686369224332
+"address, description, geo, image, name, telephone, url",1673,425427,0.3932519562698183
+"logo, name, url",1657,425427,0.3894910290132032
+"address, medicalSpecialty, name, telephone, url",1548,425427,0.36386971207751273
+"address, areaServed, image, name, telephone, url",1468,425427,0.3450650757944371
+"address, image, name, url",1460,425427,0.34318461216612955
+"address, aggregateRating, description, image, name, review",1418,425427,0.33331217811751485
+"address, aggregateRating, image, name, telephone, url",1410,425427,0.3314317144892073
+"description, name, url",1372,425427,0.3224995122547464
+"address, email, logo, name, photo, sameAs, slogan, telephone",1298,425427,0.3051052236929015
+"address, availableService, email, latitude, legalName, longitude, name, telephone, url",1276,425427,0.2999339487150557
+"Address, Name, Telephone",1266,425427,0.29758336917967126
+"address, image, name, telephone",1254,425427,0.29476267373720993
+"geo, name, url",1210,425427,0.2844201237815184
+"address, currenciesAccepted, geo, hasMap, image, name, openingHours, priceRange, telephone",1202,425427,0.28253966015321075
+hasMap,1166,425427,0.27407757382582676
+"address, name, photo, url",1125,425427,0.2644401977307505
+"address, description, image, priceRange, telephone, url",1116,425427,0.26232467614890453
+"alternateName, contactPoint, logo, name, sameAs, url",1113,425427,0.2616195022882892
+"address, description, email, geo, hasMap, image, logo, name, openingHours, priceRange, telephone, url",1110,425427,0.2609143284276738
+"MedicalSpecialty, address, geo, name, telephone, url",1048,425427,0.24634073530829026
+"address, hasMap, name, openingHours, paymentAccepted, url",1033,425427,0.2428148660052136
+"interactionCount, interactionStatistic, name",930,425427,0.21860389679075376
+"address, description, geo, hasMap, image, logo, name, openingHours, priceRange, telephone, url",920,425427,0.2162533172553693
+"image, telephone",897,425427,0.21084698432398508
+"address, hasMap, name, openingHours",894,425427,0.21014181046336974
+"address, image, logo, name, telephone, url",891,425427,0.2094366366027544
+"address, availableService, description, geo, image, medicalSpecialty, name, priceRange, url",880,425427,0.2068509991138315
+"address, email, name, telephone, telephone-descriptor, workLocation",806,425427,0.1894567105519866
+"address, geo, image, name",791,425427,0.1859308412489099
+"address, isAcceptingNewPatients, knowsAbout, latitude, longitude, map, medicalSpecialty, name, url",767,425427,0.18028945036398725
+"address, hasMap, image, name, priceRange, telephone, url",762,425427,0.179114160596295
+"address, contactPoint, description, logo, name, url",730,425427,0.17159230608306478
+"address, logo, name, telephone",706,425427,0.1659509151981421
+"address, description, logo, name, telephone, url",700,425427,0.16454056747691143
+"address, geo, hasMap, image, logo, medicalSpecialty, name, openingHours, priceRange, sameAs, telephone, url",689,425427,0.16195492998798852
+"address, geo, image, logo, medicalSpecialty, name, openingHours, priceRange, sameAs, telephone, url",665,425427,0.15631353910306586
+"address, hasmap, image, name, openingHours, parentOrganization, priceRange",642,425427,0.15090720617168163
+"address, contactPoint, image, name, sameAs, url",623,425427,0.14644110505445118
+"address, contactPoint, description, faxNumber, image, logo, name, telephone, url",622,425427,0.14620604710091273
+"address, aggregateRating, description, geo, image, medicalSpecialty, name, priceRange, review, url",618,425427,0.14526581528675897
+"address, image, name, telephone, url",587,425427,0.13797901872706714
+"address, hasMap, image, name, telephone",579,425427,0.1360985550987596
+"address, description, hasMap, image, name, sameAs, url",557,425427,0.1309272801209138
+"address, image, name, openingHours, priceRange, telephone, url",550,425427,0.1292818744461447
+image,536,425427,0.12599106309660646
+"address, aggregateRating, image, logo, name, telephone, url",519,425427,0.1219950778864529
+"address, email, image, name, openingHours, telephone, url",513,425427,0.12058473016522224
+"address, logo, name, url",500,425427,0.11752897676922246
+"logo, sameAs, url",499,425427,0.11729391881568402
+"address, amenityFeature, availableService, contactPoint, description, geo, hasMap, healthPlanNetworkId, image, keywords, medicalSpecialty, name, photo, url",488,425427,0.1147082813267611
+"address, description, image, name, telephone, url",475,425427,0.11165252793076132
+"address, contactPoint, email, faxNumber, image, name, telephone",472,425427,0.11094735407014598
+"address, alternateName, contactPoint, image, logo, name, priceRange, sameAs, telephone, url",469,425427,0.11024218020953065
+"address, image, name, pricerange, telephone, url",469,425427,0.11024218020953065
+"address, image, name, openingHours, priceRange, telephone",463,425427,0.10883183248829999
+"address, dateModified, datePublished, email, faxNumber, image, logo, name, telephone, url",453,425427,0.10648125295291554
+"address, image, legalName, name, telephone",451,425427,0.10601113704583864
+"address, description, image, name, url",451,425427,0.10601113704583864
+"address, image, name, photo, url",445,425427,0.10460078932460798
+"MedicalSpecialty, address, faxNumber, geo, name, telephone, url",442,425427,0.10389561546399265
+"Name, address, image, telephone",425,425427,0.09989963025383909
+"address, description, image, name, priceRange, sameAs, telephone, url",425,425427,0.09989963025383909
+"address, hasMap, image, name, priceRange, telephone",408,425427,0.09590364504368551
+"address, areaServed, hasMap, image, name, openingHours, telephone",406,425427,0.09543352913660863
+"address, aggregateRating, description, geo, hasMap, image, legalName, name, review, telephone, url",392,425427,0.0921427177870704
+"aggregateRating, areaServed, availableService, image, location, name, openingHours, photo, sameAs, telephone, url",391,425427,0.09190765983353195
+"address, contactPoint, image, logo, name, telephone, url",379,425427,0.08908696439107062
+"address, image, name, paymentAccepted, priceRange, telephone, url",363,425427,0.08532603713445551
+"address, aggregateRating, email, image, name, openingHours, priceRange, telephone, url",361,425427,0.08485592122737862
+"address, department, geo, name, telephone, url",358,425427,0.08415074736676328
+"name, telephone",356,425427,0.08368063145968639
+"address, geo, image, name, openingHoursSpecification, telephone, url",353,425427,0.08297545759907105
+"address, name, paymentAccepted, url",340,425427,0.07991970420307126
+"address, description, image, name, openingHours, telephone, url",335,425427,0.07874441443537904
+"address, legalName, telephone",327,425427,0.07686395080707148
+"address, logo, name, photo, slogan",312,425427,0.07333808150399482
+"address, aggregateRating, availableService, description, geo, image, makesOffer, medicalSpecialty, name, priceRange, review, url",305,425427,0.0716926758292257
+"address, telephone",298,425427,0.07004727015445658
+"PriceRange, address, image, name, sameAs, telephone, url",290,425427,0.06816680652614902
+"address, image, location, name, openingHoursSpecification, telephone, url",289,425427,0.06793174857261057
+"address, name, url",286,425427,0.06722657471199524
+"address, geo, hasMap, legalName, medicalSpecialty, name, openingHoursSpecification, telephone, url",281,425427,0.06605128494430301
+"ContactPoint, address, founder, image, name, openingHours, priceRange, sameAs, telephone",280,425427,0.06581622699076457
+"description, image, isAcceptingNewPatients, name, url",278,425427,0.06534611108368768
+"MedicalSpecialty, address, member, photo",276,425427,0.06487599517661079
+"address, email, telephone",276,425427,0.06487599517661079
+"about, logo, name, url",276,425427,0.06487599517661079
+"address, description, geo, name, review, telephone, url",273,425427,0.06417082131599545
+"address, description, geo, image, name, review, sameAs, telephone, url",265,425427,0.062290357687687904
+"address, image, logo, name, openingHours, telephone, url",261,425427,0.061350125873534125
+"address, contactPoint, geo, image, name, url",259,425427,0.06088000996645723
+"address, email, logo, name, sameAs, slogan, telephone",259,425427,0.06088000996645723
+"address, availableService, contactPoint, currenciesAccepted, description, geo, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, logo, medicalSpecialty, member, name, openingHours, paymentAccepted, priceRange, telephone, url",255,425427,0.059939778152303454
+"address, contactPoint, image, name, sameAs, telephone, url",247,425427,0.058059314523995896
+"address, faxNumber, name, telephone",245,425427,0.057589198616918996
+"image, mainEntityOfPage, name, url",245,425427,0.057589198616918996
+"alternateName, name, openingHours",244,425427,0.05735414066338055
+"address, contactPoint, description, geo, hasMap, image, logo, name, openingHours, priceRange, sameAs, telephone, url",239,425427,0.05617885089568833
+"address, contactPoint, currenciesAccepted, geo, image, isAcceptingNewPatients, isAccessibleForFree, name, paymentAccepted, priceRange, telephone, url",239,425427,0.05617885089568833
+"address, contactPoint, description, geo, hasMap, image, logo, name, openingHours, url",234,425427,0.055003561127996106
+"address, geo, image, name, telephone, url",232,425427,0.05453344522091921
+"address, description, logo, name, openingHours, sameAs, url",232,425427,0.05453344522091921
+"naics, name, url",226,425427,0.05312309749968855
+"address, geo, image, name, telephone",225,425427,0.0528880395461501
+"aggregateRating, description, image, name, photo, url",223,425427,0.052417923639073216
+"address, currenciesAccepted, geo, image, name, telephone",223,425427,0.052417923639073216
+"address, aggregateRating, email, name, openingHours, paymentAccepted, priceRange, telephone, url",210,425427,0.04936217024307343
+"MedicalSpecialty, address, name, telephone, url",210,425427,0.04936217024307343
+"address, geo, name, telephone, url",204,425427,0.047951822521842755
+"address, description, image, name, openingHours, priceRange, telephone, url",198,425427,0.04654147480061209
+"address, aggregateRating, description, geo, hasMap, image, legalName, mainEntityOfPage, name, review, telephone, url",195,425427,0.04583630093999676
+"address, image, name, paymentAccepted, priceRange, telephone",192,425427,0.04513112707938142
+"address, currenciesAccepted, geo, hasMap, image, name, openingHours, priceRange, telephone, url",191,425427,0.04489606912584298
+"address, availableService, department, description, logo, memberOf, name, sameAs, telephone, url",191,425427,0.04489606912584298
+"address, contactPoint, geo, hasMap, image, name, url",184,425427,0.04325066345107386
+"address, description, image, name, priceRange, url",183,425427,0.04301560549753542
+"address, name, openingHours, paymentAccepted, url",179,425427,0.04207537368338164
+"address, aggregateRating, geo, image, name, openingHoursSpecification, review, telephone, url",179,425427,0.04207537368338164
+"address, description, geo, image, medicalSpecialty, name, priceRange, url",176,425427,0.0413701998227663
+"description, location, name, telephone, url",175,425427,0.041135141869227856
+"address, legalName, name",174,425427,0.04090008391568941
+"OpeningHoursSpecification, address, image, name, priceRange, telephone, url",174,425427,0.04090008391568941
+"address, contactPoint, description, name, sameAs, vatID",169,425427,0.039724794147997185
+"address, contactPoint, currenciesAccepted, geo, image, isAcceptingNewPatients, isAccessibleForFree, name, openingHours, paymentAccepted, priceRange, telephone, url",169,425427,0.039724794147997185
+"description, image, mainEntityOfPage, name, url",169,425427,0.039724794147997185
+"address, geo, image, name, sameAs, telephone, url",167,425427,0.0392546782409203
+"address, alternateName, areaServed, image, isAccessibleForFree, legalName, logo, name, sameAs, url",167,425427,0.0392546782409203
+"description, image, location, name, openingHours, telephone",166,425427,0.03901962028738185
+"address, description, name, telephone",166,425427,0.03901962028738185
+"address, name, openingHours",164,425427,0.038549504380304966
+"address, contactPoint, geo, image, name, telephone, url",164,425427,0.038549504380304966
+"MedicalSpecialty, address, photo",163,425427,0.03831444642676652
+"address, name, sameAs",162,425427,0.038079388473228074
+"address, description, image, logo, name, priceRange, telephone, url",160,425427,0.03760927256615119
+"address, contactPoint, image, logo, name, sameAs, url",160,425427,0.03760927256615119
+"address, medicalSpecialty, name, url",159,425427,0.03737421461261274
+"ContactPoint, HasMap, address, department, image, name, openingHours, priceRange, telephone",157,425427,0.03690409870553585
+"address, telephone, url",156,425427,0.03666904075199741
+"address, photo",152,425427,0.03572880893784363
+"address, contactPoint, geo, image, logo, name, url",152,425427,0.03572880893784363
+"address, geo, name, openingHours",151,425427,0.035493750984305183
+"address, aggregateRating, description, image, name, openingHours, review, telephone, url",147,425427,0.0345535191701514
+"address, email, name, openingHours, telephone",147,425427,0.0345535191701514
+"address, description, email, logo, name, photo, sameAs, slogan, telephone",145,425427,0.03408340326307451
+"address, image, name, openingHours, telephone, url",144,425427,0.033848345309536065
+"image, medicalSpecialty, name",143,425427,0.03361328735599762
+telephone,143,425427,0.03361328735599762
+"brand, description, name, url",143,425427,0.03361328735599762
+"address, currenciesAccepted, geo, hasMap, image, name, openingHours, priceRange, url",135,425427,0.03173282372769006
+"address, contactPoint, description, logo, name, openingHours, sameAs, url",133,425427,0.031262707820613175
+"address, areaServed, description, foundingDate, logo, name, sameAs, telephone, url",133,425427,0.031262707820613175
+"address, faxNumber, geo, image, name, priceRange, telePhone, url",128,425427,0.03008741805292095
+"address, alternateName, availableService, contactPoint, isAcceptingNewPatients, logo, medicalSpecialty, name, sameAs, url",128,425427,0.03008741805292095
+"address, hasmap, image, medicalspecialty, name, pricerange, telephone, url",124,425427,0.02914718623876717
+"address, email, name, openingHours, telephone, telephone-descriptor, workLocation",122,425427,0.028677070331690275
+"address, aggregateRating, contactPoint, description, hasMap, image, logo, name, url",122,425427,0.028677070331690275
+"address, name, priceRange, telephone",121,425427,0.028442012378151832
+"address, map, medicalSpecialty, name, url",120,425427,0.028206954424613385
+"AggregateRating, address, description, identifier, latitude, longitude, naics, name, telephone, url",120,425427,0.028206954424613385
+"address, currenciesAccepted, description, geo, hasMap, image, member, name, openingHours, paymentAccepted, priceRange, telephone, url",120,425427,0.028206954424613385
+"description, image, name",118,425427,0.027736838517536496
+"address, image, review, reviewCount",118,425427,0.027736838517536496
+"address, description, geo, hasMap, image, name, openingHours, priceRange, telephone, url",117,425427,0.027501780563998053
+"address, contactPoint, geo, name, url",116,425427,0.027266722610459607
+"address, contactPoint, legalName, logo, name, sameAs, url",116,425427,0.027266722610459607
+"address, aggregateRating, name, photo, url",113,425427,0.026561548749844274
+"name, toUrl",113,425427,0.026561548749844274
+"address, aggregateRating, description, hasMap, image, medicalSpecialty, name, url",113,425427,0.026561548749844274
+"address, contactPoint, description, geo, image, logo, name, openingHours, priceRange, url",113,425427,0.026561548749844274
+"address, contactPoint, description, geo, image, logo, name, openingHours, sameAs, url",111,425427,0.026091432842767385
+"address, availableService, contactPoint, currenciesAccepted, description, geo, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, logo, medicalSpecialty, member, name, paymentAccepted, priceRange, telephone, url",110,425427,0.02585637488922894
+"address, aggregateRating, department, geo, image, name, telephone, url",109,425427,0.025621316935690495
+"address, availableService, description, logo, memberOf, name, sameAs, telephone, url",109,425427,0.025621316935690495
+"MedicalSpecialty, address, description, geo, image, name, openingHours, telephone, url",107,425427,0.025151201028613606
+"address, logo, name, photo",106,425427,0.02491614307507516
+"address, geo, image, name, openingHours, telephone, url",104,425427,0.02444602716799827
+"address, aggregateRating, geo, image, name, review, telephone",102,425427,0.023975911260921377
+"address, description, faxNumber, image, medicalSpecialty, name, priceRange, sameAs, telephone, url",102,425427,0.023975911260921377
+"address, logo, name, telephone, url",101,425427,0.023740853307382934
+"address, email, image, name, sameAs, telephone, url",100,425427,0.023505795353844488
+"email, name, telephone, telephone-descriptor",99,425427,0.023270737400306045
+"address, email, logo, name, slogan, telephone",97,425427,0.022800621493229156
+"address, email, geo, image, name, openingHours, openingHoursSpecification, priceRange, telePhone, url",96,425427,0.02256556353969071
+"address, currenciesAccepted, description, geo, hasMap, image, medicalSpecialty, member, name, openingHours, paymentAccepted, priceRange, publicAccess, telephone, url",94,425427,0.02209544763261382
+"address, currenciesAccepted, geo, hasMap, image, name, priceRange, telephone, url",93,425427,0.021860389679075377
+"address, addressLocality, addressRegion, description, hasMap, image, name, postalCode, priceRange, streetAddress, telephone, url",92,425427,0.02162533172553693
+"address, contactPoint, description, geo, image, logo, name, openingHours, telephone, url",92,425427,0.02162533172553693
+"address, aggregateRating, name, review",92,425427,0.02162533172553693
+"address, contactPoint, description, geo, hasMap, image, logo, name, sameAs, url",91,425427,0.021390273771998487
+"address, aggregateRating, geo, image, name, telephone",91,425427,0.021390273771998487
+"address, name, photo, telephone",91,425427,0.021390273771998487
+"address, contactPoint, geo, image, name",90,425427,0.02115521581846004
+"address, email, name, workLocation",89,425427,0.020920157864921598
+"aggregateRating, description, legalName, name",88,425427,0.02068509991138315
+"address, faxNumber, founder, image, logo, name, openingHours, telephone, url",88,425427,0.02068509991138315
+"address, contactPoint, description, geo, hasMap, image, logo, name, openingHours, sameAs, url",88,425427,0.02068509991138315
+"address, availableService, description, geo, image, makesOffer, medicalSpecialty, name, priceRange, url",88,425427,0.02068509991138315
+"address, aggregateRating, name",87,425427,0.020450041957844705
+"address, image, mainEntityOfPage, map, member, name, priceRange, telephone",84,425427,0.019744868097229373
+"address, geo, hasMap, image, name, openingHoursSpecification, parentOrganization, priceRange, sameAs, telephone",84,425427,0.019744868097229373
+"address, aggregateRating",83,425427,0.019509810143690926
+"address, geo, hasMap, image, name, priceRange, url",83,425427,0.019509810143690926
+"department, name, telephone",83,425427,0.019509810143690926
+"address, geo, image, name, openingHoursSpecification, priceRange, sameAs, telephone, url",82,425427,0.019274752190152483
+"aggregateRating, description, image, name",82,425427,0.019274752190152483
+"address, description, image, medicalSpecialty, name, priceRange, sameAs, telephone, url",82,425427,0.019274752190152483
+"aggregateRating, image, medicalSpecialty, name, review",81,425427,0.019039694236614037
+"address, aggregateRating, currenciesAccepted, description, image, logo, name, openingHours, sameAs, url",79,425427,0.018569578329537147
+"address, geo, image, name, openingHours",79,425427,0.018569578329537147
+"address, aggregateRating, image, location, name, openingHoursSpecification, telephone, url",79,425427,0.018569578329537147
+"address, availableService, department, logo, memberOf, name, sameAs, telephone, url",79,425427,0.018569578329537147
+"contactPoint, logo, name, sameAs, url",79,425427,0.018569578329537147
+"address, aggregateRating, contactPoint, description, email, geo, hasMap, image, logo, name, openingHours, priceRange, telephone, url",78,425427,0.018334520375998704
+"address, image, logo, name",78,425427,0.018334520375998704
+"address, alternateName, description, image, logo, name, openingHours, priceRange, sameAs, telephone, url",77,425427,0.018099462422460258
+"address, medicalSpecialty",75,425427,0.017629346515383365
+"MedicalSpecialty, address, description, geo, image, mainEntityOfPage, name, priceRange, telephone",75,425427,0.017629346515383365
+"address, description, faxNumber, image, logo, name, telephone, url",75,425427,0.017629346515383365
+"address, contactPoint, description, hasMap, image, logo, name, openingHours, url",74,425427,0.017394288561844922
+"address, availableService, logo, memberOf, name, sameAs, telephone, url",73,425427,0.017159230608306476
+"address, aggregateRating, image, name",73,425427,0.017159230608306476
+"address, description, name, openingHours, telephone, url",73,425427,0.017159230608306476
+"address, description, email, logo, name, sameAs, slogan, telephone",73,425427,0.017159230608306476
+"image, itemListElement, name, review",70,425427,0.016454056747691143
+"address, isAcceptingNewPatients, latitude, longitude, map, medicalSpecialty, name",70,425427,0.016454056747691143
+"address, email, image, logo, name, paymentAccepted, priceRange, telephone, url",69,425427,0.016218998794152697
+"address, geo, image, name, openingHours, priceRange, sameAs, telePhone, url",69,425427,0.016218998794152697
+"address, geo, map, name, openingHoursSpecification, url",68,425427,0.015983940840614254
+"address, aggregateRating, description, image, name, openingHours, priceRange, telephone, url",68,425427,0.015983940840614254
+"Logo, address, description, geo, hasMap, image, name, openingHours, priceRange, telephone, url",66,425427,0.015513824933537364
+"address, image, name, openingHoursSpecification, priceRange, sameAs, telephone, url",66,425427,0.015513824933537364
+"address, contactPoint, description, geo, image, logo, name, url",63,425427,0.01480865107292203
+"address, currenciesAccepted, description, image, name, url",63,425427,0.01480865107292203
+"address, alternatename, image, name, priceRange",62,425427,0.014573593119383586
+"email, name",62,425427,0.014573593119383586
+"address, geo, image, name, openingHoursSpecification, parentOrganization, priceRange, sameAs",61,425427,0.014338535165845137
+"FAQPage, address, amenityFeature, availableService, image, medicalSpecialty, name, openingHoursSpecification, priceRange, review, telephone, url",61,425427,0.014338535165845137
+"address, description, geo, name, review, url",61,425427,0.014338535165845137
+"address, description, hasOfferCatalog, image, name, openingHours, parentOrganization, telephone",60,425427,0.014103477212306693
+"contactPoint, description, image, location, logo, name, url",59,425427,0.013868419258768248
+"address, currenciesAccepted, geo, hasMap, image, name, openingHours, paymentAccepted, priceRange, telephone, url",59,425427,0.013868419258768248
+"address, currenciesAccepted, description, image, name, priceRange, url",58,425427,0.013633361305229803
+"address, image, name, priceRange",58,425427,0.013633361305229803
+"address, image, legalName, name, priceRange, telephone, url",56,425427,0.013163245398152914
+"email, name, telephone, url",56,425427,0.013163245398152914
+"address, currenciesAccepted, description, image, name, openingHours, paymentAccepted, photo, priceRange, telephone, url",55,425427,0.01292818744461447
+"address, description, image, name, telephone",53,425427,0.01245807153753758
+"address, image, logo, name, sameAs, telephone",53,425427,0.01245807153753758
+"image, name, review",51,425427,0.011987955630460689
+"address, aggregateRating, image, name, review, url",51,425427,0.011987955630460689
+"address, geo, name, telephone",50,425427,0.011752897676922244
+"address, hasOfferCatalog, image, name, openingHours, priceRange, url",49,425427,0.0115178397233838
+"address, contactPoint, description, image, logo, name, openingHours, url",49,425427,0.0115178397233838
+"ParentOrganization, address, contactPoint, description, geo, image, isAcceptingNewPatients, logo, medicalSpecialty, name, openingHoursSpecification, potentialAction, sameAs, url",48,425427,0.011282781769845355
+"address, aggregateRating, image, name, url",48,425427,0.011282781769845355
+"address, aggregateRating, contactPoint, description, image, logo, name, url",48,425427,0.011282781769845355
+"address, description, image, medicalSpecialty, name, openingHours, paymentAccepted, telephone, url",48,425427,0.011282781769845355
+"address, email, name, telephone, telephone-descriptor",47,425427,0.01104772381630691
+"address, areaServed, geo, hasMap, image, logo, medicalSpecialty, name, openingHours, priceRange, sameAs, telephone, url",46,425427,0.010812665862768465
+"address, description, email, geo, hasMap, image, name, openingHours, priceRange, sameAs, telephone, url",46,425427,0.010812665862768465
+"address, image, name, openingHours, priceRange, url",46,425427,0.010812665862768465
+"address, description, geo, image, name, priceRange, telePhone, url",45,425427,0.01057760790923002
+"availableService, image, medicalSpecialty, member, name",45,425427,0.01057760790923002
+"address, currenciesAccepted, image, name, priceRange",44,425427,0.010342549955691576
+"address, description, geo, image, name, review, sameAs, url",44,425427,0.010342549955691576
+"address, email, geo, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, telePhone, url",44,425427,0.010342549955691576
+"Address, AreaServed, AvailableService, Geo, HasMap, Image, IsAcceptingNewPatients, IsAccessibleForFree, KnowsAbout, Logo, Name, OpeningHours, ParentOrganization, PotentialAction, PublicAccess, SmokingAllowed, Telephone, Url",44,425427,0.010342549955691576
+"description, im\u5E74\u9F84, name, url",44,425427,0.010342549955691576
+"address, member, photo",44,425427,0.010342549955691576
+"address, image, isAcceptingNewPatients, name, priceRange, telephone",43,425427,0.010107492002153131
+"Name, address, description, image, legalName, map, telephone, url",43,425427,0.010107492002153131
+"address, alternateName, currenciesAccepted, department, description, faxNumber, geo, hasMap, image, legalName, medicalSpecialty, name, openingHours, paymentAccepted, telephone, url",43,425427,0.010107492002153131
+"address, contactPoint, geo, logo, medicalSpecialty, name, openingHours, url",43,425427,0.010107492002153131
+url,42,425427,0.009872434048614686
+"address, aggregateRating, image, logo, name, openingHours, priceRange, telephone, url",42,425427,0.009872434048614686
+"additionalType, address, author, brand, breadcrumb, image, name, sameAs, telephone, url",41,425427,0.009637376095076242
+"address, description, email, isAcceptingNewPatients, medicalSpecialty, name, telephone, url",41,425427,0.009637376095076242
+"address, alternateName, availableService, brand, contactPoint, currenciesAccepted, description, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, knowsAbout, legalName, logo, name, openingHours, parentOrganization, paymentAccepted, publicAccess, subjectOf, telephone, url",41,425427,0.009637376095076242
+"address, email, geo, image, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, telePhone, url",41,425427,0.009637376095076242
+"MedicalSpecialty, address, description, image, mainEntityOfPage, name, priceRange",41,425427,0.009637376095076242
+"address, description, geo, hasMap, image, logo, name, openingHours, telephone, url",40,425427,0.009402318141537797
+"address, description, geo, hasMap, logo, name, openingHours, priceRange, telephone, url",40,425427,0.009402318141537797
+"image, logo, name, openingHours, url",40,425427,0.009402318141537797
+"address, contactPoint, description, image, logo, name, openingHours, sameAs, url",40,425427,0.009402318141537797
+"image, location, name, telephone",40,425427,0.009402318141537797
+"address, currenciesAccepted, image, medicalSpecialty, name, openingHours, paymentAccepted, photo, priceRange, telephone, url",39,425427,0.009167260187999352
+"MedicalSpecialty, address, faxNumber, image, logo, name, priceRange, subOrganization, telephone, url",39,425427,0.009167260187999352
+"address, description, logo, name, photo, slogan",39,425427,0.009167260187999352
+"description, image, name, priceRange, url",38,425427,0.008932202234460907
+"address, areaServed, geo, hasMap, image, logo, medicalSpecialty, memberOf, name, openingHours, priceRange, telephone, url",38,425427,0.008932202234460907
+"address, description, logo, name, openingHours, telephone, url",38,425427,0.008932202234460907
+"address, image, mainEntityOfPage, map, name, priceRange, telephone",37,425427,0.008697144280922461
+"address, currenciesAccepted, image, name, openingHours, priceRange, url",36,425427,0.008462086327384016
+"address, image, location, name, openingHours, priceRange, telephone",36,425427,0.008462086327384016
+"address, availableService, currenciesAccepted, logo, medicalSpecialty, name, openingHours, paymentAccepted, priceRange, sameAs, telephone, url",36,425427,0.008462086327384016
+"address, email, logo, name, photo, slogan, telephone",36,425427,0.008462086327384016
+"address, description, image, logo, name, sameAs, url",35,425427,0.008227028373845572
+"address, contactPoint, description, faxNumber, image, logo, name, openingHoursSpecification, telephone, url",35,425427,0.008227028373845572
+"address, image, medicalSpecialty, name, telephone",35,425427,0.008227028373845572
+"address, description, geo, hasMap, image, medicalSpecialty, name, priceRange, telephone, url",35,425427,0.008227028373845572
+"aggregateRating, image, name",34,425427,0.007991970420307127
+"address, description, name",33,425427,0.007756912466768682
+"address, availableService, currenciesAccepted, description, geo, hasMap, image, member, name, openingHours, photo, priceRange, telephone, url",33,425427,0.007756912466768682
+"address, availableService, description, geo, hasMap, image, logo, name, openingHours, priceRange, sameAs, telephone, url",33,425427,0.007756912466768682
+"address, geo, image, name, openingHoursSpecification, priceRange, telephone, url",33,425427,0.007756912466768682
+"address, logo, name, slogan",32,425427,0.0075218545132302375
+"address, aggregateRating, availableService, currenciesAccepted, description, geo, image, logo, name, sameas, telephone, url",32,425427,0.0075218545132302375
+"address, brand, contactPoint, description, geo, hasMap, image, logo, name, parentOrganization, sameAs, url",32,425427,0.0075218545132302375
+"address, department, description, logo, memberOf, name, telephone, url",32,425427,0.0075218545132302375
+"address, location, name, telephone",32,425427,0.0075218545132302375
+"address, geo, image, name, openingHours, priceRange, telephone, url",31,425427,0.007286796559691793
+"address, aggregateRating, award, currenciesAccepted, description, email, faxNumber, founder, foundingDate, geo, hasMap, image, logo, name, numberOfEmployees, openingHoursSpecification, paymentAccepted, priceRange, sameAs, telephone, url",31,425427,0.007286796559691793
+"MedicalSpecialty, address, contactPoint, description, hasMap, location, name, openingHoursSpecification, paymentAccepted, telephone, url",31,425427,0.007286796559691793
+"address, contactPoint, description, image, name, openingHoursSpecification, priceRange, telephone, url",31,425427,0.007286796559691793
+"address, hasMap, latitude, longitude, name, photo, telephone",29,425427,0.006816680652614902
+"address, description, email, logo, name, slogan, telephone",29,425427,0.006816680652614902
+"address, availableService, image, medicalSpecialty, name, priceRange, telephone",29,425427,0.006816680652614902
+"address, description, geo, hasMap, image, logo, name, openingHours, sameAs, telephone, url",29,425427,0.006816680652614902
+"address, contactPoint, description, email, geo, hasMap, image, logo, medicalSpecialty, name, openingHours, priceRange, sameAs, telephone, url",28,425427,0.006581622699076457
+"address, aggregateRating, description, identifier, name, telephone, url",28,425427,0.006581622699076457
+"MedicalSpecialty, address, name, telephone",28,425427,0.006581622699076457
+"address, name, workLocation",28,425427,0.006581622699076457
+"address, contactPoint, faxNumber, image, logo, name, telephone, url",27,425427,0.006346564745538012
+"address, description, email, faxNumber, image, name, openingHours, priceRange, sameAs, telephone, url",27,425427,0.006346564745538012
+"address, description, email, faxNumber, geo, hasMap, image, logo, name, telephone, url",27,425427,0.006346564745538012
+"address, availableService, contactPoint, department, description, geo, image, logo, medicalSpecialty, name, openingHoursSpecification, priceRange, review, sameAs, url",27,425427,0.006346564745538012
+"description, image, name, priceRange, telephone, url",27,425427,0.006346564745538012
+"address, aggregateRating, brand, contactPoint, image, name, openingHours, potentialAction, telephone, url",27,425427,0.006346564745538012
+"address, hasmap, medicalspecialty, name, pricerange, telephone, url",27,425427,0.006346564745538012
+"image, logo, name, telephone",27,425427,0.006346564745538012
+"Address, AreaServed, Email, Founder, Name, URL, image, telephone",26,425427,0.0061115067919995675
+"aggregateRating, name",26,425427,0.0061115067919995675
+"address, geo, hasMap, image, logo, name, potentialAction, telephone, url",26,425427,0.0061115067919995675
+"address, description, faxNumber, image, logo, name, sameAs, telephone, url",26,425427,0.0061115067919995675
+"address, faxNumber, image, name, priceRange, telePhone, url",26,425427,0.0061115067919995675
+"address, description, geo, hasMap, logo, name, openingHours, sameAs, telephone, url",26,425427,0.0061115067919995675
+"address, aggregateRating, image, name, telephone",26,425427,0.0061115067919995675
+"address, contactPoint, image, name, telephone, url",26,425427,0.0061115067919995675
+"address, image, location, name, rating",25,425427,0.005876448838461122
+"address, contactPoint, description, geo, hasMap, image, logo, name, openingHours, priceRange, url",25,425427,0.005876448838461122
+"address, geo, image, name, openingHoursSpecification, telephone",25,425427,0.005876448838461122
+"address, availableService, description, employee, image, map, name, openingHoursSpecification, priceRange, telephone, url",25,425427,0.005876448838461122
+"logo, name, openingHoursSpecification, telephone",24,425427,0.005641390884922677
+"availableService, contactPoint, currenciesAccepted, description, geo, image, logo, maximumAttendeeCapacity, medicalSpecialty, member, name, openingHours, paymentAccepted, priceRange, url",24,425427,0.005641390884922677
+"address, geo, hasMap, image, mainEntityOfPage, name, priceRange, url",24,425427,0.005641390884922677
+"address, description, isAcceptingNewPatients, medicalSpecialty, name, telephone, url",23,425427,0.0054063329313842326
+"address, currenciesAccepted, description, geo, hasMap, image, logo, medicalSpecialty, member, name, openingHours, paymentAccepted, priceRange, publicAccess, telephone, url",23,425427,0.0054063329313842326
+"address, image, logo, name, telephone",23,425427,0.0054063329313842326
+"address, contactPoint, image, name, openingHoursSpecification, telephone",22,425427,0.005171274977845788
+"address, amenityFeature, availableService, contactPoint, geo, hasMap, healthPlanNetworkId, image, keywords, medicalSpecialty, name, photo, url",22,425427,0.005171274977845788
+"address, description, identifier, latitude, longitude, naics, name, telephone, url",22,425427,0.005171274977845788
+"address, currenciesAccepted, geo, hasMap, image, name, openingHours, url",22,425427,0.005171274977845788
+"logo, name, openingHours, telephone",21,425427,0.004936217024307343
+"address, availableService, medicalSpecialty, name, telephone",21,425427,0.004936217024307343
+"address, description, geo, image, name, telephone",21,425427,0.004936217024307343
+"address, image",21,425427,0.004936217024307343
+"address, currenciesAccepted, image, medicalSpecialty, name, openingHours, paymentAccepted, priceRange, telephone, url",20,425427,0.0047011590707688984
+"address, faxNumber, geo, name, telephone, url",20,425427,0.0047011590707688984
+"name, sameAs",20,425427,0.0047011590707688984
+"address, name, openingHours, telephone",20,425427,0.0047011590707688984
+"address, award, contactPoint, email, geo, hasMap, image, logo, name, sameAs, telephone, url",20,425427,0.0047011590707688984
+"address, image, location, name, openingHours, priceRange, review, telephone",20,425427,0.0047011590707688984
+"address, aggregateRating, email, image, name, sameAs, telephone, url",20,425427,0.0047011590707688984
+"address, breadcrumb, dateModified, datePublished, geo, image, inLanguage, isPartOf, name, openingHoursSpecification, potentialAction, sameAs, telephone, url",20,425427,0.0047011590707688984
+"address, aggregateRating, name, openingHours, telephone, url",20,425427,0.0047011590707688984
+"address, email, name, openingHours, openingHoursSpecification, telephone, telephone-descriptor, workLocation",19,425427,0.004466101117230454
+"address, image, name, serviceArea",19,425427,0.004466101117230454
+"MedicalSpecialty, address, aggregateRating, alternateName, award, description, geo, hasMap, image, keywords, logo, name, openingHours, priceRange, sameAs, slogan, telephone, url",19,425427,0.004466101117230454
+"address, contactPoint, image, logo, name, url",19,425427,0.004466101117230454
+"address, category, geo, image, logo, name, openingHours, priceRange, telephone, url",19,425427,0.004466101117230454
+"address, description, faxNumber, image, medicalSpecialty, name, priceRange, telephone, url",19,425427,0.004466101117230454
+"department, name",19,425427,0.004466101117230454
+"email, name, openingHours, openingHoursSpecification, telephone, telephone-descriptor",19,425427,0.004466101117230454
+"address, description, email, geo, image, logo, name, telePhone, url",19,425427,0.004466101117230454
+"address, image, medicalSpecialty, name",19,425427,0.004466101117230454
+"address, contactPoint, description, image, logo, name, url",19,425427,0.004466101117230454
+"address, contactPoint, description, name, sameAs",19,425427,0.004466101117230454
+"address, amenityFeature, availableService, contactPoint, description, geo, hasMap, healthPlanNetworkId, image, keywords, medicalSpecialty, name, url",18,425427,0.004231043163692008
+"address, contactPoint, geo, hasMap, image, logo, name, openingHours, url",18,425427,0.004231043163692008
+"address, image, name, sameAs, telephone, url",18,425427,0.004231043163692008
+"address, aggregateRating, description, geo, hasMap, image, legalName, name, telephone, url",18,425427,0.004231043163692008
+"address, aggregateRating, description, image, logo, name, openingHoursSpecification, telephone, url",18,425427,0.004231043163692008
+"address, image, name, openingHoursSpecification, sameAs, telephone, url",18,425427,0.004231043163692008
+"address, description, faxNumber, geo, hasMap, image, name, telephone, url",17,425427,0.0039959852101535635
+"address, contactPoint, description, image, logo, name, sameAs, url",17,425427,0.0039959852101535635
+"address, aggregateRating, availableService, description, geo, image, medicalSpecialty, name, priceRange, url",17,425427,0.0039959852101535635
+"address, currenciesAccepted, geo, hasMap, image, member, name, openingHours, paymentAccepted, priceRange, telephone, url",17,425427,0.0039959852101535635
+"address, availableService, contactPoint, currenciesAccepted, description, geo, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, logo, medicalSpecialty, name, paymentAccepted, priceRange, telephone, url",17,425427,0.0039959852101535635
+"address, image, name, openingHoursSpecification, priceRange, telephone, url",17,425427,0.0039959852101535635
+"address, availableService, geo, hasMap, medicalSpecialty, name, photo",17,425427,0.0039959852101535635
+"address, description, faxNumber, geo, image, name, openingHours, telephone, url",16,425427,0.0037609272566151188
+"address, geo, image, map, name, openingHoursSpecification, telephone, url",16,425427,0.0037609272566151188
+"image, name, title, url",16,425427,0.0037609272566151188
+"address, name, telephone, telephone-descriptor, workLocation",16,425427,0.0037609272566151188
+"address, aggregateRating, description, email, geo, image, logo, name, openingHours, priceRange, telephone, url",16,425427,0.0037609272566151188
+"address, logo, name",16,425427,0.0037609272566151188
+"address, description, geo, image, knowsAbout, name, openingHoursSpecification, priceRange, sameAs, telephone, url",16,425427,0.0037609272566151188
+"address, availableService, contactPoint, currenciesAccepted, geo, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, logo, medicalSpecialty, member, name, openingHours, paymentAccepted, priceRange, telephone, url",16,425427,0.0037609272566151188
+"MedicalSpecialty, address, contactPoint, hasMap, location, name, openingHoursSpecification, paymentAccepted, telephone, url",16,425427,0.0037609272566151188
+"address, contactPoint, currenciesAccepted, geo, hasMap, image, legalName, makesOffer, name, taxID, telephone, url, vatID",16,425427,0.0037609272566151188
+"address, contactPoint, geo, hasMap, logo, name, url",15,425427,0.003525869303076673
+"address, aggregateRating, description, founders, foundingDate, geo, image, name, openingHours, sameAs, telephone, url",15,425427,0.003525869303076673
+"address, contactPoint, description, email, hasMenu, name, url",15,425427,0.003525869303076673
+"brand, description, image, logo, name, url",15,425427,0.003525869303076673
+"address, description, legalName, telephone",15,425427,0.003525869303076673
+"address, areaServed, geo, hasMap, image, logo, medicalSpecialty, memberOf, name, priceRange, telephone, url",15,425427,0.003525869303076673
+"address, contactPoint, description, image, logo, name, telephone, url",15,425427,0.003525869303076673
+"address, email, name, openingHours, workLocation",15,425427,0.003525869303076673
+"address, department, geo, image, name, url",15,425427,0.003525869303076673
+"address, email, image, name, telephone, url",15,425427,0.003525869303076673
+"address, email, image, name, openingHours, telephone",14,425427,0.0032908113495382285
+"address, availableService, contactPoint, currenciesAccepted, geo, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, logo, medicalSpecialty, member, name, paymentAccepted, priceRange, telephone, url",14,425427,0.0032908113495382285
+"address, aggregateRating, currenciesAccepted, description, image, name, priceRange, telephone",14,425427,0.0032908113495382285
+"address, geo, logo, name, telephone, url",14,425427,0.0032908113495382285
+"address, alternateName, areaServed, description, email, image, isAcceptingNewPatients, keywords, legalName, location, logo, map, openingHours, telephone, url",14,425427,0.0032908113495382285
+"address, geo, image, name, openingHoursSpecification, sameAs, telephone, url",14,425427,0.0032908113495382285
+"address, aggregateRating, description, geo, hasMap, image, medicalSpecialty, name, priceRange, telephone, url",14,425427,0.0032908113495382285
+"address, availableService, description, geo, medicalSpecialty, name, priceRange, url",14,425427,0.0032908113495382285
+"address, description, geo, hasMap, image, name, priceRange, telephone, url",14,425427,0.0032908113495382285
+"Name, address, aggregateRating, description, image, legalName, telephone",14,425427,0.0032908113495382285
+"address, areaServed, availableLanguage, contactPoint, description, email, geo, hasMap, image, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, telePhone, url",14,425427,0.0032908113495382285
+"address, department, geo, image, name, telephone, url",14,425427,0.0032908113495382285
+"address, currenciesAccepted, description, image, member, name, openingHours, paymentAccepted, photo, priceRange, telephone, url",14,425427,0.0032908113495382285
+"address, email, logo, name, photo, sameAs, telephone",14,425427,0.0032908113495382285
+"address, availableService, description, employee, image, map, name, openingHoursSpecification, paymentAccepted, priceRange, telephone, url",13,425427,0.0030557533959997838
+"address, availableService, brand, department, description, founder, image, legalName, logo, medicalSpecialty, name, openingHoursSpecification, priceRange, sameAs, telephone, url",13,425427,0.0030557533959997838
+"address, currenciesAccepted, description, geo, hasMap, image, name, openingHours, paymentAccepted, priceRange, telephone, url",13,425427,0.0030557533959997838
+"address, aggregateRating, description, email, image, isAcceptingNewPatients, logo, medicalSpecialty, name, review, telephone, url",13,425427,0.0030557533959997838
+"address, description, geo, hasMap, image, name",13,425427,0.0030557533959997838
+"MedicalSpecialty, address, description, geo, image, name, telephone, url",13,425427,0.0030557533959997838
+"description, headline, image, name",12,425427,0.0028206954424613386
+"image, logo, name, openingHours, sameAs, url",12,425427,0.0028206954424613386
+"address, hasMap, name, telephone",12,425427,0.0028206954424613386
+"address, availableService, email, faxNumber, hasMap, name, openingHours, telephone",12,425427,0.0028206954424613386
+"address, aggregateRating, geo, hasMap, image, logo, name, openingHours, potentialAction, telephone, url",12,425427,0.0028206954424613386
+"areaServed, description, image, isAcceptingNewPatients, name, url",12,425427,0.0028206954424613386
+"address, description, faxNumber, geo, hasMap, image, name, openingHours, telephone, url",12,425427,0.0028206954424613386
+"address, aggregateRating, description, geo, image, logo, name, openingHours, priceRange, sameAs, url",12,425427,0.0028206954424613386
+"aggregateRating, name, url",12,425427,0.0028206954424613386
+"FAQPage, address, aggregateRating, amenityFeature, availableService, image, medicalSpecialty, name, openingHoursSpecification, priceRange, review, telephone, url",11,425427,0.002585637488922894
+"address, description, geo, image, logo, name, openingHoursSpecification, telephone, url",11,425427,0.002585637488922894
+"address, aggregateRating, geo, image, name, openingHoursSpecification, priceRange, telephone, url",11,425427,0.002585637488922894
+"address, availableService, description, employee, image, map, name, priceRange, telephone, url",11,425427,0.002585637488922894
+"address, contactPoint, description, geo, hasMap, logo, name, openingHours, url",11,425427,0.002585637488922894
+"address, availableService, currenciesAccepted, description, geo, hasMap, image, member, name, openingHours, paymentAccepted, priceRange, telephone, url",11,425427,0.002585637488922894
+"alternativeHeadline, name",11,425427,0.002585637488922894
+"address, contactPoint, description, knowsAbout, name, parentOrganization, smokingAllowed, telephone, url",11,425427,0.002585637488922894
+"address, aggregateRating, description, email, geo, hasMap, image, logo, name, openingHours, priceRange, telephone, url",11,425427,0.002585637488922894
+"address, image, name, openingHoursSpecification, telephone, url",11,425427,0.002585637488922894
+"aggregateRating, image, name, url",11,425427,0.002585637488922894
+"aggregateRating, currenciesAccepted, image, name, openingHours, url",10,425427,0.0023505795353844492
+"address, contactPoint, currenciesAccepted, geo, hasMap, image, legalName, name, taxID, telephone, url, vatID",10,425427,0.0023505795353844492
+"address, geo, image, logo, medicalSpecialty, name, openingHours, priceRange, telephone, url",10,425427,0.0023505795353844492
+"address, amenityFeature, availableService, contactPoint, description, geo, hasMap, healthPlanNetworkId, image, keywords, medicalSpecialty, member, name, photo, url",10,425427,0.0023505795353844492
+"address, isAcceptingNewPatients, knowsAbout, latitude, longitude, map, name, url",10,425427,0.0023505795353844492
+"address, currenciesAccepted, logo, mainEntity, name, url",10,425427,0.0023505795353844492
+"email, name, openingHours, url",10,425427,0.0023505795353844492
+"address, description, identifier, name, telephone, url",10,425427,0.0023505795353844492
+"address, description, logo, name, openingHours, sameAs, telephone, url",10,425427,0.0023505795353844492
+"address, description, geo, hasMap, image, name, openingHours, telephone, url",10,425427,0.0023505795353844492
+"address, aggregateRating, geo, hasMap, image, logo, name, potentialAction, telephone, url",10,425427,0.0023505795353844492
+"address, aggregateRating, geo, image, name, sameAs, telephone",10,425427,0.0023505795353844492
+"name, openingHours, url",10,425427,0.0023505795353844492
+"address, email, geo, image, name, openingHours, paymentAccepted, priceRange, telePhone, url",10,425427,0.0023505795353844492
+"address, availableService, brand, contactPoint, description, geo, hasMap, image, logo, medicalSpecialty, name, priceRange, sameAs, telePhone, url",10,425427,0.0023505795353844492
+"address, description, geo, image, name, openingHours, sameAs, telephone, url",10,425427,0.0023505795353844492
+"address, geo, hasMap, image, memberOf, name, openingHours, telephone, url",10,425427,0.0023505795353844492
+"address, aggregateRating, description, image, logo, name, priceRange, telephone, url",9,425427,0.002115521581846004
+"logo, medicalSpecialty, name, url",9,425427,0.002115521581846004
+"URL, address, founder, image, logo, name, openingHoursSpecification, telephone",9,425427,0.002115521581846004
+"address, description, medicalSpecialty, name, telephone, url",9,425427,0.002115521581846004
+"aggregateRating, description, image, logo, name, telephone, url",9,425427,0.002115521581846004
+"address, email, image, location, logo, name, openingHours, sameAs, telephone, url",9,425427,0.002115521581846004
+"address, description, geo, hasMap, image, name, telephone, url",9,425427,0.002115521581846004
+"address, department, logo, memberOf, name, telephone, url",9,425427,0.002115521581846004
+"address, availableService, description, employee, faxNumber, image, map, name, openingHoursSpecification, priceRange, telephone, url",9,425427,0.002115521581846004
+"address, aggregateRating, currenciesAccepted, description, geo, image, logo, name, sameas, telephone, url",9,425427,0.002115521581846004
+"address, geo, hasMap, image, memberOf, name, telephone, url",9,425427,0.002115521581846004
+"address, breadcrumb, dateModified, datePublished, geo, image, inLanguage, isPartOf, name, openingHoursSpecification, potentialAction, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",9,425427,0.002115521581846004
+"address, contactPoint, currenciesAccepted, geo, hasMap, image, legalName, name, openingHours, taxID, telephone, url, vatID",9,425427,0.002115521581846004
+"address, image, location, name, openingHours, priceRange, telephone, url",9,425427,0.002115521581846004
+"address, image, location, name, openingHours, telephone, url",9,425427,0.002115521581846004
+"address, aggregateRating, description, geo, hasMap, image, legalName, mainEntityOfPage, name, telephone, url",9,425427,0.002115521581846004
+"address, aggregateRating, availableService, image, medicalSpecialty, name, openingHoursSpecification, telephone, url",8,425427,0.0018804636283075594
+"address, description, hasOfferCatalog, image, name, parentOrganization, telephone",8,425427,0.0018804636283075594
+"address, geo, image, map, name, openingHoursSpecification, url",8,425427,0.0018804636283075594
+"address, contactPoint, image, logo, name, openingHours",8,425427,0.0018804636283075594
+"address, name, openingHours, openingHoursSpecification, telephone, telephone-descriptor, workLocation",8,425427,0.0018804636283075594
+"address, department, description, email, geo, hasOfferCatalog, image, isAcceptingNewPatients, name, openingHoursSpecification, parentOrganization, serviceOffered, telephone, url",8,425427,0.0018804636283075594
+"address, contactPoint, description, faxNumber, image, location, logo, name, telephone, url",8,425427,0.0018804636283075594
+"address, description, email, logo, name, sameAs, telephone, url",8,425427,0.0018804636283075594
+"address, description, geo, name, telephone, url",8,425427,0.0018804636283075594
+"address, description, email, geo, hasMap, image, logo, name, telephone, url",8,425427,0.0018804636283075594
+"address, availableService, image, medicalSpecialty, name, telephone",8,425427,0.0018804636283075594
+"address, faxNumber, image, name, photo, telephone",8,425427,0.0018804636283075594
+"address, hasMap, latitude, longitude, name, telephone",8,425427,0.0018804636283075594
+"address, description, geo, image, name, priceRange, review, sameAs, telephone, url",8,425427,0.0018804636283075594
+"address, aggregateRating, description, foundingDate, geo, hasMap, image, logo, name, openingHoursSpecification, paymentAccepted, review, sameAs, telephone, url",8,425427,0.0018804636283075594
+"address, email, image, location, logo, name, openingHours, telephone, url",8,425427,0.0018804636283075594
+"address, interactionCount, member, name, telephone",8,425427,0.0018804636283075594
+"address, description, name, subEvent, telephone, url",8,425427,0.0018804636283075594
+"address, areaServed, geo, hasMap, image, logo, memberOf, name, openingHours, priceRange, telephone, url",8,425427,0.0018804636283075594
+"availableService, brand, department, description, founder, image, legalName, location, logo, medicalSpecialty, name, openingHours, priceRange, sameAs, telephone, url",8,425427,0.0018804636283075594
+"email, name, openingHoursSpecification, telephone, telephone-descriptor",7,425427,0.0016454056747691142
+"address, description, email, image, isAcceptingNewPatients, logo, medicalSpecialty, name, telephone, url",7,425427,0.0016454056747691142
+"address, email, image, location, logo, name, openingHours, priceRange, sameAs, telephone, url",7,425427,0.0016454056747691142
+"address, image, location, name, openingHours, telephone",7,425427,0.0016454056747691142
+"address, aggregateRating, event, isAcceptingNewPatients, isAccessibleForFree, medicalSpecialty, name, openingHoursSpecification, parentOrganization, subjectOf, telephone, url",7,425427,0.0016454056747691142
+"address, aggregateRating, email, image, name, openingHours, sameAs, telephone, url",7,425427,0.0016454056747691142
+"address, aggregateRating, hasOfferCatalog, image, medicalSpecialty, name",7,425427,0.0016454056747691142
+"address, image, name, servesCuisine, telephone",7,425427,0.0016454056747691142
+"address, contactPoint, description, image, isAccessibleForFree, knowsAbout, name, openingHours, parentOrganization, publicAccess, smokingAllowed, telephone, url",7,425427,0.0016454056747691142
+"name, sameAs, url",7,425427,0.0016454056747691142
+"address, aggregateRating, description, geo, image, name, review, sameAs, telephone, url",7,425427,0.0016454056747691142
+"address, geo, hasMap, image, name, priceRange, telephone, url",7,425427,0.0016454056747691142
+"address, areaServed, containedInPlace, geo, image, logo, name, sameAs, telephone, url",7,425427,0.0016454056747691142
+"address, alternateName, brand, contactPoint, currenciesAccepted, description, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, knowsAbout, legalName, logo, name, openingHours, parentOrganization, paymentAccepted, publicAccess, subjectOf, telephone, url",7,425427,0.0016454056747691142
+"address, description, geo, hasOfferCatalog, keywords, name, openingHoursSpecification, sameAs, telephone, url",7,425427,0.0016454056747691142
+"address, email, faxNumber, geo, image, name, telephone, url",7,425427,0.0016454056747691142
+"address, description, email, logo, name, photo, slogan, telephone",6,425427,0.0014103477212306693
+"address, email, geo, logo, name, openingHours, paymentAccepted, priceRange, telePhone, url",6,425427,0.0014103477212306693
+"address, description, logo, name, slogan",6,425427,0.0014103477212306693
+"address, aggregateRating, description, image, name",6,425427,0.0014103477212306693
+"address, aggregateRating, geo, image, name, openingHoursSpecification, telephone",6,425427,0.0014103477212306693
+"address, aggregateRating, image, name, parentOrganization, url",6,425427,0.0014103477212306693
+"image, name, telephone",6,425427,0.0014103477212306693
+"address, availableService, description, employee, image, map, name, priceRange, url",6,425427,0.0014103477212306693
+"address, aggregateRating, currenciesAccepted, email, hasMap, healthPlanNetworkId, image, latitude, logo, longitude, name, priceRange, slogan, telephone, url",6,425427,0.0014103477212306693
+"address, contactPoint, description, email, image, medicalSpecialty, name, url",6,425427,0.0014103477212306693
+"address, contactPoint, department, logo, name, url",6,425427,0.0014103477212306693
+"address, areaServed, contactPoint, description, geo, hasMap, image, logo, name, openingHours, priceRange, sameAs, telephone, url",6,425427,0.0014103477212306693
+"address, aggregateRating, contactPoint, description, geo, hasMap, image, logo, name, openingHours, paymentAccepted, priceRange, review, sameAs, telephone, url",6,425427,0.0014103477212306693
+"acceptsReservations, address, aggregateRating, geo, image, name, paymentAccepted, telephone, url",6,425427,0.0014103477212306693
+"additionalType, address, contactPoint, department, description, email, image, logo, name, openingHours, priceRange, sameAs, telephone, url",6,425427,0.0014103477212306693
+"description, logo, name, url",6,425427,0.0014103477212306693
+"address, description, geo, hasMap, image, logo, name, telephone, url",6,425427,0.0014103477212306693
+"address, aggregateRating, contactPoint, description, geo, hasMap, image, logo, name, openingHours, priceRange, sameAs, url",6,425427,0.0014103477212306693
+"address, description, geo, image, name, openingHoursSpecification, review, telephone, url",5,425427,0.0011752897676922246
+"address, availableService, department, description, logo, memberOf, name, sameAs, url",5,425427,0.0011752897676922246
+"address, geo, hasMap, image, logo, name, openingHours, potentialAction, telephone, url",5,425427,0.0011752897676922246
+"address, image, name, priceRange, url",5,425427,0.0011752897676922246
+"address, email, name, openingHoursSpecification, workLocation",5,425427,0.0011752897676922246
+"address, description, legalName, telephone, url",5,425427,0.0011752897676922246
+"acceptsReservations, address, aggregateRating, geo, image, name, paymentAccepted, review, telephone, url",5,425427,0.0011752897676922246
+"address, name, openingHours, telephone, telephone-descriptor, workLocation",5,425427,0.0011752897676922246
+"address, description, geo, medicalSpecialty, name, priceRange, url",5,425427,0.0011752897676922246
+"address, availableService, currenciesAccepted, description, employee, hasMap, image, logo, name, priceRange, sameAs, telephone, url",5,425427,0.0011752897676922246
+"address, aggregateRating, currenciesAccepted, description, geo, image, logo, name, telephone, url",5,425427,0.0011752897676922246
+"address, image, telephone",5,425427,0.0011752897676922246
+"address, medicalSpecialty, name, paymentAccepted, url",5,425427,0.0011752897676922246
+"address, hasMap, latitude, longitude, name, openingHours, photo, telephone",5,425427,0.0011752897676922246
+"brand, logo, name, url",5,425427,0.0011752897676922246
+"address, aggregateRating, email, geo, image, name, openingHours, priceRange, telephone, url",5,425427,0.0011752897676922246
+"additionalProperty, address, description, image, name, priceRange, url",5,425427,0.0011752897676922246
+"address, contactPoint, department, image, name, url",5,425427,0.0011752897676922246
+"address, areaServed, description, employee, faxNumber, hasMap, image, isAcceptingNewPatients, location, logo, name, openingHours, parentOrganization, priceRange, publicAccess, sameAs, telephone, url",5,425427,0.0011752897676922246
+"address, areaServed, availableService, description, employee, faxNumber, hasMap, image, isAcceptingNewPatients, location, logo, name, openingHours, parentOrganization, priceRange, publicAccess, sameAs, telephone, url",5,425427,0.0011752897676922246
+"address, description, email, geo, image, logo, name, priceRange, telePhone, url",5,425427,0.0011752897676922246
+"address, geo, url",5,425427,0.0011752897676922246
+"address, aggregateRating, description, hasMap, image, logo, name, url",5,425427,0.0011752897676922246
+"address, aggregateRating, geo, image, name, openingHoursSpecification, review, telephone",5,425427,0.0011752897676922246
+"address, description, image, logo, name, url",5,425427,0.0011752897676922246
+"image, mainEntityOfPage, url",5,425427,0.0011752897676922246
+"address, image, name, openingHours, priceRange",5,425427,0.0011752897676922246
+"address, geo, hasMap, image, name, telephone, url",5,425427,0.0011752897676922246
+"address, areaServed, containedInPlace, geo, image, logo, name, sameAs, url",5,425427,0.0011752897676922246
+"address, availableService, logo, name, sameAs, telephone, url",5,425427,0.0011752897676922246
+"email, name, openingHours, telephone, telephone-descriptor",5,425427,0.0011752897676922246
+"address, aggregateRating, description, image, name, openingHours, telephone, url",5,425427,0.0011752897676922246
+"address, contactPoint, department, faxNumber, geo, image, logo, name, sameAs, telephone, url",4,425427,0.0009402318141537797
+"address, description, email, image, name, priceRange, telephone, url",4,425427,0.0009402318141537797
+"address, contactPoint, description, geo, hasMap, image, logo, name, url",4,425427,0.0009402318141537797
+"address, department, description, latitude, location, longitude, name, openingHours, telephone, url",4,425427,0.0009402318141537797
+"bestRating, image, name, priceRange, ratingValue, reviewCount, telephone, worstRating",4,425427,0.0009402318141537797
+"address, image, name, openingHours",4,425427,0.0009402318141537797
+"address, description, name, openingHours, sameAs, telephone, url",4,425427,0.0009402318141537797
+"address, description, email, name, telephone",4,425427,0.0009402318141537797
+"address, aggregateRating, image, legalName, name, priceRange, telephone, url",4,425427,0.0009402318141537797
+"address, faxNumber, name, openingHours, telephone",4,425427,0.0009402318141537797
+"address, areaServed, description, image, location, name, priceRange, telephone, url",4,425427,0.0009402318141537797
+"address, aggregateRating, isAcceptingNewPatients, isAccessibleForFree, medicalSpecialty, name, openingHoursSpecification, parentOrganization, telephone, url",4,425427,0.0009402318141537797
+"address, aggregateRating, description, geo, image, logo, name, priceRange, telephone, url",4,425427,0.0009402318141537797
+"address, description, image, medicalSpecialty, name, paymentAccepted, telephone, url",4,425427,0.0009402318141537797
+"address, contactPoint, description, geo, name, url, vatID",4,425427,0.0009402318141537797
+"aggregateRating, branchOf, image, name, streetAddress, telephone, url",4,425427,0.0009402318141537797
+"additionaltype, address, department, image, logo, name, openingHours, priceRange, sameAs, telephone, url",4,425427,0.0009402318141537797
+"address, aggregateRating, currenciesAccepted, description, email, geo, image, makesOffer, name, priceRange, telephone, url",4,425427,0.0009402318141537797
+"address, aggregateRating, image, medicalSpecialty, name",4,425427,0.0009402318141537797
+"address, email, faxNumber, image, name, telephone, url",4,425427,0.0009402318141537797
+"contactPoint, location, name, parentOrganization, url",4,425427,0.0009402318141537797
+"address, aggregateRating, email, image, name, telephone, url",4,425427,0.0009402318141537797
+"address, description, geo, image, name, openingHoursSpecification, telephone, url",4,425427,0.0009402318141537797
+"address, description, geo, hasMap, image, logo, name, sameAs, telephone, url",4,425427,0.0009402318141537797
+"address, department, geo, image, isAcceptingNewPatients, memberOf, name, openingHours, telephone, url",4,425427,0.0009402318141537797
+"address, aggregateRating, contactPoint, image, name, openingHours, potentialAction, telephone, url",4,425427,0.0009402318141537797
+"address, image, reviewCount",4,425427,0.0009402318141537797
+"address, description, hasMap, image, isAcceptingNewPatients, logo, medicalSpecialty, name, parentOrganization, priceRange, telephone, url",4,425427,0.0009402318141537797
+"email, name, openingHours",4,425427,0.0009402318141537797
+"address, geo, hasMap, image, medicalSpecialty, name, telephone, url",4,425427,0.0009402318141537797
+"Address, AreaServed, AvailableService, Geo, HasMap, Image, IsAcceptingNewPatients, IsAccessibleForFree, KnowsAbout, Logo, Name, OpeningHours, ParentOrganization, PotentialAction, PublicAccess, SmokingAllowed, Url",4,425427,0.0009402318141537797
+"address, hasMap, image, name, priceRange, url",4,425427,0.0009402318141537797
+"address, description, image, logo, name, sameAs",4,425427,0.0009402318141537797
+"address, description, geo, image, name, review, url",4,425427,0.0009402318141537797
+"address, description, image, logo, name, openingHours, telephone",4,425427,0.0009402318141537797
+"address, email, name, openingHoursSpecification, telephone, telephone-descriptor, workLocation",4,425427,0.0009402318141537797
+"address, description, hasMap, image, name, telephone, url",4,425427,0.0009402318141537797
+"address, description, email, isAcceptingNewPatients, medicalSpecialty, name, url",4,425427,0.0009402318141537797
+description,4,425427,0.0009402318141537797
+"address, contactPoint, description, geo, image, logo, name, openingHours, url",4,425427,0.0009402318141537797
+"address, alternateName, contactPoint, description, geo, hasMap, image, logo, name, sameAs, telephone, url",4,425427,0.0009402318141537797
+"aggregateRating, brand, currenciesAccepted, image, name, openingHours",4,425427,0.0009402318141537797
+"address, hasMap, image, name, priceRange",4,425427,0.0009402318141537797
+"address, description, image, logo, name, openingHours, telephone, url",4,425427,0.0009402318141537797
+"address, aggregateRating, description, image, logo, name, url",4,425427,0.0009402318141537797
+"address, image, location, logo, name, openingHours, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, areaServed, email, image, isAcceptingNewPatients, location, name",3,425427,0.0007051738606153347
+"address, contactPoint, currenciesAccepted, geo, hasMap, image, legalName, name, telephone, url",3,425427,0.0007051738606153347
+"address, interactionCount, member, name, sameAs, telephone",3,425427,0.0007051738606153347
+"address, currenciesAccepted, description, image, isAcceptingNewPatients, isAccessibleForFree, knowsAbout, name, paymentAccepted, url",3,425427,0.0007051738606153347
+"address, alternateName, availableService, brand, contactPoint, currenciesAccepted, description, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, knowsAbout, legalName, logo, name, openingHours, parentOrganization, paymentAccepted, publicAccess, telephone, url",3,425427,0.0007051738606153347
+"address, availableService, currenciesAccepted, logo, medicalSpecialty, name, openingHours, paymentAccepted, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, areaServed, description, geo, image, logo, memberOf, name, openingHours, priceRange, telephone, url",3,425427,0.0007051738606153347
+"address, contactPoint, description, image, knowsAbout, name, openingHours, parentOrganization, publicAccess, smokingAllowed, telephone, url",3,425427,0.0007051738606153347
+"address, contactPoint, description, geo, name, openingHours, sameAs, url, vatID",3,425427,0.0007051738606153347
+"address, geo, hasMap, memberOf, name, openingHours, telephone, url",3,425427,0.0007051738606153347
+"address, contactPoint, description, geo, name, sameAs, url, vatID",3,425427,0.0007051738606153347
+"address, image, name, openingHours, telephone",3,425427,0.0007051738606153347
+"address, description, email, faxNumber, geo, image, name, telephone, url",3,425427,0.0007051738606153347
+"address, areaServed, availableLanguage, availableService, contactPoint, contactType, description, hasMap, image, knowsAbout, name, parentOrganization, smokingAllowed, telephone, url",3,425427,0.0007051738606153347
+"address, aggregateRating, availableService, description, employee, image, map, name, openingHoursSpecification, priceRange, review, telephone, url",3,425427,0.0007051738606153347
+"address, availableService, department, description, logo, memberOf, name, telephone, url",3,425427,0.0007051738606153347
+"address, medicalSpecialty, name",3,425427,0.0007051738606153347
+"contactPoint, description, email, foundingDate, logo, name, url",3,425427,0.0007051738606153347
+"address, areaServed, description, image, name, telephone, url",3,425427,0.0007051738606153347
+"address, alternateName, logo, medicalSpecialty, name, telephone, url",3,425427,0.0007051738606153347
+"additionalType, address, image, logo, name, sameAs, telephone, url",3,425427,0.0007051738606153347
+"name, telephone, telephone-descriptor",3,425427,0.0007051738606153347
+"MedicalSpecialty, address, contactPoint, hasMap, location, name, paymentAccepted, telephone, url",3,425427,0.0007051738606153347
+"address, fax, image, location, name, openingHours, telephone",3,425427,0.0007051738606153347
+"address, email, geo, logo, name, telephone, url",3,425427,0.0007051738606153347
+"aggregateRating, image, name, review, url",3,425427,0.0007051738606153347
+"mainEntityOfPage, name, url",3,425427,0.0007051738606153347
+"address, currenciesAccepted, description, geo, hasMap, image, medicalSpecialty, name, openingHours, paymentAccepted, priceRange, publicAccess, telephone, url",3,425427,0.0007051738606153347
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, sameAs, slogan, telephone, url",3,425427,0.0007051738606153347
+"address, description, geo, image, logo, name, openingHoursSpecification, priceRange, telephone, url",3,425427,0.0007051738606153347
+"AvailableService, address, currenciesAccepted, description, geo, hasMap, image, logo, medicalSpecialty, member, name, openingHours, paymentAccepted, priceRange, publicAccess, telephone, url",3,425427,0.0007051738606153347
+"aggregateRating, hasOfferCatalog, image, medicalSpecialty, name",3,425427,0.0007051738606153347
+"address, image, priceRange",3,425427,0.0007051738606153347
+"address, aggregateRating, description, geo, hasMap, image, logo, name, potentialAction, telephone, url",3,425427,0.0007051738606153347
+"address, aggregateRating, description, geo, image, logo, name, openingHoursSpecification, priceRange, telephone, url",3,425427,0.0007051738606153347
+"name, openingHours, sameAs, url",3,425427,0.0007051738606153347
+"address, description, faxNumber, geo, image, name, openingHours, priceRange, telephone, url",3,425427,0.0007051738606153347
+"AggregateRating, address, description, identifier, naics, name, telephone, url",3,425427,0.0007051738606153347
+"department, name, url",3,425427,0.0007051738606153347
+"additionalType, address, geo, name, openingHours, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, availableService, contactPoint, description, hasMap, image, isAccessibleForFree, knowsAbout, name, parentOrganization, publicAccess, smokingAllowed, telephone, url",3,425427,0.0007051738606153347
+"Address, AreaServed, AvailableService, FaxNumber, Geo, HasMap, Image, IsAcceptingNewPatients, IsAccessibleForFree, KnowsAbout, Logo, Name, OpeningHours, ParentOrganization, PotentialAction, PublicAccess, SmokingAllowed, Telephone, Url",3,425427,0.0007051738606153347
+"fax, image, name, telephone, url",3,425427,0.0007051738606153347
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, sameAs, url",3,425427,0.0007051738606153347
+"address, description, logo, medicalSpecialty, name, openingHours, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, contactPoint, description, image, logo, name, openingHoursSpecification, url",3,425427,0.0007051738606153347
+"address, aggregateRating, geo, name, telephone",3,425427,0.0007051738606153347
+"address, description, geo, image, mainEntityOfPage, name, priceRange, telephone",3,425427,0.0007051738606153347
+"address, areaServed, geo, hasMap, image, logo, memberOf, name, priceRange, telephone, url",3,425427,0.0007051738606153347
+"address, description, geo, hasMap, image, medicalSpecialty, name, telephone, url",3,425427,0.0007051738606153347
+"email, image, name, telephone, url",3,425427,0.0007051738606153347
+"address, availableService, contactPoint, currenciesAccepted, description, geo, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, logo, medicalSpecialty, name, openingHours, paymentAccepted, priceRange, telephone, url",3,425427,0.0007051738606153347
+"address, description, email, geo, image, logo, name, openingHours, openingHoursSpecification, priceRange, telePhone, url",3,425427,0.0007051738606153347
+"address, contactPoint, geo, hasMap, image, logo, medicalSpecialty, name, priceRange, telephone, url",3,425427,0.0007051738606153347
+"address, email, name, openingHours, openingHoursSpecification, telephone, telephone-descriptor",3,425427,0.0007051738606153347
+"address, aggregateRating, description, geo, image, name, priceRange, review, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, geo, hasOfferCatalog, image, name, priceRange, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, faxNumber, geo, hasMap, image, name, telephone, url",3,425427,0.0007051738606153347
+"image, name, openingHours, url",3,425427,0.0007051738606153347
+"address, image, logo, name, openingHoursSpecification, sameAs, url",3,425427,0.0007051738606153347
+"address, contactPoint, description, hasMap, image, isAccessibleForFree, knowsAbout, name, parentOrganization, publicAccess, smokingAllowed, telephone, url",3,425427,0.0007051738606153347
+"Physician, address, aggregateRating, amenityFeature, department, description, image, name, openingHours, review, url",3,425427,0.0007051738606153347
+"MedicalSpecialty, address, name, photo, telephone, url",3,425427,0.0007051738606153347
+"aggregateRating, areaServed, image, location, name, openingHours, photo, sameAs, telephone, url",3,425427,0.0007051738606153347
+"address, description, image, name",3,425427,0.0007051738606153347
+"address, faxNumber, name, openingHoursSpecification, telephone, url",3,425427,0.0007051738606153347
+"address, logo, name, sameAs, telephone",2,425427,0.00047011590707688984
+"address, isAcceptingNewPatients, latitude, longitude, map, name",2,425427,0.00047011590707688984
+"address, aggregateRating, description, name, openingHours, telephone, url",2,425427,0.00047011590707688984
+"MedicalSpecialty, address, email, image, name, telephone",2,425427,0.00047011590707688984
+"address, aggregateRating, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, slogan, telephone, url",2,425427,0.00047011590707688984
+"department, fax, name, telephone",2,425427,0.00047011590707688984
+"address, breadcrumb, geo, image, inLanguage, isPartOf, name, openingHoursSpecification, sameAs, telephone, url",2,425427,0.00047011590707688984
+"address, amenityFeature, availableService, contactPoint, description, geo, hasMap, healthPlanNetworkId, keywords, medicalSpecialty, name, photo, url",2,425427,0.00047011590707688984
+"Description, Founder, Logo, address, contactPoint, geo, image, name, openingHoursSpecification, sameAs, telephone, url",2,425427,0.00047011590707688984
+"MedicalSpecialty, description, image, mainEntityOfPage, name",2,425427,0.00047011590707688984
+"address, aggregateRating, description, email, faxNumber, geo, image, logo, name, openingHours, review, telephone, url",2,425427,0.00047011590707688984
+"address, areaServed, geo, hasMap, image, logo, medicalSpecialty, memberOf, name, openingHours, priceRange, url",2,425427,0.00047011590707688984
+"address, description, email, geo, hasOfferCatalog, keywords, name, openingHoursSpecification, sameAs, telephone, url",2,425427,0.00047011590707688984
+"Address, Name",2,425427,0.00047011590707688984
+"address, description, email, image, isicV4, logo, makesOffer, name, openingHoursSpecification, sameas, telephone, url",2,425427,0.00047011590707688984
+"address, department, image, name, sameAs, url",2,425427,0.00047011590707688984
+"address, aggregateRating, geo, logo, name, telephone, url",2,425427,0.00047011590707688984
+"address, aggregateRating, image, isAcceptingNewPatients, isAccessibleForFree, medicalSpecialty, name, openingHoursSpecification, parentOrganization, telephone, url",2,425427,0.00047011590707688984
+"address, department, image, name, url",2,425427,0.00047011590707688984
+"address, department, founder, image, logo, medicalSpecialty, name, openingHoursSpecification, telephone, url",2,425427,0.00047011590707688984
+"address, geo, name, openingHoursSpecification, telephone, url",2,425427,0.00047011590707688984
+"availableService, image, member, name",2,425427,0.00047011590707688984
+"description, image, logo, name, url",2,425427,0.00047011590707688984
+"geo, image, name, openingHoursSpecification, priceRange, telephone, url",2,425427,0.00047011590707688984
+"address, department, founder, foundingDate, image, logo, name, telephone, url",2,425427,0.00047011590707688984
+"address, image, location, name, priceRange, telephone",2,425427,0.00047011590707688984
+"address, contactPoint, description, geo, image, name, telephone, url",2,425427,0.00047011590707688984
+"additionalProperty, address, description, identifier, image, name, url",2,425427,0.00047011590707688984
+"address, availableService, email, logo, name, photo, sameAs, slogan, telephone",2,425427,0.00047011590707688984
+"address, description, email, image, isAcceptingNewPatients, medicalSpecialty, name, telephone, url",2,425427,0.00047011590707688984
+"address, geo, hasMap, memberOf, name, openingHours, url",2,425427,0.00047011590707688984
+"address, description, isAcceptingNewPatients, name, telephone, url",2,425427,0.00047011590707688984
+"address, availableService, image, medicalSpecialty, name",2,425427,0.00047011590707688984
+"address, geo, image, logo, name, sameAs, telePhone, url",2,425427,0.00047011590707688984
+"geo, hasMap, image, name, priceRange, url",2,425427,0.00047011590707688984
+"address, department, medicalSpecialty, name",2,425427,0.00047011590707688984
+"address, availableService, contactPoint, description, image, knowsAbout, name, openingHours, parentOrganization, publicAccess, smokingAllowed, telephone, url",2,425427,0.00047011590707688984
+"additionalType, address, name, telephone",2,425427,0.00047011590707688984
+"additionalType, address, alternateName, brand, contactPoint, description, geo, hasMap, image, logo, medicalSpecialty, name, openingHoursSpecification, parentOrganization, priceRange, sameAs, subOrganization, telephone, url",2,425427,0.00047011590707688984
+"address, interactionCount, interactionStatistic, member, name, telephone",2,425427,0.00047011590707688984
+"address, image, location, logo, name, openingHours, sameAs, url",2,425427,0.00047011590707688984
+"address, description, geo, image, logo, name, telephone, url",2,425427,0.00047011590707688984
+"MedicalSpecialty, address, aggregateRating, areaServed, currenciesAccepted, description, email, isAcceptingNewPatients, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, pricerange, telePhone, url",2,425427,0.00047011590707688984
+"address, description, image, logo, name, openingHours, url",2,425427,0.00047011590707688984
+"address, description, email, geo, image, name, telephone, url",2,425427,0.00047011590707688984
+"address, currenciesAccepted, description, geo, mainEntityOfPage, name, paymentAccepted, sameAs, telephone, url",2,425427,0.00047011590707688984
+"address, email, image, location, logo, name, sameAs, telephone, url",2,425427,0.00047011590707688984
+"address, alternateName, interactionCount, member, name, sameAs, telephone",2,425427,0.00047011590707688984
+"address, aggregateRating, geo, name, review, telephone, url",2,425427,0.00047011590707688984
+"address, geo, hasMap, image, name, url",2,425427,0.00047011590707688984
+"address, breadcrumb, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, name, openingHoursSpecification, potentialAction, sameAs, telephone, url",2,425427,0.00047011590707688984
+"description, name, sameAs",2,425427,0.00047011590707688984
+"address, email, name, telephone, url",2,425427,0.00047011590707688984
+"address, aggregateRating, geo, name, openingHours, review, telephone, url",2,425427,0.00047011590707688984
+"address, contactPoint, description, hasMap, name, openingHours, url",2,425427,0.00047011590707688984
+"address, hasMap, image, name, openingHours, telephone",2,425427,0.00047011590707688984
+"address, image, location, logo, name, openingHours, telephone, url",2,425427,0.00047011590707688984
+"address, aggregateRating, contactPoint, description, logo, name, review, sameAs, url",2,425427,0.00047011590707688984
+"dateCreated, dateModified, description, image, latitude, longitude, name, url",2,425427,0.00047011590707688984
+"MedicalSpecialty, address, aggregateRating, alternateName, areaServed, currenciesAccepted, description, email, geo, hasMap, image, name, openingHoursSpecification, paymentAccepted, priceRange, sameAs, telephone, url",2,425427,0.00047011590707688984
+"Description, address, alternateName, geo, hasMap, image, isAcceptingNewPatients, logo, medicalSpecialty, name, openingHoursSpecification, sameAs, telephone, url",2,425427,0.00047011590707688984
+"address, currenciesAccepted, description, geo, hasMap, image, logo, medicalSpecialty, name, openingHours, paymentAccepted, priceRange, publicAccess, telephone, url",2,425427,0.00047011590707688984
+"address, description, geo, image, logo, name, priceRange, telephone, url",2,425427,0.00047011590707688984
+"address, availableService, currenciesAccepted, description, geo, hasMap, image, logo, medicalSpecialty, name, openingHours, paymentAccepted, photo, priceRange, url",2,425427,0.00047011590707688984
+"image, logo, name, sameAs, url",2,425427,0.00047011590707688984
+"MedicalSpecialty, address, contactPoint, description, hasMap, location, name, paymentAccepted, telephone, url",2,425427,0.00047011590707688984
+"address, description, geo, name, openingHours, telephone, url",2,425427,0.00047011590707688984
+"contactPoint, location, name, url",2,425427,0.00047011590707688984
+"address, description, geo, map, name, url",2,425427,0.00047011590707688984
+"address, image, name, openingHoursSpecification, telephone",2,425427,0.00047011590707688984
+"ContactPoint, address, brand, description, image, name, openingHours, priceRange, sameAs, slogan, telephone",2,425427,0.00047011590707688984
+"address, department, image, name, openingHoursSpecification, sameAs, telephone, url",2,425427,0.00047011590707688984
+"address, name, sameAs, telephone",2,425427,0.00047011590707688984
+"address, image, legalName, name, priceRange, url",2,425427,0.00047011590707688984
+"address, contactPoint, image, legalName, logo, name, openingHours, parentOrganization, potentialAction, sameAs, telephone, url",2,425427,0.00047011590707688984
+"address, aggregateRating, event, isAcceptingNewPatients, isAccessibleForFree, medicalSpecialty, name, openingHoursSpecification, parentOrganization, telephone, url",2,425427,0.00047011590707688984
+"address, availableService, currenciesAccepted, description, geo, hasMap, image, name, openingHours, photo, priceRange, telephone, url",2,425427,0.00047011590707688984
+"Address, AreaServed, AvailableService, Geo, Image, IsAcceptingNewPatients, IsAccessibleForFree, KnowsAbout, Logo, Name, OpeningHours, ParentOrganization, PotentialAction, PublicAccess, SmokingAllowed, Telephone, Url",2,425427,0.00047011590707688984
+"address, contactPoint, description, faxNumber, image, logo, name, url",2,425427,0.00047011590707688984
+"address, areaServed, contactPoint, description, foundingDate, legalName, logo, name, url",2,425427,0.00047011590707688984
+"address, description, email, image, logo, name, openingHours, priceRange, telephone, url",2,425427,0.00047011590707688984
+"address, contactPoint, description, foundingDate, geo, hasMap, image, memberOf, naics, name, sameAs, url",2,425427,0.00047011590707688984
+"address, availableService, description, employee, faxNumber, image, location, map, name, priceRange, telephone, url",2,425427,0.00047011590707688984
+"address, aggregateRating, email, faxNumber, geo, name, review, telephone, url",2,425427,0.00047011590707688984
+"address, aggregateRating, brand, contactPoint, image, name, potentialAction, telephone, url",2,425427,0.00047011590707688984
+"address, description, faxNumber, geo, hasMap, image, medicalSpecialty, name, openingHours, telephone, url",2,425427,0.00047011590707688984
+"address, email, telephone, telephone-descriptor, workLocation",2,425427,0.00047011590707688984
+"address, description, geo, image, name, review, telephone, url",2,425427,0.00047011590707688984
+"aggregateRating, hasOfferCatalog, image, name",2,425427,0.00047011590707688984
+"address, contactPoint, description, image, logo, name, openingHoursSpecification, telephone, url",2,425427,0.00047011590707688984
+"award, image, name, url",2,425427,0.00047011590707688984
+"address, aggregateRating, description, geo, hasMap, image, logo, medicalSpecialty, name, openingHours, priceRange, review, sameAs, telephone, url",2,425427,0.00047011590707688984
+"address, availableService, description, employee, image, map, name, openingHoursSpecification, priceRange, url",2,425427,0.00047011590707688984
+"description, name, sameAs, url",2,425427,0.00047011590707688984
+"address, areaServed, geo, hasMap, image, logo, medicalSpecialty, memberOf, name, priceRange, url",2,425427,0.00047011590707688984
+"address, description, name, telephone, url",2,425427,0.00047011590707688984
+"address, description, interactionCount, member, name, telephone",1,425427,0.00023505795353844492
+"description, image, legalName, logo, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"ContactPoint, additionalProperty, additionalType, address, areaServed, currenciesAccepted, description, email, geo, hasMap, image, logo, name, openingHours, paymentAccepted, priceRange, sameAs, serviceArea, telephone, url",1,425427,0.00023505795353844492
+"address, contactPoint, description, hasMap, knowsAbout, name, parentOrganization, smokingAllowed, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, image, name, review, telephone",1,425427,0.00023505795353844492
+"familyName, image, name, url",1,425427,0.00023505795353844492
+"address, aggregateRating, brand, image, name, potentialAction, url",1,425427,0.00023505795353844492
+"address, aggregateRating, faxNumber, geo, interactionCount, name, review, telephone",1,425427,0.00023505795353844492
+"familyName, image, jobTitle, name, url",1,425427,0.00023505795353844492
+"address, geo, image, name, openingHoursSpecification, priceRange",1,425427,0.00023505795353844492
+"address, description, image, logo, name, telephone",1,425427,0.00023505795353844492
+"address, email, name",1,425427,0.00023505795353844492
+"address, image, location, logo, name, openingHours, url",1,425427,0.00023505795353844492
+"address, location, name",1,425427,0.00023505795353844492
+"Address, AreaServed, AvailableService, Geo, HasMap, Image, IsAcceptingNew\u75C5\u4EBA, IsAccessibleForFree, KnowsAbout, Logo, Name, OpeningHours, ParentOrganization, PotentialAction, PublicAccess, SmokingAllowed, Telephone, Url",1,425427,0.00023505795353844492
+"address, description, image, name, priceRange, telephone",1,425427,0.00023505795353844492
+"address, aggregateRating, name, telephone",1,425427,0.00023505795353844492
+"address, alternateName, areaServed, email, faxNumber, geo, image, logo, name, sameAs, taxID, telephone, url",1,425427,0.00023505795353844492
+"address, availableService, branchOf, employee, medicalSpecialty, name",1,425427,0.00023505795353844492
+"address, areaServed, currenciesAccepted, email, geo, hasMap, image, isAcceptingNewPatients, name, openingHours, paymentAccepted, telephone, url",1,425427,0.00023505795353844492
+"address, description, image, logo, name, sameAs, subjectOf, url",1,425427,0.00023505795353844492
+"HasMap, address, description, email, geo, image, logo, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, department, name, telephone, url",1,425427,0.00023505795353844492
+"Medicalspecialty, Paymentaccepted, address, alternateName, award, brand, contactPoint, currenciesAccepted, email, founder, foundingDate, image, isAcceptingNewPatients, legalName, logo, name, pricerange, sameAs, slogan, taxID, url",1,425427,0.00023505795353844492
+"about, address, breadcrumb, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, keywords, latitude, legalName, logo, longitude, map, name, openingHoursSpecification, potentialAction, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, email, geo, image, logo, name, openingHours, telePhone, url",1,425427,0.00023505795353844492
+"address, areaServed, email, geo, image, logo, name, openingHoursSpecification, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, email, name, openingHours, telephone, telephone-descriptor",1,425427,0.00023505795353844492
+"address, aggregateRating, brand, contactPoint, image, openingHours, potentialAction, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, geo, interactionCount, name, openingHours, review, telephone",1,425427,0.00023505795353844492
+"additionalType, address, description, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, description, geo, image, name, openingHoursSpecification, sameAs, telephone, url",1,425427,0.00023505795353844492
+"ContactPoint, address, founder, image, name, openingHours, potentialAction, priceRange, sameAs, slogan, telephone",1,425427,0.00023505795353844492
+"address, description, keywords, name, potentialAction, telephone",1,425427,0.00023505795353844492
+"description, name",1,425427,0.00023505795353844492
+"address, aggregateRating, description, email, image, isAcceptingNewPatients, medicalSpecialty, name, review, telephone, url",1,425427,0.00023505795353844492
+"address, geo, hasMap, name, priceRange, sameAs",1,425427,0.00023505795353844492
+"address, availableService, contactPoint, description, hasMap, image, isAccessibleForFree, knows\u5173\u4E8E, name, parentOrganization, publicAccess, smokingAllowed, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, email, isAcceptingNewPatients, medicalSpecialty, name, review, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, image, isAcceptingNewPatients, logo, medicalSpecialty, name, review, telephone, url",1,425427,0.00023505795353844492
+"address, description, email, isAcceptingNewPatients, name, telephone, url",1,425427,0.00023505795353844492
+"address, alternateName, email, geo, image, logo, name, openingHoursSpecification, url",1,425427,0.00023505795353844492
+"address, description, image, isAcceptingNewPatients, medicalSpecialty, name, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, faxNumber, geo, name, review, telephone",1,425427,0.00023505795353844492
+"aggregateRating, name, review",1,425427,0.00023505795353844492
+"MedicalSpecialty, address, member, photo, reviews",1,425427,0.00023505795353844492
+"address, geo, image, itemListElement, name, url",1,425427,0.00023505795353844492
+"address, hasMap, image, name, url",1,425427,0.00023505795353844492
+"address, aggregateRating, geo, image, name",1,425427,0.00023505795353844492
+"address, aggregateRating, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, name, openingHours, photo, potentialAction, priceRange, slogan, telephone, url",1,425427,0.00023505795353844492
+"address, email, geo, hasMap, image, logo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"aggregateRating, description, review",1,425427,0.00023505795353844492
+"address, logo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, contactPoint, image, name, potentialAction, telephone, url",1,425427,0.00023505795353844492
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, geo, hasMap, inLanguage, isPartOf, legalName, name, openingHours, potentialAction, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, description, email, image, legalName, location, logo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, email, faxNumber, image, logo, name, openingHoursSpecification, telephone, url, vatID",1,425427,0.00023505795353844492
+"address, email, image, location, logo, name, openingHours, sameAs, url",1,425427,0.00023505795353844492
+"address, description, image, logo, name",1,425427,0.00023505795353844492
+"address, description, geo, name, openingHours, url",1,425427,0.00023505795353844492
+"address, aggregateRating, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, sameAs, slogan, telephone, url",1,425427,0.00023505795353844492
+"address, faxNumber, geo, name, telephone",1,425427,0.00023505795353844492
+"address, amenityFeature, branchCode, description, foundingDate, image, logo, makesOffer, openingHours, photo, telephone, url",1,425427,0.00023505795353844492
+"address, medicalSpecialty, name, photo, url",1,425427,0.00023505795353844492
+"address, logo, name, sameAs, subOrganization, url",1,425427,0.00023505795353844492
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, geo, hasMap, image, inLanguage, isPartOf, legalName, name, openingHours, photo, potentialAction, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"description, url",1,425427,0.00023505795353844492
+"address, geo, image, logo, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, geo, name, review, telephone",1,425427,0.00023505795353844492
+"areaServed, image, name, reviews",1,425427,0.00023505795353844492
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, name, openingHours, photo, potentialAction, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, hasMap, image, logo, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, slogan, telephone, url",1,425427,0.00023505795353844492
+"address, description, email, image, legalName, location, logo, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"aggregateRating, image, name, telephone",1,425427,0.00023505795353844492
+"Name, aggregateRating, description, image, legalName, telephone",1,425427,0.00023505795353844492
+"address, availableService, legalName, logo, member, openingHours",1,425427,0.00023505795353844492
+"address, aggregateRating, description, geo, hasMap, image, legalName, mainEntity, name, review, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, name, openingHours, url",1,425427,0.00023505795353844492
+"address, alternateName, availableService, currenciesAccepted, department, description, faxNumber, geo, hasMap, image, legalName, medicalSpecialty, name, openingHours, paymentAccepted, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, email, faxNumber, geo, image, name, review, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, sameAs, url",1,425427,0.00023505795353844492
+"address, hasMap, image, location, medicalSpecialty, name, slogan, telephone, url",1,425427,0.00023505795353844492
+"MedicalSpecialty, address, alternatename, availableService, award, description, email, geo, hasMap, image, isAcceptingNewPatients, logo, name, openingHours, parentorganization, priceRange, sameAs, url",1,425427,0.00023505795353844492
+"address, contactPoint, description, knowsAbout, name, smokingAllowed, telephone, url",1,425427,0.00023505795353844492
+"address, location, name, url",1,425427,0.00023505795353844492
+"address, availableService, email, geo, image, logo, medicalSpecialty, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, name, openingHours, photo, potentialAction, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, sameAs, slogan, telephone, url",1,425427,0.00023505795353844492
+"address, hasMap, image, name",1,425427,0.00023505795353844492
+"address, breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, hasMap, image, inLanguage, isPartOf, legalName, logo, name, openingHours, photo, potentialAction, priceRange, sameAs, slogan, url",1,425427,0.00023505795353844492
+"alternateName, contactPoint, location, name, url",1,425427,0.00023505795353844492
+"breadcrumb, contactPoint, dateModified, datePublished, description, email, geo, image, inLanguage, isPartOf, legalName, name, openingHours, photo, potentialAction, priceRange, telephone, url",1,425427,0.00023505795353844492
+"about, address, breadcrumb, dateModified, datePublished, description, image, inLanguage, isPartOf, name, openingHoursSpecification, potentialAction, priceRange, review, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, department, description, latitude, location, longitude, name, telephone, url",1,425427,0.00023505795353844492
+"address, description, image, location, logo, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, availableService, currenciesAccepted, description, geo, image, logo, member, name, openingHours, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, contactPoint, description, name, openingHoursSpecification, potentialAction, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, inLanguage, isPartOf, name, openingHoursSpecification, publisher, telephone, url",1,425427,0.00023505795353844492
+"description, eventStatus, identifier, image, location, name, url",1,425427,0.00023505795353844492
+"address, aggregateRating, geo, image, name, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, availableService, description, employee, image, map, name, openingHoursSpecification, paymentAccepted, priceRange, review, telephone, url",1,425427,0.00023505795353844492
+"MedicalSpecialty, additionalType, address, description, geo, image, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, contactPoint, description, geo, name, sameAs, url",1,425427,0.00023505795353844492
+"address, contactPoint, description, geo, name, openingHours, sameAs, url",1,425427,0.00023505795353844492
+"address, logo, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, geo, hasMap, image, logo, name, openingHours, potentialAction, telephone, url",1,425427,0.00023505795353844492
+"address, email, faxNumber, geo, image, name, openingHours, openingHoursSpecification, priceRange, telePhone, url",1,425427,0.00023505795353844492
+"additionalProperty, address, description, identifier, name, url",1,425427,0.00023505795353844492
+"address, image, medicalSpecialty, name, openingHoursSpecification, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, award, email, image, logo, name, openingHours, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, contactPoint, currenciesAccepted, geo, hasMap, image, legalName, makesOffer, name, taxID, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, contactPoint, currenciesAccepted, geo, hasMap, image, legalName, name, openingHours, review, taxID, telephone, url, vatID",1,425427,0.00023505795353844492
+"address, contactPoint, currenciesAccepted, description, faxNumber, geo, hasMap, image, legalName, logo, name, telephone, url, vatID",1,425427,0.00023505795353844492
+"address, contactPoint, currenciesAccepted, faxNumber, geo, hasMap, image, legalName, name, openingHours, taxID, telephone, url, vatID",1,425427,0.00023505795353844492
+"ContactPoint, additionalProperty, additionalType, address, areaServed, currenciesAccepted, description, email, geo, hasMap, image, logo, name, openingHours, paymentAccepted, priceRange, serviceArea, telephone, url",1,425427,0.00023505795353844492
+"\u6807\u5FD7, address, areaServed, geo, hasMap, image, memberOf, name, openingHours, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, email, image, location, logo, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, containedInPlace, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, founders, foundingDate, image, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, email, image, location, logo, name, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, email, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, logo, name, openingHoursSpecification, priceRange, url",1,425427,0.00023505795353844492
+"alternateName, areaServed, availableService, description, email, faxNumber, geo, hasMap, image, location, logo, name, openingHours, photo, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, geo, image, name, openingHoursSpecification, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, geo, logo, name, openingHours, openingHoursSpecification, paymentAccepted, sameAs, telePhone, url",1,425427,0.00023505795353844492
+"logo, name, telephone",1,425427,0.00023505795353844492
+"address, email, geo, name, openingHours, openingHoursSpecification, telePhone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, email, image, name, openingHours, paymentAccepted, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, availableService, currenciesAccepted, description, geo, image, logo, member, name, openingHours, priceRange, telephone, url",1,425427,0.00023505795353844492
+"department, location",1,425427,0.00023505795353844492
+"address, aggregateRating, description, geo, image, logo, name, priceRange, url",1,425427,0.00023505795353844492
+"description, hasMap, image, logo, name, url",1,425427,0.00023505795353844492
+"address, alternateName, description, geo, image, medicalSpecialty, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, description, image, medicalSpecialty, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, medicalSpecialty, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, image, logo, name, openingHoursSpecification, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, amenityFeature, department, description, image, name, openingHours, url",1,425427,0.00023505795353844492
+"address, areaServed, description, employee, hasMap, image, isAcceptingNewPatients, location, logo, name, openingHours, parentOrganization, priceRange, publicAccess, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, contactPoint, description, disambiguatingDescription, geo, hasMap, image, isAcceptingNewPatients, logo, name, openingHours, openingHoursSpecification, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, faxNumber, geo, keywords, logo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, availableService, currenciesAccepted, description, geo, hasMap, image, name, openingHours, paymentAccepted, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, availableService, contactPoint, description, email, isAcceptingNewPatients, logo, name, url",1,425427,0.00023505795353844492
+"address, geo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, description, image, location, name, telephone",1,425427,0.00023505795353844492
+"additionalProperty, address, keywords, logo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, geo, logo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, faxNumber, geo, keywords, logo, name, telephone, url",1,425427,0.00023505795353844492
+"address, faxNumber, geo, name",1,425427,0.00023505795353844492
+"MedicalSpecialty, address, aggregateRating, areaServed, currenciesAccepted, description, email, geo, hasMap, image, name, openingHoursSpecification, paymentAccepted, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, alternateName, areaServed, currenciesAccepted, description, foundingDate, geo, hasMap, isAcceptingNewPatients, knowsAbout, knowsLanguage, legalName, medicalSpecialty, name, priceRange, publicAccess, smokingAllowed, telephone, url",1,425427,0.00023505795353844492
+"address, contactPoint, description, geo, name, openingHours, url",1,425427,0.00023505795353844492
+"address, areaServed, containedInPlace, geo, image, logo, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, description, founder, foundingDate, isAccessibleForFree, logo, name, openingHours, publicAccess, publishingPrinciples, sameAs, url",1,425427,0.00023505795353844492
+"address, email, faxNumber, image, isAcceptingNewPatients, logo, name, openingHours, publicAccess, taxID, telephone, url, vatID",1,425427,0.00023505795353844492
+"address, email, geo, image, logo, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, isAcceptingNewPatients, isAccessibleForFree, medicalSpecialty, name, openingHoursSpecification, parentOrganization, subjectOf, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, email, hasMap, image, logo, name, openingHours, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, availableService, description, geo, image, medicalSpecialty, name, priceRange, review, url",1,425427,0.00023505795353844492
+"address, email, location, name, openingHours, url",1,425427,0.00023505795353844492
+"address, description, image, name, publicAccess, telephone",1,425427,0.00023505795353844492
+"address, description, geo, hasMap, name, openingHours, sameAs, telephone",1,425427,0.00023505795353844492
+"address, areaServed, description, geo, image, location, logo, memberOf, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, alternateName, description, email, image, isAcceptingNewPatients, logo, medicalSpecialty, name, telephone, url",1,425427,0.00023505795353844492
+"address, description, faxNumber, geo, hasMap, image, logo, name, telephone, url",1,425427,0.00023505795353844492
+"address, department, image, logo, name, openingHours, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, contactPoint, name, url",1,425427,0.00023505795353844492
+"address, contactPoint, identifier, location, logo, name, telephone",1,425427,0.00023505795353844492
+"address, alternateName, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, department, geo, image, name, openingHoursSpecification, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, currenciesAccepted, description, geo, hasMap, image, member, name, openingHours, paymentAccepted, priceRange, review, telephone, url",1,425427,0.00023505795353844492
+"address, alternateName, availableService, containedInPlace, mainEntityOfPage, medicalSpecialty, name, sameAs",1,425427,0.00023505795353844492
+"contactPoint, description, logo, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, email, image, location, logo, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"location, logo, name",1,425427,0.00023505795353844492
+"address, breadcrumb, geo, image, inLanguage, isPartOf, name, openingHoursSpecification, primaryImageOfPage, sameAs, telephone, thumbnailUrl, url",1,425427,0.00023505795353844492
+"address, alternateName, contactPoint, description, image, logo, name, url",1,425427,0.00023505795353844492
+"address, contactPoint, description, geo, image, logo, name, openingHours, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, department, name, url",1,425427,0.00023505795353844492
+"address, areaServed, containedInPlace, geo, image, logo, name, priceRange, sameAs, url",1,425427,0.00023505795353844492
+"address, currenciesAccepted, geo, hasMap, image, openingHours, priceRange, telephone",1,425427,0.00023505795353844492
+"address, contactPoint, image, name, sameAs, telephone",1,425427,0.00023505795353844492
+"address, aggregateRating, alternateName, description, email, founder, foundingDate, geo, hasMap, image, logo, medicalSpecialty, name, openingHours, photo, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, email, location, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, availableService, department, logo, memberOf, name, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, description, isAcceptingNewPatients, location, name, publicAccess",1,425427,0.00023505795353844492
+"areaServed, description, image, logo, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, email, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url, vatID",1,425427,0.00023505795353844492
+"address, brand, contactPoint, description, image, logo, name, openingHoursSpecification, telephone, url",1,425427,0.00023505795353844492
+"alternateName, image, logo, name, openingHours, sameAs, url",1,425427,0.00023505795353844492
+"address, geo, image, name, openingHoursSpecification, priceRange, review, telephone, url",1,425427,0.00023505795353844492
+"aggregateRating, contactPoint, description, name, openingHoursSpecification, telephone",1,425427,0.00023505795353844492
+"address, description, email, image, location, logo, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, currenciesAccepted, geo, image, logo, name, openingHoursSpecification, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, email, geo, image, logo, name, sameAs, telePhone, url",1,425427,0.00023505795353844492
+"additionalProperty, address, description, identifier, name, telephone, url",1,425427,0.00023505795353844492
+"address, alternateName, email, hasMap, legalName, logo, name, sameAs, url",1,425427,0.00023505795353844492
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, openingHoursSpecification, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, alternateName, contactPoint, description, logo, name, sameAs, url",1,425427,0.00023505795353844492
+"address, aggregateRating, areaServed, containedInPlace, geo, image, logo, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"MedicalSpecialty, address, aggregateRating, alternateName, award, description, geo, hasMap, image, keywords, logo, name, openingHours, priceRange, slogan, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, description, geo, image, name, review, url",1,425427,0.00023505795353844492
+"additionalType, address, alternateName, brand, contactPoint, description, geo, hasMap, image, logo, medicalSpecialty, name, openingHoursSpecification, parentOrganization, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, geo, image, name, priceRange, telephone",1,425427,0.00023505795353844492
+"address, image, logo, mainEntityOfPage, name, openingHoursSpecification, sameAs, url",1,425427,0.00023505795353844492
+"image, logo, name, openingHours, priceRange, url",1,425427,0.00023505795353844492
+"address, department, geo, image, name, openingHoursSpecification, potentialAction, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, email, geo, image, logo, name, openingHoursSpecification, paymentAccepted, priceRange, telephone, url",1,425427,0.00023505795353844492
+"description, email, image, logo, name, openingHours, telephone, url",1,425427,0.00023505795353844492
+"address, geo, image, name, priceRange",1,425427,0.00023505795353844492
+"address, breadcrumb, dateModified, datePublished, description, geo, image, inLanguage, isPartOf, name, openingHoursSpecification, potentialAction, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, name, openingHours, paymentAccepted, telephone",1,425427,0.00023505795353844492
+"description, image, logo, name, telephone",1,425427,0.00023505795353844492
+"email, image, logo, name, openingHours, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, areaServed, currenciesAccepted, department, description, email, geo, hasMap, image, logo, name, openingHoursSpecification, paymentAccepted, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"image, name, priceRange, url",1,425427,0.00023505795353844492
+"address, image, logo, name, openingHoursSpecification, priceRange, publisher, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, geo, image, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"email, image, location, logo, name, openingHours, sameAs, url",1,425427,0.00023505795353844492
+"address, areaServed, description, isAcceptingNewPatients, location, logo, name, publicAccess",1,425427,0.00023505795353844492
+"address, award, description, email, image, logo, name, telephone, url",1,425427,0.00023505795353844492
+"currenciesAccepted, description, image, isAcceptingNewPatients, isAccessibleForFree, knowsAbout, name, paymentAccepted, url",1,425427,0.00023505795353844492
+"address, alternateName, brand, contactPoint, currenciesAccepted, description, hasMap, image, isAcceptingNewPatients, isAccessibleForFree, knowsAbout, legalName, logo, name, openingHours, parentOrganization, paymentAccepted, publicAccess, telephone, url",1,425427,0.00023505795353844492
+"additionalType, address, description, faxNumber, image, name, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, hasMap, image, logo, name, openingHours, potentialAction, telephone, url",1,425427,0.00023505795353844492
+"URL, address, faxNumber, founder, image, logo, name, openinghours, telephone",1,425427,0.00023505795353844492
+"address, description, image, name, review, sameAs, telephone, url",1,425427,0.00023505795353844492
+"MedicalSpecialty, logo, name, url",1,425427,0.00023505795353844492
+"address, faxNumber, name, sameAs, telephone",1,425427,0.00023505795353844492
+"address, areaServed, availableService, description, email, founder, geo, hasOfferCatalog, image, isAcceptingNewPatients, logo, medicalSpecialty, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, alternateName, availableService, description, email, image, isAcceptingNewPatients, logo, medicalSpecialty, name, telephone, url",1,425427,0.00023505795353844492
+"additionalProperty, address, description, name, priceRange, url",1,425427,0.00023505795353844492
+"address, aggregateRating, alternateName, availableService, award, description, founders, geo, hasMap, image, keywords, logo, name, openingHours, priceRange, sameAs, slogan, telephone, url",1,425427,0.00023505795353844492
+"description, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, description, email, image, medicalSpecialty, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, image, location, name, telephone, url",1,425427,0.00023505795353844492
+"address, name, paymentAccepted, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, contactPoint, description, email, geo, logo, name, openingHours, priceRange, telephone, url",1,425427,0.00023505795353844492
+"0, 1, 2, 3, 4, 5, address, description, email, image, logo, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, email, image, name, openingHours, openingHoursSpecification, paymentAccepted, priceRange, telePhone, url",1,425427,0.00023505795353844492
+"MedicalSpecialty, address, aggregateRating, award, description, geo, hasMap, image, keywords, name, openingHours, priceRange, sameAs, slogan, telephone",1,425427,0.00023505795353844492
+"address, email, name, openingHours, openingHoursSpecification, priceRange, telePhone",1,425427,0.00023505795353844492
+"address, priceRange",1,425427,0.00023505795353844492
+"address, contactPoint, geo, hasMap, image, logo, medicalSpecialty, name, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, contactPoint, description, employee, logo, medicalSpecialty, name, openingHours, review, sameAs, url",1,425427,0.00023505795353844492
+"address, availableService, currenciesAccepted, description, geo, image, logo, member, name, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, image, location, name, telephone, url",1,425427,0.00023505795353844492
+"address, brand, description, keywords, logo, name, sameAs, url",1,425427,0.00023505795353844492
+"address, description, name, telePhone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, availableService, description, geo, image, makesOffer, medicalSpecialty, name, priceRange, url",1,425427,0.00023505795353844492
+"address, geo, image, logo, name, openingHoursSpecification, telephone, url",1,425427,0.00023505795353844492
+"address, legalName, medicalSpecialty, name, paymentAccepted, url",1,425427,0.00023505795353844492
+"MedicalSpecialty, address, aggregateRating, areaServed, brand, contactPoint, currenciesAccepted, description, founder, foundingDate, geo, hasMap, image, logo, name, openingHours, parentOrganization, paymentAccepted, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, containedInPlace, image, logo, name, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, description, geo, image, name, openingHours, review, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, branchCode, department, image, name, priceRange, sameAs, telephone",1,425427,0.00023505795353844492
+"contactPoint, image, logo, name, url",1,425427,0.00023505795353844492
+"address, aggregateRating, contactPoint, description, geo, hasMap, logo, name, openingHours, priceRange, url",1,425427,0.00023505795353844492
+"address, description, hasMap, image, logo, name, openingHours, sameAs, telephone, url",1,425427,0.00023505795353844492
+"MedicalSpecialty, address, name, photo, telephone",1,425427,0.00023505795353844492
+"address, aggregateRating, description, foundingDate, geo, hasMap, image, logo, name, openingHoursSpecification, review, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, containedInPlace, image, logo, name, sameAs, url",1,425427,0.00023505795353844492
+"address, availableService, description, employee, faxNumber, image, map, name, openingHoursSpecification, paymentAccepted, priceRange, telephone, url",1,425427,0.00023505795353844492
+"address, aggregateRating, geo, image, name, openingHoursSpecification, priceRange, sameAs, telephone, url",1,425427,0.00023505795353844492
+"address, hasMap, image, name, telephone, url",1,425427,0.00023505795353844492
+"address, contactPoint, name, url",1,425427,0.00023505795353844492
+"address, description, foundingDate, geo, hasMap, image, logo, name, openingHoursSpecification, paymentAccepted, sameAs, telephone, url",1,425427,0.00023505795353844492
+"location, name",1,425427,0.00023505795353844492
+"address, description, keywords, name, telephone",1,425427,0.00023505795353844492

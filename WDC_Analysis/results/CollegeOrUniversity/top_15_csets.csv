@@ -1,0 +1,16 @@
+C-Set,Count,Total entities,Percentage
+name,2652907,3884675,68.29160740602495
+"name, url",261013,3884675,6.719043420620772
+"address, alternateName, description, founder, foundingDate, foundingLocation, image, logo, name, sameAs, telephone, url",222570,3884675,5.729436825474461
+"name, sameAs",77260,3884675,1.988840765314988
+"address, alternateName, description, diversityPolicy, founder, foundingDate, foundingLocation, image, logo, name, sameAs, url",74190,3884675,1.9098122751581532
+address,57090,3884675,1.4696210107666663
+,40012,3884675,1.0299960743176713
+department,27405,3884675,0.7054644210905675
+"logo, name, url",24745,3884675,0.6369902244074471
+"alternateName, logo, name, sameAs, url",19675,3884675,0.5064773758422519
+"address, telephone",16346,3884675,0.4207816612715349
+"address, geo, name, url",14977,3884675,0.3855406179410118
+"address, name",14957,3884675,0.3850257743569282
+"address, contactPoint, logo, name, sameAs, url",11940,3884675,0.3073616196979155
+"image, logo, name, url",11433,3884675,0.294310334841396
