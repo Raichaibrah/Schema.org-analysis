@@ -1,6 +1,2 @@
-pandas
-matplotlib
-upsetplot
-requests
-httpx
-google-genai
+pandas>=1.3.0
+requests>=2.26.0

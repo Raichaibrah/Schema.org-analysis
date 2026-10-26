@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  wdc-pipeline:
+    build: .
+    container_name: wdc-analysis-pipeline
+    
+    # Resources
+    mem_limit: 32g
+    cpus: 8
+    
+    # Volumes (persistent storage)
+    volumes:
+      - ./WDC_Analysis:/app/WDC_Analysis
+      - ./logs:/app/WDC_Analysis/logs
+    
+    # Environment
+    environment:
+      - PYTHONUNBUFFERED=1
+      - LOG_LEVEL=INFO
+    
+    # Command
+    command: launch_pipeline.py
+    
+    # Restart policy
+    restart: unless-stopped
+    
+    # Logging
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+    
+    # Networks
+    networks:
+      - wdc-network
+
+
+networks:
+  wdc-network:
+    driver: bridge

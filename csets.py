@@ -1,271 +1,170 @@
-import argparse
-import os
-import sqlite3
-import time
-from collections import Counter
-from config import CLASSES
-from extraction import extract_class_to_db
+"""
+Module C-SET : représentation formelle des types et leurs propriétés
+"""
+
+from dataclasses import dataclass, field
+from typing import Dict, Set, List
+import pandas as pd
+import json
 
 
-def save_csets(class_name, cset_counter, total_entities):
-    results_dir = CLASSES[class_name]["results_dir"]
-    os.makedirs(results_dir, exist_ok=True)
+@dataclass
+class ConceptSet:
+    """C-SET : Concept Set d'un type T dans un dataset D"""
 
-    rows = []
+    type_name: str                           
+    type_uri: str                            
+    properties: Set[str] = field(default_factory=set) 
+    entity_count: int = 0                    
+    property_count: int = 0                  
+    entity_property_pairs: int = 0           
+    property_density: Dict[str, float] = field(default_factory=dict)
 
-    for cset, count in cset_counter.items():
-        rows.append({
-            "C-Set": ", ".join(cset),
-            "Count": count,
-            "Total entities": total_entities,
-            "Percentage": (
-                count / total_entities * 100
-                if total_entities > 0
-                else 0
-            )
-        })
+    property_completeness: float = 0.0       
+    coverage: float = 0.0                    
+    weight: float = 0.0                      
 
-    import pandas as pd
+    source_classes: Set[str] = field(default_factory=set)
+    dataset: str = ""
 
-    result_df = pd.DataFrame(
-        rows,
-        columns=[
-            "C-Set",
-            "Count",
-            "Total entities",
-            "Percentage"
-        ]
-    )
+    def compute_metrics(self):
+        """Calcule les métriques du C-set"""
+        if self.entity_count == 0:
+            return
 
-    if not result_df.empty:
-        result_df = result_df.sort_values(
-            "Count",
-            ascending=False
+        if self.entity_property_pairs > 0:
+            self.property_completeness = self.entity_property_pairs / self.entity_count
+        else:
+            self.property_completeness = 0.0
+
+        max_properties = self.property_count if self.property_count > 0 else 1
+        self.coverage = min(1.0, self.property_completeness / max_properties)
+
+    def to_dict(self) -> dict:
+        """Exporte en dictionnaire"""
+        return {
+            "type": self.type_name,
+            "type_uri": self.type_uri,
+            "entity_count": self.entity_count,
+            "property_count": self.property_count,
+            "properties": sorted(list(self.properties)),
+            "property_completeness": round(self.property_completeness, 3),
+            "coverage": round(self.coverage, 3),
+            "weight": round(self.weight, 3),
+            "sources": sorted(list(self.source_classes))
+        }
+
+    def __str__(self):
+        return (
+            f"C({self.type_name}, {self.dataset})\n"
+            f"  Entities: {self.entity_count:,}\n"
+            f"  Properties: {self.property_count}\n"
+            f"  Completeness: {self.property_completeness:.2f}\n"
+            f"  Coverage: {self.coverage:.3f}\n"
+            f"  Weight: {self.weight:.3f}"
         )
 
-    output_path = os.path.join(results_dir, "csets.csv")
-    result_df.to_csv(output_path, index=False)
 
-    return output_path
+class ConceptSetCollection:
+    """Collection de C-sets pour un dataset"""
 
+    def __init__(self, dataset_name: str):
+        self.dataset_name = dataset_name
+        self.concepts: Dict[str, ConceptSet] = {}
 
-def save_property_occurrences(
-    class_name,
-    property_occurrences,
-    total_entities
-):
-    results_dir = CLASSES[class_name]["results_dir"]
-    os.makedirs(results_dir, exist_ok=True)
+    def add_concept(self, concept: ConceptSet):
+        """Ajoute un C-set à la collection"""
+        concept.dataset = self.dataset_name
+        self.concepts[concept.type_name] = concept
 
-    rows = []
+    def load_from_csv(self, csv_path: str, type_name: str, source_class: str = None):
+        """Charge un C-set à partir d'un CSV d'extraction"""
+        try:
+            df = pd.read_csv(csv_path, index_col="subject")
+        except FileNotFoundError:
+            print(f"⚠️  Fichier non trouvé: {csv_path}")
+            return None
 
-    for prop, occurrences in property_occurrences.items():
-        rows.append({
-            "Property": prop,
-            "Occurrences": occurrences,
-            "Entities": total_entities,
-            "Completeness": (
-                occurrences / total_entities
-                if total_entities > 0
-                else 0
-            ),
-            "Completeness (%)": (
-                occurrences / total_entities * 100
-                if total_entities > 0
-                else 0
-            )
-        })
-
-    import pandas as pd
-
-    result_df = pd.DataFrame(
-        rows,
-        columns=[
-            "Property",
-            "Occurrences",
-            "Entities",
-            "Completeness",
-            "Completeness (%)"
-        ]
-    )
-
-    if not result_df.empty:
-        result_df = result_df.sort_values(
-            "Occurrences",
-            ascending=False
+        concept = ConceptSet(
+            type_name=type_name,
+            type_uri=f"http://schema.org/{type_name}",
+            entity_count=len(df),
+            property_count=len(df.columns),
+            source_classes={source_class} if source_class else set()
         )
 
-    output_path = os.path.join(
-        results_dir,
-        "property_occurrences.csv"
-    )
+        property_cols = [col for col in df.columns if col not in ('sources', 'source_count')]
+        concept.properties = set(property_cols)
 
-    result_df.to_csv(output_path, index=False)
+        for col in property_cols:
+            non_null_count = df[col].notna().sum()
+            concept.property_density[col] = non_null_count / concept.entity_count if concept.entity_count > 0 else 0
 
-    return output_path
+        concept.entity_property_pairs = df[property_cols].notna().sum().sum()
+        concept.compute_metrics()
 
+        self.add_concept(concept)
+        return concept
 
-def build_csets(class_name, reset=False):
-    """
-    Construit les C-Sets sans charger toutes les propriétés
-    dans un dictionnaire Python.
-
-    Étapes :
-      1. Extraire en deux passes (reprenable) vers SQLite : sujets de la
-         classe, puis couples sujet-propriété dédupliqués.
-      2. Calculer les C-Sets et les occurrences.
-      3. Exporter les deux CSV finaux.
-    """
-    print("=" * 70)
-    print(f"C-SETS : {class_name}", flush=True)
-
-    results_dir = CLASSES[class_name]["results_dir"]
-    os.makedirs(results_dir, exist_ok=True)
-
-    start_total = time.perf_counter()
-
-    db_path = extract_class_to_db(class_name, reset=reset)
-
-    print(
-        f"Extraction prête en {time.perf_counter() - start_total:.1f} s",
-        flush=True
-    )
-
-    cset_counter = Counter()
-    property_occurrences = Counter()
-
-    conn = sqlite3.connect(db_path)
-
-    try:
-        # Tous les sujets typés de la classe (passe 1), y compris ceux
-        # sans propriété Schema.org, qui forment le C-Set vide.
-        total_entities = conn.execute(
-            "SELECT COUNT(*) FROM subject"
-        ).fetchone()[0]
-
-        entities_with_properties = conn.execute("""
-            SELECT COUNT(DISTINCT subject)
-            FROM entity_property
-        """).fetchone()[0]
-
-        empty_cset_count = total_entities - entities_with_properties
-
-        if empty_cset_count > 0:
-            cset_counter[()] += empty_cset_count
-
-        # Occurrences d'une propriété = sujets distincts qui la possèdent.
-        for prop, count in conn.execute("""
-            SELECT property, COUNT(*)
-            FROM entity_property
-            GROUP BY property
-        """):
-            property_occurrences[prop] = count
-
-        print(
-            f"Entités : {total_entities:,} "
-            f"(dont {empty_cset_count:,} sans propriété, C-Set vide)",
-            flush=True
+    def compute_weights(self):
+        """Calcule les poids WT(T) pour la cohérence"""
+        total_sum = sum(
+            c.property_count + c.entity_count
+            for c in self.concepts.values()
         )
 
-        # Un C-Set par sujet : propriétés déjà uniques, triées par sujet.
-        print("Calcul des C-Sets", flush=True)
+        if total_sum == 0:
+            return
 
-        start_csets = time.perf_counter()
-        current_subject = None
-        current_properties = []
+        for concept in self.concepts.values():
+            concept.weight = (concept.property_count + concept.entity_count) / total_sum
 
-        cursor = conn.execute("""
-            SELECT subject, property
-            FROM entity_property
-            ORDER BY subject, property
-        """)
+    def compute_coherence(self) -> float:
+        """Calcule la cohérence globale CH(T, D) = Σ WT(T) × CV(T, D)"""
+        if not self.concepts:
+            return 0.0
 
-        for subject, prop in cursor:
-            if subject != current_subject:
-                if current_subject is not None:
-                    cset_counter[tuple(current_properties)] += 1
-
-                current_subject = subject
-                current_properties = [prop]
-            else:
-                current_properties.append(prop)
-
-        if current_subject is not None:
-            cset_counter[tuple(current_properties)] += 1
-
-        print(
-            f"{len(cset_counter):,} C-Sets distincts calculés "
-            f"en {time.perf_counter() - start_csets:.1f} s",
-            flush=True
-        )
-    finally:
-        conn.close()
-
-    csets_path = save_csets(
-        class_name,
-        cset_counter,
-        total_entities
-    )
-
-    properties_path = save_property_occurrences(
-        class_name,
-        property_occurrences,
-        total_entities
-    )
-
-    print(f"Entités : {total_entities:,}")
-    print(f"C-Sets distincts : {len(cset_counter):,}")
-    print(f"C-Sets sauvegardés : {csets_path}")
-    print(f"Occurrences sauvegardées : {properties_path}")
-    print(f"Base d'état : {db_path}")
-
-    return {
-        "entities": total_entities,
-        "csets": len(cset_counter),
-        "csets_path": csets_path,
-        "property_occurrences_path": properties_path,
-        "state_db_path": db_path
-    }
-
-
-def build_csets_classes(class_names, reset=False):
-    results = {}
-
-    for class_name in class_names:
-        results[class_name] = build_csets(class_name, reset=reset)
-
-    return results
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(
-        description="Construction des C-Sets WDC / Schema.org"
-    )
-
-    parser.add_argument(
-        "--classes",
-        nargs="+",
-        required=True
-    )
-
-    parser.add_argument(
-        "--reset",
-        action="store_true",
-        help="Ignorer l'état d'extraction existant et repartir de zéro"
-    )
-
-    args = parser.parse_args()
-
-    if len(args.classes) == 1 and args.classes[0].lower() == "all":
-        selected_classes = list(CLASSES.keys())
-    else:
-        selected_classes = args.classes
-
-    unknown = set(selected_classes) - set(CLASSES)
-
-    if unknown:
-        parser.error(
-            f"Classes inconnues : {', '.join(sorted(unknown))}"
+        total_coherence = sum(
+            c.weight * c.coverage
+            for c in self.concepts.values()
         )
 
-    build_csets_classes(selected_classes, reset=args.reset)
+        return total_coherence
+
+    def to_dataframe(self) -> pd.DataFrame:
+        """Exporte la collection en DataFrame"""
+        rows = [c.to_dict() for c in self.concepts.values()]
+        df = pd.DataFrame(rows)
+        return df.sort_values("entity_count", ascending=False)
+
+    def summary(self) -> dict:
+        """Résumé statistique de la collection"""
+        if not self.concepts:
+            return {}
+
+        entity_counts = [c.entity_count for c in self.concepts.values()]
+        property_counts = [c.property_count for c in self.concepts.values()]
+        coverages = [c.coverage for c in self.concepts.values()]
+
+        return {
+            "dataset": self.dataset_name,
+            "type_count": len(self.concepts),
+            "total_entities": sum(entity_counts),
+            "avg_entities_per_type": sum(entity_counts) / len(self.concepts) if self.concepts else 0,
+            "avg_properties_per_type": sum(property_counts) / len(self.concepts) if self.concepts else 0,
+            "avg_coverage": sum(coverages) / len(self.concepts) if self.concepts else 0,
+            "coherence": self.compute_coherence(),
+            "types": {c.type_name: c.to_dict() for c in self.concepts.values()}
+        }
+
+    def __str__(self):
+        summary = self.summary()
+        return (
+            f"ConceptSetCollection: {self.dataset_name}\n"
+            f"  Types: {summary.get('type_count', 0)}\n"
+            f"  Total Entities: {summary.get('total_entities', 0):,}\n"
+            f"  Avg Entities/Type: {summary.get('avg_entities_per_type', 0):.0f}\n"
+            f"  Avg Properties/Type: {summary.get('avg_properties_per_type', 0):.1f}\n"
+            f"  Avg Coverage: {summary.get('avg_coverage', 0):.3f}\n"
+            f"  Coherence: {summary.get('coherence', 0):.3f}"
+        )

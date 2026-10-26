@@ -1,0 +1,42 @@
+# SystemD Service File for WDC Pipeline
+# Installation: sudo cp wdc-pipeline.service /etc/systemd/system/
+# Usage:
+#   sudo systemctl start wdc-pipeline
+#   sudo systemctl enable wdc-pipeline    (auto-start on boot)
+#   sudo systemctl status wdc-pipeline
+#   sudo journalctl -u wdc-pipeline -f
+
+[Unit]
+Description=WDC Schema.org Analysis Pipeline
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=wdc-user
+WorkingDirectory=/opt/wdc-pipeline
+Environment="PATH=/opt/wdc-pipeline/venv/bin:/usr/local/bin:/usr/bin"
+ExecStart=/opt/wdc-pipeline/venv/bin/python launch_pipeline.py
+
+# Resource limits
+MemoryLimit=32G
+CPUQuota=800%
+TasksMax=1000
+
+# Restart policy
+Restart=on-failure
+RestartSec=60
+StartLimitInterval=3600
+StartLimitBurst=5
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=wdc-pipeline
+
+# Security
+PrivateTmp=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

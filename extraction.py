@@ -1,6 +1,7 @@
 
 import argparse
 import gzip
+import json
 import os
 import sqlite3
 import time
@@ -548,6 +549,124 @@ def extract_classes(class_names):
     }
 
 
+def extract_nested_types(class_name, output_dir=None):
+    """
+    Extraction multi-niveaux pour une classe principale.
+
+    Pour chaque fichier WDC de la classe :
+    - Extrait le type principal (ex: Airport)
+    - Extrait TOUS les types rencontrés (nested types)
+    - Sauvegarde chaque type dans un CSV dédupliqué
+
+    Retourne un dict : { type_name: { subject: properties } }
+    """
+    from collections import defaultdict
+
+    config = CLASSES[class_name]
+    files = get_class_files(class_name)
+
+    if not files:
+        raise FileNotFoundError(f"Aucun fichier WDC trouvé pour {class_name}")
+
+    if output_dir is None:
+        output_dir = config["results_dir"]
+
+    os.makedirs(output_dir, exist_ok=True)
+
+    # Stockage : type -> { subject -> properties }
+    all_types_data = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
+    type_subject_map = defaultdict(set)  # type -> subjects pour dédup
+
+    print("=" * 70)
+    print(f"EXTRACTION MULTI-NIVEAUX : {class_name}")
+    print(f"Fichiers : {len(files)}")
+
+    for index, file_path in enumerate(files, start=1):
+        print(f"[{index}/{len(files)}] {os.path.basename(file_path)}", flush=True)
+
+        file_types = defaultdict(set)  # type -> subjects dans ce fichier
+
+        # Passe 1 : identifier tous les types et leurs sujets
+        with gzip.open(file_path, "rt", encoding="utf-8") as f:
+            for line in f:
+                parsed = parse_line(line)
+                if parsed is None:
+                    continue
+
+                subject, predicate, obj, graph = parsed
+
+                if predicate in RDF_TYPE_TOKENS:
+                    obj_normalized = normalize_schema_uri(obj)
+                    if obj_normalized:
+                        file_types[obj_normalized].add(subject)
+
+        # Passe 2 : extraire propriétés pour chaque type
+        with gzip.open(file_path, "rt", encoding="utf-8") as f:
+            for line in f:
+                parsed = parse_line(line)
+                if parsed is None:
+                    continue
+
+                subject, predicate, obj, graph = parsed
+
+                # Vérifier si ce sujet appartient à un type connu
+                subject_types = [t for t, subjects in file_types.items() if subject in subjects]
+
+                if not subject_types or predicate in RDF_TYPE_TOKENS:
+                    continue
+
+                prop = schema_property_name(predicate)
+                if prop is None:
+                    continue
+
+                # Ajouter la propriété pour chaque type du sujet
+                for subject_type in subject_types:
+                    all_types_data[subject_type][subject][prop].add((obj, normalize_domain(graph)))
+                    type_subject_map[subject_type].add(subject)
+
+    # Sauvegarde en CSVs avec déduplication
+    print("\nSauvegarde des résultats...")
+    results_summary = {}
+
+    for type_name in sorted(all_types_data.keys()):
+        type_short = type_name.rsplit("/", 1)[-1]
+        csv_path = os.path.join(output_dir, f"{type_short}_nested.csv")
+
+        # Charger CSV existant si présent (déduplication inter-fichiers)
+        existing_data = {}
+        if os.path.exists(csv_path):
+            try:
+                df = pd.read_csv(csv_path, index_col="subject")
+                existing_data = df.to_dict("index")
+            except Exception:
+                pass
+
+        # Fusionner données nouvelles
+        for subject, properties in all_types_data[type_name].items():
+            if subject not in existing_data:
+                existing_data[subject] = {}
+
+            for prop, values in properties.items():
+                # Stocker comme liste JSON (dédupliquée)
+                existing_data[subject][prop] = sorted(list(set(
+                    (existing_data[subject].get(prop) or []) +
+                    [json.dumps({"value": v, "domain": d}) for v, d in values]
+                )))
+
+        # Sauvegarder
+        df = pd.DataFrame.from_dict(existing_data, orient="index")
+        df.index.name = "subject"
+        df.to_csv(csv_path)
+
+        results_summary[type_short] = {
+            "count": len(existing_data),
+            "file": csv_path
+        }
+        print(f"  {type_short}: {len(existing_data):,} entités → {csv_path}")
+
+    return results_summary
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Extraction WDC pour les classes Schema.org"
@@ -571,6 +690,12 @@ if __name__ == "__main__":
         help="Avec --db : ignorer l'état existant et repartir de zéro"
     )
 
+    parser.add_argument(
+        "--nested",
+        action="store_true",
+        help="Extraction multi-niveaux : extraire aussi les types imbriqués"
+    )
+
     args = parser.parse_args()
 
     if len(args.classes) == 1 and args.classes[0].lower() == "all":
@@ -586,7 +711,9 @@ if __name__ == "__main__":
         )
 
     for class_name in selected_classes:
-        if args.db:
+        if args.nested:
+            extract_nested_types(class_name)
+        elif args.db:
             extract_class_to_db(class_name, reset=args.reset)
         else:
             extract_class(class_name)
