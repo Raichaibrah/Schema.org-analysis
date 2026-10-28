@@ -1,0 +1,11 @@
+{
+  "server": true,
+  "parallel": true,
+  "workers": 2,
+  "max_retries": 3,
+  "timeout": 1200,
+  "batch_size": 100000,
+  "log_level": "INFO",
+  "download_timeout": 1800,
+  "extraction_timeout": 900
+}
