@@ -551,17 +551,15 @@ def extract_classes(class_names):
 
 def extract_nested_types(class_name, output_dir=None):
     """
-    Extraction multi-niveaux pour une classe principale.
+    Extraction multi-niveaux avec SQLite streaming (pas tout en mémoire).
 
-    Pour chaque fichier WDC de la classe :
-    - Extrait le type principal (ex: Airport)
-    - Extrait TOUS les types rencontrés (nested types)
-    - Sauvegarde chaque type dans un CSV dédupliqué
-
-    Retourne un dict : { type_name: { subject: properties } }
+    Colonnes extraites pour chaque sujet :
+    - subject: URI du sujet
+    - primary_class: classe principale (ex: Airport)
+    - extracted_type: type découvert (ex: Airline)
+    - domain: domaine source (4e élément du quad RDF)
+    - propriétés: colonnes dynamiques (name, address, etc.)
     """
-    from collections import defaultdict
-
     config = CLASSES[class_name]
     files = get_class_files(class_name)
 
@@ -573,20 +571,33 @@ def extract_nested_types(class_name, output_dir=None):
 
     os.makedirs(output_dir, exist_ok=True)
 
-    # Stockage : type -> { subject -> properties }
-    all_types_data = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
-    type_subject_map = defaultdict(set)  # type -> subjects pour dédup
-
     print("=" * 70)
-    print(f"EXTRACTION MULTI-NIVEAUX : {class_name}")
+    print(f"EXTRACTION MULTI-NIVEAUX (SQLite) : {class_name}")
     print(f"Fichiers : {len(files)}")
 
+    # Créer tables SQLite pour chaque type
+    db_path = os.path.join(output_dir, f"{class_name}_extraction.db")
+    conn = sqlite3.connect(db_path, timeout=30)
+    conn.execute("PRAGMA synchronous = OFF")
+    conn.execute("PRAGMA journal_mode = WAL")
+
+    # Table temporaire pour les types/sujets découverts
+    conn.execute("""
+        CREATE TABLE IF NOT EXISTS _types_discovered (
+            subject TEXT PRIMARY KEY,
+            type TEXT NOT NULL,
+            domain TEXT
+        )
+    """)
+    conn.commit()
+
     for index, file_path in enumerate(files, start=1):
-        print(f"[{index}/{len(files)}] {os.path.basename(file_path)}", flush=True)
+        print(f"\n[{index}/{len(files)}] {os.path.basename(file_path)}", flush=True)
 
-        file_types = defaultdict(set)  # type -> subjects dans ce fichier
+        # Passe 1 : découvrir types et sujets
+        file_types = {}  # subject -> set(types)
+        print("  Passe 1: Découvrir les types...", flush=True)
 
-        # Passe 1 : identifier tous les types et leurs sujets
         with gzip.open(file_path, "rt", encoding="utf-8") as f:
             for line in f:
                 parsed = parse_line(line)
@@ -598,9 +609,14 @@ def extract_nested_types(class_name, output_dir=None):
                 if predicate in RDF_TYPE_TOKENS:
                     obj_normalized = normalize_schema_uri(obj)
                     if obj_normalized:
-                        file_types[obj_normalized].add(subject)
+                        if subject not in file_types:
+                            file_types[subject] = set()
+                        file_types[subject].add((obj_normalized, normalize_domain(graph)))
 
-        # Passe 2 : extraire propriétés pour chaque type
+        # Passe 2 : extraire propriétés avec stockage direct
+        print("  Passe 2: Extraire propriétés et insérer en SQLite...", flush=True)
+        subject_properties = {}  # subject -> { type -> { prop -> [(value, domain)] } }
+
         with gzip.open(file_path, "rt", encoding="utf-8") as f:
             for line in f:
                 parsed = parse_line(line)
@@ -609,61 +625,107 @@ def extract_nested_types(class_name, output_dir=None):
 
                 subject, predicate, obj, graph = parsed
 
-                # Vérifier si ce sujet appartient à un type connu
-                subject_types = [t for t, subjects in file_types.items() if subject in subjects]
+                if subject not in file_types:
+                    continue
 
-                if not subject_types or predicate in RDF_TYPE_TOKENS:
+                if predicate in RDF_TYPE_TOKENS:
                     continue
 
                 prop = schema_property_name(predicate)
                 if prop is None:
                     continue
 
-                # Ajouter la propriété pour chaque type du sujet
-                for subject_type in subject_types:
-                    all_types_data[subject_type][subject][prop].add((obj, normalize_domain(graph)))
-                    type_subject_map[subject_type].add(subject)
+                # Stocker les propriétés par type
+                if subject not in subject_properties:
+                    subject_properties[subject] = {}
 
-    # Sauvegarde en CSVs avec déduplication
-    print("\nSauvegarde des résultats...")
-    results_summary = {}
+                for type_uri, type_domain in file_types[subject]:
+                    if type_uri not in subject_properties[subject]:
+                        subject_properties[subject][type_uri] = {}
 
-    for type_name in sorted(all_types_data.keys()):
-        type_short = type_name.rsplit("/", 1)[-1]
-        csv_path = os.path.join(output_dir, f"{type_short}_nested.csv")
+                    if prop not in subject_properties[subject][type_uri]:
+                        subject_properties[subject][type_uri][prop] = []
 
-        # Charger CSV existant si présent (déduplication inter-fichiers)
-        existing_data = {}
-        if os.path.exists(csv_path):
+                    subject_properties[subject][type_uri][prop].append((obj, normalize_domain(graph)))
+
+        # Insérer dans SQLite par type
+        type_tables = {}  # type -> (columns, rows)
+
+        for subject, types_dict in subject_properties.items():
+            for type_uri, props_dict in types_dict.items():
+                type_short = type_uri.rsplit("/", 1)[-1]
+
+                if type_short not in type_tables:
+                    type_tables[type_short] = {
+                        "columns": {"subject", "primary_class", "extracted_type", "domain"},
+                        "rows": []
+                    }
+
+                type_domain = next((d for t, d in file_types[subject] if t == type_uri), None)
+
+                # Préparer la ligne
+                row = {
+                    "subject": subject,
+                    "primary_class": class_name,
+                    "extracted_type": type_short,
+                    "domain": type_domain
+                }
+
+                # Ajouter les propriétés (garder la première valeur + domaine)
+                for prop, values in props_dict.items():
+                    type_tables[type_short]["columns"].add(prop)
+                    # Stocker comme JSON { "value": ..., "domain": ... }
+                    deduplicated = list({(v, d) for v, d in values})
+                    row[prop] = json.dumps([{"value": v, "domain": d} for v, d in deduplicated[:10]])
+
+                type_tables[type_short]["rows"].append(row)
+
+        # Créer tables et insérer
+        for type_short, data in sorted(type_tables.items()):
+            columns = sorted(list(data["columns"]))
+            table_name = f"_{type_short}"
+
+            # Créer table si n'existe pas
+            create_sql = f"CREATE TABLE IF NOT EXISTS {table_name} ("
+            create_sql += ", ".join([f"{col} TEXT PRIMARY KEY" if col == "subject" else f"{col} TEXT"
+                                      for col in columns])
+            create_sql += ")"
+
             try:
-                df = pd.read_csv(csv_path, index_col="subject")
-                existing_data = df.to_dict("index")
-            except Exception:
+                conn.execute(create_sql)
+            except sqlite3.OperationalError:
                 pass
 
-        # Fusionner données nouvelles
-        for subject, properties in all_types_data[type_name].items():
-            if subject not in existing_data:
-                existing_data[subject] = {}
+            # Insérer les rows
+            for row in data["rows"]:
+                placeholders = ", ".join(["?" for _ in columns])
+                insert_sql = f"INSERT OR REPLACE INTO {table_name} ({', '.join(columns)}) VALUES ({placeholders})"
+                values = [row.get(col) for col in columns]
+                conn.execute(insert_sql, values)
 
-            for prop, values in properties.items():
-                # Stocker comme liste JSON (dédupliquée)
-                existing_data[subject][prop] = sorted(list(set(
-                    (existing_data[subject].get(prop) or []) +
-                    [json.dumps({"value": v, "domain": d}) for v, d in values]
-                )))
+        conn.commit()
+        print(f"  Inséré {len(subject_properties):,} sujets", flush=True)
 
-        # Sauvegarder
-        df = pd.DataFrame.from_dict(existing_data, orient="index")
-        df.index.name = "subject"
-        df.to_csv(csv_path)
+    # Exporter en CSVs
+    print("\nExport en CSVs...")
+    cursor = conn.execute("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE '_%'")
+    tables = [row[0] for row in cursor.fetchall()]
+
+    results_summary = {}
+    for table_name in sorted(tables):
+        type_short = table_name[1:]  # Enlever le préfixe _
+        csv_path = os.path.join(output_dir, f"{type_short}_nested.csv")
+
+        df = pd.read_sql_query(f"SELECT * FROM {table_name}", conn)
+        df.to_csv(csv_path, index=False)
 
         results_summary[type_short] = {
-            "count": len(existing_data),
+            "count": len(df),
             "file": csv_path
         }
-        print(f"  {type_short}: {len(existing_data):,} entités → {csv_path}")
+        print(f"  {type_short}: {len(df):,} entités → {csv_path}")
 
+    conn.close()
     return results_summary
 
 
