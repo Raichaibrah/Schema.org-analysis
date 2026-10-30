@@ -69,58 +69,29 @@ SCHEMA_FILE = os.path.join(
     "schemaorg-current-https.jsonld"
 )
 
+# Toutes les classes Schema.org disponibles dans WDC 2024-12
+WDC_CLASSES = [
+    "AdministrativeArea", "Airport", "Answer", "Book", "City", "ClaimReview",
+    "CollegeOrUniversity", "Continent", "Country", "CreativeWork", "Dataset",
+    "EducationalOrganization", "Event", "FAQPage", "GeoCoordinates",
+    "GovernmentOrganization", "Hospital", "Hotel", "JobPosting",
+    "LakeBodyOfWater", "LandmarksOrHistoricalBuildings", "Language", "Library",
+    "LocalBusiness", "Mountain", "Movie", "Museum", "MusicAlbum",
+    "MusicRecording", "Organization", "Painting", "Park", "Person", "Place",
+    "Product", "QAPage", "Question", "RadioStation", "Recipe", "Restaurant",
+    "RiverBodyOfWater", "School", "SearchAction", "ShoppingCenter", "SkiResort",
+    "SportsEvent", "SportsTeam", "StadiumOrArena", "TVEpisode",
+    "TelevisionStation"
+]
+
+# Générer les configs automatiquement
 CLASSES = {
-    "Airport": {
-        "type": "http://schema.org/Airport",
-        "lookup": "Airport_lookup.csv",
-        "wdc_folder": "Airport"
-    },
-    "Hotel": {
-        "type": "http://schema.org/Hotel",
-        "lookup": "Hotel_lookup.csv",
-        "wdc_folder": "Hotel"
-    },
-    "Book": {
-        "type": "http://schema.org/Book",
-        "lookup": "Book_lookup.csv",
-        "wdc_folder": "Book"
-    },
-    "City": {
-        "type": "http://schema.org/City",
-        "lookup": "City_lookup.csv",
-        "wdc_folder": "City"
-    },
-    "CollegeOrUniversity": {
-        "type": "http://schema.org/CollegeOrUniversity",
-        "lookup": "CollegeOrUniversity_lookup.csv",
-        "wdc_folder": "CollegeOrUniversity"
-    },
-    "Country": {
-        "type": "http://schema.org/Country",
-        "lookup": "Country_lookup.csv",
-        "wdc_folder": "Country"
-    },
-    "Hospital": {
-        "type": "http://schema.org/Hospital",
-        "lookup": "Hospital_lookup.csv",
-        "wdc_folder": "Hospital"
-    },
-    "Restaurant": {
-        "type": "http://schema.org/Restaurant",
-        "lookup": "Restaurant_lookup.csv",
-        "wdc_folder": "Restaurant"
-    },
-    "SportsEvent": {
-        "type": "http://schema.org/SportsEvent",
-        "lookup": "SportsEvent_lookup.csv",
-        "wdc_folder": "SportsEvent"
-    },
-    "Movie": {
-        "type": "http://schema.org/Movie",
-        "lookup": "Movie_lookup.csv",
-        "wdc_folder": "Movie"
-    },
-  
+    class_name: {
+        "type": f"{SCHEMA_HTTP}{class_name}",
+        "lookup": f"{class_name}_lookup.csv",
+        "wdc_folder": class_name
+    }
+    for class_name in WDC_CLASSES
 }
 
 def get_class_config(class_name):

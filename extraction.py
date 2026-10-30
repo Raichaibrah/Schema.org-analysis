@@ -559,9 +559,16 @@ def extract_nested_types(class_name, output_dir=None):
     - extracted_type: type découvert (ex: Airline)
     - domain: domaine source (4e élément du quad RDF)
     - propriétés: colonnes dynamiques (name, address, etc.)
+
+    Exclut les autres classes principales (garde seulement Airport pour Airport).
     """
+    from config import WDC_CLASSES
+
     config = CLASSES[class_name]
     files = get_class_files(class_name)
+
+    # Autres classes principales à exclure
+    excluded_classes = set(WDC_CLASSES) - {class_name}
 
     if not files:
         raise FileNotFoundError(f"Aucun fichier WDC trouvé pour {class_name}")
@@ -640,6 +647,12 @@ def extract_nested_types(class_name, output_dir=None):
                     subject_properties[subject] = {}
 
                 for type_uri, type_domain in file_types[subject]:
+                    type_short = type_uri.rsplit("/", 1)[-1]
+
+                    # Exclure les autres classes principales
+                    if type_short in excluded_classes:
+                        continue
+
                     if type_uri not in subject_properties[subject]:
                         subject_properties[subject][type_uri] = {}
 
@@ -654,6 +667,10 @@ def extract_nested_types(class_name, output_dir=None):
         for subject, types_dict in subject_properties.items():
             for type_uri, props_dict in types_dict.items():
                 type_short = type_uri.rsplit("/", 1)[-1]
+
+                # Double-check: exclure les autres classes principales
+                if type_short in excluded_classes:
+                    continue
 
                 if type_short not in type_tables:
                     type_tables[type_short] = {
