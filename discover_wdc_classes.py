@@ -1,18 +1,15 @@
 """
-Découverte automatique des classes WDC disponibles.
-Scrape la page stats de Web Data Commons et génère la config.
+Découvre les classes WDC disponibles et affiche une proposition de configuration.
 """
 
 import re
 import requests
-import pandas as pd
 from config import WDC_BASE_URL
 
 
 def fetch_wdc_classes():
     """
     Scrape la page stats WDC pour récupérer toutes les classes disponibles.
-    https://webdatacommons.org/structureddata/2024-12/stats/schema_org_subsets.html
     """
     url = "https://webdatacommons.org/structureddata/2024-12/stats/schema_org_subsets.html"
 
@@ -20,7 +17,6 @@ def fetch_wdc_classes():
     response = requests.get(url, timeout=30)
     response.raise_for_status()
 
-    # Chercher les liens des lookups dans le HTML
     # Format typique : <a href=".../Airport_lookup.csv">
     pattern = r'href="[^"]*?/([A-Za-z][A-Za-z0-9]+)_lookup\.csv"'
 
@@ -49,7 +45,6 @@ def test_class_availability(class_name):
 def generate_config_dict(classes):
     """
     Génère un dictionnaire de config pour toutes les classes.
-    À copier/coller dans config.py
     """
     config = "CLASSES = {\n"
 
@@ -70,7 +65,6 @@ def main():
     print("DÉCOUVERTE DES CLASSES WDC")
     print("=" * 70)
 
-    # Récupérer les classes
     try:
         classes = fetch_wdc_classes()
         print(f"\n✅ {len(classes)} classes trouvées\n")
@@ -81,7 +75,6 @@ def main():
         print(f"❌ Erreur lors du scraping : {e}")
         print("\nTentative avec une liste manuelle...")
 
-        # Fallback : liste connue
         classes = [
             "Airport", "Book", "City", "CollegeOrUniversity", "Country",
             "Event", "Hotel", "Hospital", "LocalBusiness", "Movie",
@@ -89,7 +82,7 @@ def main():
             "Restaurant", "SportsEvent", "WebPage"
         ]
 
-    # Tester les classes (optionnel, lent)
+
     print("\n" + "=" * 70)
     print("Optionnel : test de disponibilité des classes")
     print("=" * 70)
@@ -103,19 +96,12 @@ def main():
 
     print(f"\n✅ {len(available)}/{len(classes)} classes disponibles en WDC")
 
-    # Générer config
     print("\n" + "=" * 70)
     print("Config à ajouter dans config.py :")
     print("=" * 70)
 
     config_str = generate_config_dict(available)
     print(config_str)
-
-    # Sauvegarder dans un fichier
-    with open("config_all_classes.py", "w") as f:
-        f.write(config_str)
-
-    print(f"\n✅ Config complète sauvegardée dans config_all_classes.py")
 
     return available
 

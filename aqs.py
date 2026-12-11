@@ -1,11 +1,14 @@
+"""Calcule les scores AQS à partir des C-Sets et de la complétude imbriquée."""
+
 import argparse
 import ast
+import json
 import os
 
 import pandas as pd
 
 from config import CLASSES, RESULTS_DIR
-
+from csv_storage import find_csv, require_csv, write_dataframe
 
 def load_nested_completeness():
     path = os.path.join(
@@ -14,12 +17,13 @@ def load_nested_completeness():
         "nested_completeness.csv"
     )
 
-    if not os.path.exists(path):
+    resolved = find_csv(path)
+    if resolved is None:
         raise FileNotFoundError(
             f"Complétude imbriquée absente : {path}"
         )
 
-    df = pd.read_csv(path)
+    df = pd.read_csv(resolved)
 
     if df.empty:
         raise ValueError(
@@ -197,7 +201,7 @@ def weighted_median(values, weights):
     return float(values[cumulative >= cumulative[-1] / 2][0])
 
 
-def compute_class_aqs(class_name, nested_df):
+def compute_class_aqs(class_name, nested_df, results_dir=None):
     """
     AQS de la classe entière : score par C-Set (somme des complétudes
     imbriquées de ses propriétés de référence / somme sur toutes les
@@ -209,13 +213,16 @@ def compute_class_aqs(class_name, nested_df):
         print(f"{class_name} : aucune propriété de référence")
         return None
 
-    path = os.path.join(CLASSES[class_name]["results_dir"], "csets.csv")
+    if results_dir is None:
+        results_dir = CLASSES[class_name]["results_dir"]
+    path = os.path.join(results_dir, "csets.csv")
 
-    if not os.path.exists(path):
+    resolved = find_csv(path)
+    if resolved is None:
         print(f"{class_name} : csets.csv absent")
         return None
 
-    csets = pd.read_csv(path)
+    csets = pd.read_csv(resolved)
     counts = pd.to_numeric(csets["Count"], errors="coerce").fillna(0)
     denominator = sum(reference.values())
 
@@ -432,12 +439,13 @@ def compute_aqs(
     new_class_df = pd.DataFrame(class_results)
 
     # Conserve les classes déjà calculées lors d'exécutions précédentes.
-    if os.path.exists(class_path) and not new_class_df.empty:
-        previous = pd.read_csv(class_path)
+    previous_path = find_csv(class_path)
+    if previous_path is not None and not new_class_df.empty:
+        previous = pd.read_csv(previous_path)
         previous = previous[~previous["Class"].isin(new_class_df["Class"])]
         new_class_df = pd.concat([previous, new_class_df], ignore_index=True)
 
-    new_class_df.to_csv(class_path, index=False, encoding="utf-8-sig")
+    class_path = write_dataframe(new_class_df, class_path, index=False, encoding="utf-8-sig")
     print(f"AQS par classe sauvegardé : {class_path}")
 
     write_latex_aqs(new_class_df, output_dir)
@@ -447,7 +455,7 @@ def compute_aqs(
         "aqs.csv"
     )
 
-    result_df.to_csv(
+    output_path = write_dataframe(result_df,
         output_path,
         index=False
     )
@@ -459,6 +467,44 @@ def compute_aqs(
     return result_df
 
 
+def compute_nested_type_aqs():
+    nested_root = os.path.join(RESULTS_DIR, "ALL_NESTED")
+    manifest_path = os.path.join(nested_root, "manifest.json")
+    completeness_path = os.path.join(
+        RESULTS_DIR, "global", "nested_type_completeness.csv"
+    )
+    if not os.path.isfile(manifest_path):
+        raise FileNotFoundError(f"Nested type manifest missing: {manifest_path}")
+    if find_csv(completeness_path) is None:
+        raise FileNotFoundError(
+            f"Nested type completeness missing: {completeness_path}"
+        )
+
+    with open(manifest_path, encoding="utf-8") as stream:
+        manifest = json.load(stream)
+    nested_df = pd.read_csv(require_csv(completeness_path))
+
+    results = []
+    for type_name, info in sorted(manifest.get("types", {}).items()):
+        if not type_name:
+            continue
+        type_dir = os.path.join(nested_root, info["directory"])
+        result = compute_class_aqs(type_name, nested_df, results_dir=type_dir)
+        if result is not None:
+            result["Source primary classes"] = ", ".join(
+                info.get("primary_classes", [])
+            )
+            results.append(result)
+
+    output_dir = os.path.join(RESULTS_DIR, "global")
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = os.path.join(output_dir, "aqs_by_nested_type.csv")
+    result_df = pd.DataFrame(results)
+    output_path = write_dataframe(result_df, output_path, index=False, encoding="utf-8-sig")
+    print(f"AQS for aggregated nested types saved: {output_path}")
+    return result_df
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
 
@@ -466,6 +512,11 @@ if __name__ == "__main__":
         "--classes",
         nargs="+",
         required=True
+    )
+    parser.add_argument(
+        "--nested-types",
+        action="store_true",
+        help="Calcule aussi l'AQS des types imbriqués agrégés.",
     )
 
     args = parser.parse_args()
@@ -480,6 +531,6 @@ if __name__ == "__main__":
     else:
         selected_classes = args.classes
 
-    compute_aqs(
-        selected_classes
-    )
+    compute_aqs(selected_classes)
+    if args.nested_types:
+        compute_nested_type_aqs()

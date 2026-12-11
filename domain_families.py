@@ -1,3 +1,5 @@
+"""Calcule des statistiques et des scores par famille de domaines classifiés."""
+
 import argparse
 import ast
 import os
@@ -6,8 +8,9 @@ import sqlite3
 import pandas as pd
 
 from config import CLASSES, RESULTS_DIR
-from extraction import get_state_db_path
+from extraction_utils import get_state_db_path
 from metrics import compute_coverage
+from csv_storage import require_csv
 
 
 def load_top_k_properties(class_name, k):
@@ -17,10 +20,7 @@ def load_top_k_properties(class_name, k):
         f"top_{k}_csets.csv"
     )
 
-    if not os.path.exists(path):
-        raise FileNotFoundError(f"Top-k C-Sets absent : {path}")
-
-    df = pd.read_csv(path)
+    df = pd.read_csv(require_csv(path))
 
     properties = set()
 
@@ -43,12 +43,7 @@ def load_nested_completeness():
         "nested_completeness.csv"
     )
 
-    if not os.path.exists(path):
-        raise FileNotFoundError(
-            f"Complétude imbriquée absente : {path}"
-        )
-
-    df = pd.read_csv(path)
+    df = pd.read_csv(require_csv(path))
 
     if df.empty:
         raise ValueError("Le fichier de complétude imbriquée est vide.")

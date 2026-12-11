@@ -1,51 +1,10 @@
-import argparse
-import os
+"""Génère des graphiques UpSet à partir des C-Sets d'une classe."""
 
-import matplotlib.pyplot as plt
-import pandas as pd
-from upsetplot import UpSet, from_memberships
+import argparse
+
 
 from config import CLASSES
-
-
-def load_data(class_name):
-    results_dir = CLASSES[class_name]["results_dir"]
-
-    csets_path = os.path.join(
-        results_dir,
-        "csets.csv"
-    )
-
-    properties_path = os.path.join(
-        results_dir,
-        "property_occurrences.csv"
-    )
-
-    if not os.path.exists(csets_path):
-        raise FileNotFoundError(
-            f"C-Sets absents : {csets_path}"
-        )
-
-    if not os.path.exists(properties_path):
-        raise FileNotFoundError(
-            f"Occurrences absentes : {properties_path}"
-        )
-
-    csets_df = pd.read_csv(csets_path)
-    properties_df = pd.read_csv(properties_path)
-
-    return csets_df, properties_df
-
-
-def extract_properties(cset):
-    if pd.isna(cset):
-        return []
-
-    return [
-        prop.strip()
-        for prop in str(cset).split(",")
-        if prop.strip()
-    ]
+from csv_storage import require_csv
 
 
 def plot_upset(class_name, k):
@@ -71,6 +30,8 @@ def plot_upset(class_name, k):
     properties_path = os.path.join(
         results_dir, "property_occurrences.csv"
     )
+    csets_path = require_csv(csets_path)
+    properties_path = require_csv(properties_path)
 
     if not os.path.exists(csets_path):
         raise FileNotFoundError(

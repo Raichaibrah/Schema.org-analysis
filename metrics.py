@@ -1,10 +1,14 @@
 
+"""Calcule l'AvP et la coverage des classes et des types imbriqués agrégés."""
+
 import argparse
+import json
 import os
 
 import pandas as pd
 
 from config import CLASSES, RESULTS_DIR
+from csv_storage import find_csv, require_csv, write_dataframe
 
 
 def validate_class(class_name):
@@ -23,12 +27,13 @@ def load_csets(class_name):
         "csets.csv"
     )
 
-    if not os.path.exists(path):
+    resolved = find_csv(path)
+    if resolved is None:
         raise FileNotFoundError(
             f"C-Sets absents pour {class_name} : {path}"
         )
 
-    df = pd.read_csv(path)
+    df = pd.read_csv(resolved)
 
     if df.empty:
         raise ValueError(
@@ -66,12 +71,13 @@ def load_property_occurrences(class_name):
         "property_occurrences.csv"
     )
 
-    if not os.path.exists(path):
+    resolved = find_csv(path)
+    if resolved is None:
         raise FileNotFoundError(
             f"Occurrences absentes pour {class_name} : {path}"
         )
 
-    df = pd.read_csv(path)
+    df = pd.read_csv(resolved)
 
     required_columns = {"Property", "Occurrences"}
     missing = required_columns - set(df.columns)
@@ -179,7 +185,16 @@ def compute_coverage(
 def compute_metrics(class_name, k):
     csets_df = load_csets(class_name)
     properties_df = load_property_occurrences(class_name)
+    return compute_metrics_from_frames(
+        class_name,
+        csets_df,
+        properties_df,
+        CLASSES[class_name]["results_dir"],
+        k,
+    )
 
+
+def compute_metrics_from_frames(class_name, csets_df, properties_df, results_dir, k):
     total_entities = int(csets_df["Count"].sum())
 
     if total_entities <= 0:
@@ -201,7 +216,6 @@ def compute_metrics(class_name, k):
         total_entities
     )
 
-    results_dir = CLASSES[class_name]["results_dir"]
     os.makedirs(results_dir, exist_ok=True)
 
     top_k_path = os.path.join(
@@ -209,7 +223,7 @@ def compute_metrics(class_name, k):
         f"top_{k}_csets.csv"
     )
 
-    top_k_df.to_csv(
+    top_k_path = write_dataframe(top_k_df,
         top_k_path,
         index=False
     )
@@ -230,7 +244,7 @@ def compute_metrics(class_name, k):
         f"metrics_top_{k}.csv"
     )
 
-    metrics.to_csv(
+    metrics_path = write_dataframe(metrics,
         metrics_path,
         index=False
     )
@@ -250,6 +264,40 @@ def compute_metrics(class_name, k):
     return metrics
 
 
+def compute_nested_type_metrics(k):
+    nested_root = os.path.join(RESULTS_DIR, "ALL_NESTED")
+    manifest_path = os.path.join(nested_root, "manifest.json")
+    if not os.path.isfile(manifest_path):
+        raise FileNotFoundError(f"Nested type manifest missing: {manifest_path}")
+
+    with open(manifest_path, encoding="utf-8") as stream:
+        manifest = json.load(stream)
+
+    results = []
+    for type_name, info in sorted(manifest.get("types", {}).items()):
+        if not type_name:
+            continue
+        type_dir = os.path.join(nested_root, info["directory"])
+        csets_df = pd.read_csv(require_csv(os.path.join(type_dir, "csets.csv")))
+        properties_df = pd.read_csv(
+            require_csv(os.path.join(type_dir, "property_occurrences.csv"))
+        )
+        metrics = compute_metrics_from_frames(
+            type_name, csets_df, properties_df, type_dir, k
+        )
+        row = metrics.iloc[0].to_dict()
+        row["Source primary classes"] = ", ".join(info.get("primary_classes", []))
+        results.append(row)
+
+    summary = pd.DataFrame(results)
+    output_dir = os.path.join(RESULTS_DIR, "global")
+    os.makedirs(output_dir, exist_ok=True)
+    output_path = os.path.join(output_dir, f"metrics_nested_types_top_{k}.csv")
+    output_path = write_dataframe(summary, output_path, index=False, encoding="utf-8-sig")
+    print(f"Nested type metrics saved: {output_path}")
+    return summary
+
+
 def write_global_metrics(k):
     """Récapitulatif de toutes les classes ayant un metrics_top_k.csv."""
     frames = []
@@ -257,8 +305,9 @@ def write_global_metrics(k):
     for class_name, config in CLASSES.items():
         path = os.path.join(config["results_dir"], f"metrics_top_{k}.csv")
 
-        if os.path.exists(path):
-            frames.append(pd.read_csv(path))
+        resolved = find_csv(path)
+        if resolved is not None:
+            frames.append(pd.read_csv(resolved))
 
     if not frames:
         return None
@@ -269,7 +318,7 @@ def write_global_metrics(k):
     os.makedirs(output_dir, exist_ok=True)
 
     output_path = os.path.join(output_dir, f"metrics_top_{k}.csv")
-    summary.to_csv(output_path, index=False, encoding="utf-8-sig")
+    output_path = write_dataframe(summary, output_path, index=False, encoding="utf-8-sig")
 
     print(f"Récapitulatif global sauvegardé : {output_path}")
 
@@ -346,6 +395,11 @@ if __name__ == "__main__":
         default=15,
         help="Nombre de C-Sets les plus fréquents à analyser."
     )
+    parser.add_argument(
+        "--nested-types",
+        action="store_true",
+        help="Calcule aussi AvP et coverage pour les types imbriqués agrégés.",
+    )
 
     args = parser.parse_args()
 
@@ -372,6 +426,10 @@ if __name__ == "__main__":
         selected_classes,
         args.k
     )
+
+    write_global_metrics(args.k)
+    if args.nested_types:
+        compute_nested_type_metrics(args.k)
 
     print("\nRÉCAPITULATIF")
     print(results_df.to_string(index=False))

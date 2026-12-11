@@ -1,18 +1,22 @@
 """
-Server Launch Script - Parallel Pipeline Execution
+Orchestre les lots, les extractions et les analyses finales de la pipeline WDC.
 """
 
 import os
 import json
 import logging
+import signal
 import subprocess
+import sys
 import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
-from pathlib import Path
 from datetime import datetime
 
+# Pas de timeout : les classes lourdes (Person, CreativeWork...) peuvent durer
+# plusieurs jours. Mettre un nombre de secondes pour réactiver la limite.
+STEP_TIMEOUT = None
 
-# Setup logging
+
 LOG_DIR = "WDC_Analysis/logs"
 os.makedirs(LOG_DIR, exist_ok=True)
 
@@ -48,25 +52,8 @@ def load_config():
         return json.load(f)
 
 
-def load_batch_state():
-    """Load current batch number"""
-    state_file = "WDC_Analysis/batch_state.json"
-    if os.path.exists(state_file):
-        with open(state_file) as f:
-            return json.load(f).get("current_batch", 0)
-    return 0
-
-
-def save_batch_state(batch_num):
-    """Save current batch number"""
-    os.makedirs("WDC_Analysis", exist_ok=True)
-    state_file = "WDC_Analysis/batch_state.json"
-    with open(state_file, "w") as f:
-        json.dump({"current_batch": batch_num}, f)
-
-
-def clean_batch_data():
-    """Clean intermediate files but KEEP extracted CSVs"""
+def clean_data_directory_intermediates():
+    """Clean intermediate files across the data directory, keeping extracted CSVs."""
     logger.info("Cleaning batch intermediate files...")
     try:
         # Remove incomplete downloads
@@ -91,20 +78,36 @@ def run_step(step_name, cmd, max_retries=3):
         logger.info(f"[{step_name}] Attempt {attempt}/{max_retries}")
         
         try:
-            result = subprocess.run(
+            if cmd.startswith("python "):
+                cmd = f'"{sys.executable}" ' + cmd[len("python "):]
+            # Nouveau groupe de processus : au timeout, on tue le shell ET son
+            # enfant Python, sinon l'orphelin garde les bases SQLite verrouillées.
+            popen_kwargs = {"start_new_session": True} if os.name != "nt" else {}
+            proc = subprocess.Popen(
                 cmd,
                 shell=True,
-                capture_output=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
                 text=True,
-                timeout=3600  # 1 hour timeout
+                **popen_kwargs
             )
-            
-            if result.returncode == 0:
+
+            try:
+                _, stderr = proc.communicate(timeout=STEP_TIMEOUT)
+            except subprocess.TimeoutExpired:
+                if os.name != "nt":
+                    os.killpg(proc.pid, signal.SIGKILL)
+                else:
+                    proc.kill()
+                proc.communicate()
+                raise
+
+            if proc.returncode == 0:
                 logger.info(f"✅ {step_name} - Success")
                 return True
             else:
-                logger.error(f"❌ {step_name} - Error: {result.stderr}")
-                
+                logger.error(f"❌ {step_name} - Error: {stderr}")
+
         except subprocess.TimeoutExpired:
             logger.error(f"❌ {step_name} - Timeout")
         except Exception as e:
@@ -119,7 +122,7 @@ def run_step(step_name, cmd, max_retries=3):
     return False
 
 
-def run_extraction_parallel(config, classes):
+def run_extraction_parallel(config, classes, extra_args=""):
     """Run extraction for multiple classes in parallel"""
     logger.info(f"Starting parallel extraction for {len(classes)} classes")
     logger.info(f"Workers: {config['workers']}")
@@ -130,7 +133,10 @@ def run_extraction_parallel(config, classes):
         futures = {}
         
         for class_name in classes:
-            cmd = f"python extraction.py --classes {class_name} --nested --db"
+            cmd = (
+                f"python independent_file_extraction.py "
+                f"--class-name {class_name}{extra_args}"
+            )
             future = executor.submit(run_step, f"Extraction-{class_name}", cmd, config['max_retries'])
             futures[future] = class_name
         
@@ -148,116 +154,176 @@ def run_extraction_parallel(config, classes):
 
 
 def main():
-    """Main pipeline orchestration - process by batch"""
+    """Main pipeline orchestration - process ALL batches in sequence"""
+    os.environ.setdefault(
+        "WDC_RESULTS_ROOT",
+        os.path.abspath(os.path.join("WDC_Analysis", "results", "independent")),
+    )
     logger.info("="*70)
-    logger.info("WDC PIPELINE - SERVER EXECUTION (BATCH MODE)")
+    logger.info("WDC PIPELINE - PER-FILE INDEPENDENT EXTRACTION")
+    logger.info(f"Results root: {os.environ['WDC_RESULTS_ROOT']}")
     logger.info("="*70)
 
     config = load_config()
     logger.info(f"Config: {json.dumps(config, indent=2)}")
 
-    # Load batch state
-    from config import WDC_CLASSES_BATCHES, CLASSES
-    current_batch = load_batch_state()
+    from config import WDC_CLASSES_BATCHES, CLASSES, HEAVY_CLASSES
+    from independent_file_extraction import is_extraction_done
     total_batches = len(WDC_CLASSES_BATCHES)
 
-    logger.info(f"Batch {current_batch+1}/{total_batches}")
+    logger.info(f"Total batches: {total_batches}")
+    failed_extractions = []
 
-    if current_batch >= total_batches:
-        logger.info("="*70)
-        logger.info("FINAL MERGE & ANALYSIS (All Batches Complete)")
-        logger.info("="*70)
+    for current_batch in range(total_batches):
+        batch_classes = WDC_CLASSES_BATCHES[current_batch]
+        logger.info(f"\n{'='*70}")
+        logger.info(f"BATCH {current_batch+1}/{total_batches}: {batch_classes}")
+        logger.info(f"{'='*70}")
 
-        # Final merge of all batches
-        logger.info("\nSTEP: Final Merge")
-        if not run_step("FinalMerge", "python merge_nested_types.py", config['max_retries']):
-            logger.warning("⚠️ Final merge had issues")
+        start_time = datetime.now()
+        logger.info(f"Start time: {start_time}")
 
-        # Final analysis
-        logger.info("\nSTEP: Final Analysis")
-        if not run_step("FinalAnalysis", "python main.py", config['max_retries']):
-            logger.warning("⚠️ Final analysis had issues")
+        # Step 0: Discovery (une seule fois au premier batch)
+        if current_batch == 0:
+            logger.info("\n" + "="*70)
+            logger.info("STEP 0: Discovery")
+            logger.info("="*70)
+            if not run_step("Discovery", "python discover_wdc_classes.py", config['max_retries']):
+                logger.error("❌ Discovery failed - aborting")
+                return False
+
+        # Classes déjà extraites (cache) : ni téléchargement ni extraction
+        pending_classes = [c for c in batch_classes if not is_extraction_done(c)]
+        cached_classes = [c for c in batch_classes if c not in pending_classes]
+        if cached_classes:
+            logger.info(f"⏭️  Déjà extraites (cache) : {cached_classes}")
 
         logger.info("\n" + "="*70)
-        logger.info("✅ ALL BATCHES & FINAL ANALYSIS COMPLETE!")
-        logger.info(f"Results: WDC_Analysis/results/ANALYSIS/")
+        logger.info(f"STEP 1: Download (Batch {current_batch+1}/{total_batches})")
         logger.info("="*70)
-        return True
+        classes_arg = " ".join(pending_classes)
+        download_succeeded = not pending_classes or run_step(
+            "Download",
+            f"python download.py --classes {classes_arg}",
+            config["max_retries"],
+        )
+        if pending_classes and not download_succeeded:
+            logger.error(
+                "❌ Download failed - skipping extraction to avoid publishing "
+                "incomplete class results"
+            )
 
-    batch_classes = WDC_CLASSES_BATCHES[current_batch]
-    logger.info(f"Processing batch: {batch_classes}")
+        logger.info("\n" + "="*70)
+        logger.info("STEP 2: Extraction (Parallel)")
+        logger.info("="*70)
 
-    start_time = datetime.now()
-    logger.info(f"Start time: {start_time}")
+        purge = all(c in HEAVY_CLASSES for c in batch_classes)
+        purge_arg = " --purge" if purge else ""
+        extraction_results = {c: "✅" for c in cached_classes}
 
-    # Step 0: Discovery
-    logger.info("\n" + "="*70)
-    logger.info("STEP 0: Discovery")
-    logger.info("="*70)
-    if not run_step("Discovery", "python discover_wdc_classes.py", config['max_retries']):
-        logger.error("❌ Discovery failed - aborting")
+        if not pending_classes:
+            pass
+        elif not download_succeeded:
+            extraction_results.update({c: "❌" for c in pending_classes})
+        elif config['parallel']:
+            extraction_results.update(
+                run_extraction_parallel(config, pending_classes, purge_arg)
+            )
+        else:
+            for class_name in pending_classes:
+                cmd = (
+                    f"python independent_file_extraction.py "
+                    f"--class-name {class_name}{purge_arg}"
+                )
+                success = run_step(f"Extraction-{class_name}", cmd, config['max_retries'])
+                extraction_results[class_name] = "✅" if success else "❌"
+
+        for class_name, status in extraction_results.items():
+            if status != "✅":
+                continue
+            marker = os.path.join(
+                CLASSES[class_name]["results_dir"], ".independent_extraction_done.json"
+            )
+            if os.path.isfile(marker):
+                with open(marker, encoding="utf-8") as stream:
+                    skipped = json.load(stream).get("skipped_parts", [])
+                if skipped:
+                    logger.warning(
+                        "%s : résultats incomplets, fichiers ignorés : %s",
+                        class_name, ", ".join(skipped),
+                    )
+
+        failed_extractions.extend(
+            name for name, status in extraction_results.items() if status != "✅"
+        )
+
+        # Fusion une seule fois, après le dernier batch : elle relit tous les
+        # CSV, la refaire à chaque batch serait très coûteux.
+        if current_batch == total_batches - 1:
+            logger.info("\n" + "="*70)
+            logger.info("STEP 3: Merge")
+            logger.info("="*70)
+            if not run_step(
+                "MergeNestedTypes",
+                "python aggregate_nested_pipeline.py",
+                config['max_retries'],
+            ):
+                logger.error("❌ Nested type aggregation failed - aborting")
+                return False
+
+        clean_data_directory_intermediates()
+
+        end_time = datetime.now()
+        duration = (end_time - start_time).total_seconds() / 3600
+
+        logger.info("\n" + "="*70)
+        logger.info(f"BATCH {current_batch+1} SUMMARY")
+        logger.info("="*70)
+        logger.info(f"Extraction results: {extraction_results}")
+        logger.info(f"Duration: {duration:.1f} hours")
+        logger.info("="*70)
+
+    # Final Analysis (après tous les batches)
+    if failed_extractions:
+        logger.error(
+            f"❌ Extractions échouées : {failed_extractions} - "
+            "analyse finale annulée (relancer le pipeline : l'extraction reprend)"
+        )
         return False
 
-    # Step 1: Download (for current batch only)
     logger.info("\n" + "="*70)
-    logger.info(f"STEP 1: Download (Batch {current_batch+1}/{total_batches})")
+    logger.info("STEP 4: FINAL ANALYSIS (All Classes)")
     logger.info("="*70)
-    classes_arg = " ".join(batch_classes)
-    if not run_step("Download", f"python download.py --classes {classes_arg}", config['max_retries']):
-        logger.warning("⚠️ Download had issues - continuing")
+    if not run_step("FinalAnalysis", "python analyze_global_types.py", config['max_retries']):
+        logger.error("❌ Final analysis failed - aborting")
+        return False
 
-    # Step 2: Extraction (Parallel)
-    logger.info("\n" + "="*70)
-    logger.info("STEP 2: Extraction (Parallel)")
-    logger.info("="*70)
+    analysis_steps = [
+        (
+            "NestedCompleteness",
+            "python nested_completeness.py --classes all --nested-types",
+        ),
+        (
+            "AvPAndCoverage",
+            "python metrics.py --classes all --k 15 --nested-types",
+        ),
+        (
+            "AQS",
+            "python aqs.py --classes all --nested-types",
+        ),
+    ]
 
-    if config['parallel']:
-        extraction_results = run_extraction_parallel(config, batch_classes)
-    else:
-        extraction_results = {}
-        for class_name in batch_classes:
-            cmd = f"python extraction.py --classes {class_name} --nested --db"
-            success = run_step(f"Extraction-{class_name}", cmd, config['max_retries'])
-            extraction_results[class_name] = "✅" if success else "❌"
-
-    # Step 3: Merge
-    logger.info("\n" + "="*70)
-    logger.info("STEP 3: Merge Nested Types")
-    logger.info("="*70)
-    if not run_step("Merge", "python merge_nested_types.py", config['max_retries']):
-        logger.warning("⚠️ Merge had issues")
-
-    # Step 4: Analysis
-    logger.info("\n" + "="*70)
-    logger.info("STEP 4: Analysis (C-Sets)")
-    logger.info("="*70)
-    if not run_step("Analysis", "python main.py", config['max_retries']):
-        logger.warning("⚠️ Analysis had issues")
-
-    # Clean batch data
-    clean_batch_data()
-
-    # Save next batch
-    save_batch_state(current_batch + 1)
-
-    # Summary
-    end_time = datetime.now()
-    duration = (end_time - start_time).total_seconds() / 3600
+    for step_name, command in analysis_steps:
+        logger.info("\n" + "="*70)
+        logger.info(f"STEP: {step_name}")
+        logger.info("="*70)
+        if not run_step(step_name, command, config['max_retries']):
+            logger.error(f"❌ {step_name} failed - aborting final analysis")
+            return False
 
     logger.info("\n" + "="*70)
-    logger.info("BATCH SUMMARY")
-    logger.info("="*70)
-    logger.info(f"Batch {current_batch+1}/{total_batches}: Complete")
-    logger.info(f"Extraction results: {extraction_results}")
-    logger.info(f"Results: WDC_Analysis/results/ANALYSIS/")
-    logger.info(f"Duration: {duration:.1f} hours")
-
-    if current_batch + 1 < total_batches:
-        logger.info(f"\n⏳ Batch {current_batch+2}/{total_batches} will run next")
-        logger.info("Relaunch the pipeline to process the next batch")
-    else:
-        logger.info("\n✅ ALL BATCHES COMPLETED!")
-
+    logger.info("✅ ALL BATCHES & METRICS COMPLETE!")
+    logger.info("Global metrics: WDC_Analysis/results/global/")
     logger.info("="*70)
 
     return True

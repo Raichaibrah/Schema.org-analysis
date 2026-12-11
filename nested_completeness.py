@@ -1,4 +1,6 @@
 
+"""Calcule la complétude des propriétés selon la hiérarchie des classes Schema.org."""
+
 import argparse
 import json
 import os
@@ -7,6 +9,7 @@ from collections import defaultdict
 import pandas as pd
 
 from config import CLASSES, SCHEMA_FILE, RESULTS_DIR, normalize_schema_uri
+from csv_storage import find_csv, require_csv, write_dataframe
 
 
 RDFS_SUBCLASS_KEYS = (
@@ -154,11 +157,12 @@ def load_class_statistics(class_name):
         "property_occurrences.csv",
     )
 
-    if not os.path.exists(path):
+    resolved = find_csv(path)
+    if resolved is None:
         print(f"[AVERTISSEMENT] {class_name} : fichier absent")
         return None
 
-    df = pd.read_csv(path)
+    df = pd.read_csv(resolved)
 
     if "Entities" not in df.columns:
         raise ValueError(f"Colonne 'Entities' absente de {path}")
@@ -196,22 +200,70 @@ def load_class_statistics(class_name):
     }
 
 
-def compute_nested_completeness(class_names, include_self=True):
+def load_aggregated_nested_statistics():
+    nested_root = os.path.join(RESULTS_DIR, "ALL_NESTED")
+    manifest_path = os.path.join(nested_root, "manifest.json")
+    if not os.path.isfile(manifest_path):
+        raise FileNotFoundError(f"Nested type manifest missing: {manifest_path}")
+
+    with open(manifest_path, encoding="utf-8") as stream:
+        manifest = json.load(stream)
+
+    statistics = {}
+    for type_name, info in manifest.get("types", {}).items():
+        if not type_name:
+            continue
+        type_dir = os.path.join(nested_root, info["directory"])
+        csets = pd.read_csv(require_csv(os.path.join(type_dir, "csets.csv")))
+        occurrences = pd.read_csv(
+            require_csv(os.path.join(type_dir, "property_occurrences.csv"))
+        )
+        entity_count = int(pd.to_numeric(csets["Count"], errors="raise").sum())
+        property_occurrences = {}
+        for _, row in occurrences.iterrows():
+            property_uri = normalize_uri(
+                str(row["Property"])
+            ) or normalize_uri(f"schema:{row['Property']}")
+            if property_uri:
+                property_occurrences[property_uri] = int(row["Occurrences"])
+        statistics[type_name] = {
+            "entities": entity_count,
+            "property_occurrences": property_occurrences,
+        }
+    return statistics
+
+
+def compute_nested_completeness(
+    class_names,
+    include_self=True,
+    statistics_overrides=None,
+    output_filename="nested_completeness.csv",
+    latex_output_filename="top20_nested_completeness.tex",
+    latex_caption="Top 20 des propriétés selon leur complétude imbriquée",
+    latex_label="tab:top20-nested-completeness",
+):
     graph = load_schema()
     class_parents = load_hierarchy(graph)
     property_sources = load_property_sources(graph)
 
     # Classes demandées et leurs URI.
     class_uris = {
-        name: normalize_uri(CLASSES[name]["type"])
+        name: normalize_uri(
+            CLASSES[name]["type"]
+            if name in CLASSES
+            else f"http://schema.org/{name}"
+        )
         for name in class_names
     }
 
     # Charge les statistiques disponibles une seule fois par classe.
     class_stats = {}
+    statistics_overrides = statistics_overrides or {}
 
     for class_name in class_names:
-        stats = load_class_statistics(class_name)
+        stats = statistics_overrides.get(class_name)
+        if stats is None:
+            stats = load_class_statistics(class_name)
 
         if stats is not None:
             class_stats[class_name] = stats
@@ -304,10 +356,10 @@ def compute_nested_completeness(class_names, include_self=True):
 
     output_path = os.path.join(
         output_dir,
-        "nested_completeness.csv",
+        output_filename,
     )
 
-    result_df.to_csv(
+    output_path = write_dataframe(result_df,
         output_path,
         index=False,
         encoding="utf-8-sig",
@@ -316,19 +368,32 @@ def compute_nested_completeness(class_names, include_self=True):
     print(f"\nRésultat sauvegardé : {output_path}")
     print(f"Nombre de lignes : {len(result_df)}")
 
-    write_latex_top(result_df, output_dir)
+    write_latex_top(
+        result_df,
+        output_dir,
+        output_filename=latex_output_filename,
+        caption=latex_caption,
+        label=latex_label,
+    )
 
     return result_df
 
 
-def write_latex_top(df, output_dir, n=20):
+def write_latex_top(
+    df,
+    output_dir,
+    n=20,
+    output_filename="top20_nested_completeness.tex",
+    caption="Top 20 des propriétés selon leur complétude imbriquée",
+    label="tab:top20-nested-completeness",
+):
     top = df.sort_values("Proportion", ascending=False).head(n)
 
     lines = [
         r"\begin{table}[H]",
         r"\centering",
-        rf"\caption{{Top {n} des propriétés selon leur complétude imbriquée}}",
-        rf"\label{{tab:top{n}-nested-completeness}}",
+        rf"\caption{{{caption}}}",
+        rf"\label{{{label}}}",
         r"\small",
         r"\begin{tabular}{p{2.4cm} p{4.2cm} p{2.4cm} r r p{1.5cm}}",
         r"\toprule",
@@ -354,7 +419,7 @@ def write_latex_top(df, output_dir, n=20):
 
     lines += [r"\bottomrule", r"\end{tabular}", r"\end{table}", ""]
 
-    path = os.path.join(output_dir, f"top{n}_nested_completeness.tex")
+    path = os.path.join(output_dir, output_filename)
 
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
@@ -382,6 +447,11 @@ if __name__ == "__main__":
         action="store_true",
         help="Exclut la classe source elle-même de ses descendants.",
     )
+    parser.add_argument(
+        "--nested-types",
+        action="store_true",
+        help="Calcule aussi la complétude pour les types imbriqués agrégés.",
+    )
 
     args = parser.parse_args()
 
@@ -397,7 +467,21 @@ if __name__ == "__main__":
                 "Classes inconnues : " + ", ".join(sorted(unknown))
             )
 
+    include_self = not args.exclude_self
     compute_nested_completeness(
         selected_classes,
-        include_self=not args.exclude_self,
+        include_self=include_self,
     )
+    if args.nested_types:
+        nested_statistics = load_aggregated_nested_statistics()
+        compute_nested_completeness(
+            list(nested_statistics),
+            include_self=include_self,
+            statistics_overrides=nested_statistics,
+            output_filename="nested_type_completeness.csv",
+            latex_output_filename="top20_nested_type_completeness.tex",
+            latex_caption=(
+                "Top 20 des propriétés selon leur complétude des types imbriqués"
+            ),
+            latex_label="tab:top20-nested-type-completeness",
+        )

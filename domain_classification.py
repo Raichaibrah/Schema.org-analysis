@@ -1,3 +1,9 @@
+"""Essai non abouti de classification des domaines avec l'API Gemini.
+
+Son utilisation dépend du modèle choisi et des crédits, quotas et limites
+disponibles pour le compte API.
+"""
+
 import argparse
 import getpass
 import json
@@ -6,7 +12,6 @@ import random
 import sys
 import time
 
-# Doit être retiré avant l'import de httpx/aiohttp/genai, qui créent un contexte SSL à l'import
 os.environ.pop("SSLKEYLOGFILE", None)
 
 import httpx

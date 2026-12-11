@@ -1,11 +1,25 @@
+"""Télécharge et vérifie les fichiers WDC et les données de domaines par classe."""
+
 import gzip
+import json
 import os
+import time
 import zlib
 
 import pandas as pd
 import requests
 
 from config import CLASSES, get_class_config, temporarily_disable_ssl_keylogfile
+from step_cache import fingerprint, is_fresh, mark_done
+
+
+IGNORABLE_INVALID_PARTS = {
+    "Person": frozenset({"part_1950.gz", "part_1951.gz"}),
+}
+
+
+class InvalidDownloadedFile(ValueError):
+    """Un fichier téléchargé a échoué à la validation de son contenu."""
 
 
 def is_valid_gzip_file(file_path):
@@ -182,7 +196,7 @@ def download_file(url, output_path):
 
         if not valid:
             os.remove(partial_path)
-            raise ValueError(f"Fichier téléchargé invalide : {url}")
+            raise InvalidDownloadedFile(f"Fichier téléchargé invalide : {url}")
 
         os.replace(partial_path, output_path)
         print(f"Téléchargé et vérifié : {filename}")
@@ -219,6 +233,8 @@ def get_class_files(class_name):
 def download_parts(class_name):
     config = get_class_config(class_name)
     files = get_class_files(class_name)
+    failures = []
+    skipped = []
 
     for index, filename in enumerate(files, start=1):
         output_path = os.path.join(
@@ -228,7 +244,49 @@ def download_parts(class_name):
         url = config["wdc_url"] + filename
 
         print(f"[{index}/{len(files)}] {filename}")
-        download_file(url, output_path)
+        invalid_attempts = 0
+        for attempt in range(1, 4):
+            try:
+                download_file(url, output_path)
+                break
+            except (OSError, ValueError, requests.RequestException) as error:
+                if isinstance(error, InvalidDownloadedFile):
+                    invalid_attempts += 1
+                if attempt < 3:
+                    wait_time = 10 * attempt
+                    print(
+                        f"Échec de {filename} ({error}); nouvelle tentative "
+                        f"dans {wait_time}s ({attempt + 1}/3).",
+                        flush=True,
+                    )
+                    time.sleep(wait_time)
+                else:
+                    if (
+                        filename in IGNORABLE_INVALID_PARTS.get(class_name, ())
+                        and invalid_attempts == 3
+                    ):
+                        skipped.append(filename)
+                        print(
+                            f"ATTENTION : {class_name}/{filename} ignoré après "
+                            "3 téléchargements invalides ; résultats incomplets.",
+                            flush=True,
+                        )
+                    else:
+                        failures.append((filename, error))
+                        print(
+                            f"Échec définitif de {filename}: {error}",
+                            flush=True,
+                        )
+
+    if failures:
+        details = "; ".join(
+            f"{filename}: {error}" for filename, error in failures
+        )
+        raise RuntimeError(
+            f"{len(failures)} fichier(s) WDC non téléchargé(s) pour "
+            f"{class_name}: {details}"
+        )
+    return skipped
 
 
 def download_domain_stats(class_name):
@@ -244,20 +302,84 @@ def download_domain_stats(class_name):
     download_file(url, output_path)
 
 
-def download_class(class_name):
+def download_marker_path(config):
+    return os.path.join(config["data_dir"], ".download_complete.json")
+
+
+def download_fingerprint(class_name, skipped_parts=()):
+    """Empreinte du lookup, de toutes les parts et des stats de domaine."""
+    config = get_class_config(class_name)
+
+    if not os.path.exists(config["lookup_path"]):
+        return None
+
+    allowed = IGNORABLE_INVALID_PARTS.get(class_name, ())
+    skipped = set(skipped_parts)
+    if not skipped.issubset(allowed):
+        raise ValueError(f"{class_name}: fichiers ignorés non autorisés : {skipped}")
+    filenames = get_class_files(class_name)
+    if not skipped.issubset(filenames):
+        return None
+    if any(os.path.exists(os.path.join(config["data_dir"], name)) for name in skipped):
+        return None
+
+    paths = [config["lookup_path"]]
+    paths += [
+        os.path.join(config["data_dir"], filename)
+        for filename in filenames if filename not in skipped
+    ]
+    paths.append(
+        os.path.join(config["data_dir"], f"{class_name}_domain_stats.csv")
+    )
+
+    extra = json.dumps(sorted(skipped), ensure_ascii=True) if skipped else ""
+    return fingerprint(paths, extra=extra)
+
+
+def validated_skipped_parts(class_name, strict=True):
+    """Lit les omissions autorisées uniquement si le téléchargement est validé."""
+    config = get_class_config(class_name)
+    marker = download_marker_path(config)
+    if not os.path.isfile(marker):
+        return []
+    with open(marker, encoding="utf-8") as stream:
+        info = json.load(stream)
+    skipped = info.get("skipped_parts", [])
+    if not isinstance(skipped, list) or not all(isinstance(name, str) for name in skipped):
+        raise ValueError(f"{class_name}: liste de fichiers ignorés invalide")
+    if skipped and not is_fresh(marker, download_fingerprint(class_name, skipped)):
+        if not strict:
+            return []
+        raise RuntimeError(f"{class_name}: marqueur de téléchargement partiel invalide")
+    return skipped
+
+
+def download_class(class_name, force=False):
     print("=" * 70)
     print(f"TÉLÉCHARGEMENT : {class_name}")
 
+    config = get_class_config(class_name)
+    marker = download_marker_path(config)
+
+    skipped = validated_skipped_parts(class_name, strict=False) if not force else []
+    if not force and is_fresh(marker, download_fingerprint(class_name, skipped)):
+        print(f"⏭️  {class_name} déjà téléchargé et validé (cache)")
+        return
+
     download_lookup(class_name)
-    download_parts(class_name)
+    skipped = download_parts(class_name)
     download_domain_stats(class_name)
 
+    current_fingerprint = download_fingerprint(class_name, skipped)
+    if current_fingerprint is None:
+        raise RuntimeError(f"{class_name}: téléchargement incomplet ou modifié avant validation")
+    mark_done(marker, current_fingerprint, skipped_parts=skipped)
     print(f"✅ {class_name} terminé")
 
 
-def download_classes(class_names):
+def download_classes(class_names, force=False):
     for class_name in class_names:
-        download_class(class_name)
+        download_class(class_name, force=force)
 
 
 if __name__ == "__main__":
@@ -265,6 +387,11 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser()
     parser.add_argument("--classes", nargs="+", required=True)
+    parser.add_argument(
+        "--force",
+        action="store_true",
+        help="Ignorer le cache et revalider tous les fichiers"
+    )
     args = parser.parse_args()
 
     if len(args.classes) == 1 and args.classes[0].lower() == "all":
@@ -272,4 +399,4 @@ if __name__ == "__main__":
     else:
         selected_classes = args.classes
 
-    download_classes(selected_classes)
+    download_classes(selected_classes, force=args.force)

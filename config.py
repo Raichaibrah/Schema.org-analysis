@@ -1,3 +1,5 @@
+"""Définit les classes, les lots, les chemins et les paramètres communs du projet."""
+
 from contextlib import contextmanager
 import os
 import re
@@ -19,10 +21,10 @@ DATA_DIR = os.path.join(
     "data"
 )
 
-RESULTS_DIR = os.path.join(
-    WDC_ANALYSIS_DIR,
-    "results"
-)
+RESULTS_DIR = os.path.abspath(os.environ.get(
+    "WDC_RESULTS_ROOT",
+    os.path.join(WDC_ANALYSIS_DIR, "results"),
+))
 
 WDC_BASE_URL = (
     "https://data.dws.informatik.uni-mannheim.de/"
@@ -84,7 +86,24 @@ WDC_CLASSES = [
     "TelevisionStation"
 ]
 
-# Générer les configs automatiquement
+# Classes très volumineuses : traitées une par une, avec purge de leurs
+# fichiers (parts WDC + bases SQLite) dès l'extraction terminée.
+HEAVY_CLASSES = [
+    "Answer", "CreativeWork", "Event", "FAQPage", "GeoCoordinates",
+    "LocalBusiness", "Organization", "Person", "Product", "Question",
+    "SearchAction", "Country", "Place", "Language",
+]
+
+# Traiter par batch pour économiser l'espace disque
+BATCH_SIZE = 10
+_LIGHT_CLASSES = [c for c in WDC_CLASSES if c not in HEAVY_CLASSES]
+WDC_CLASSES_BATCHES = [
+    _LIGHT_CLASSES[i:i+BATCH_SIZE]
+    for i in range(0, len(_LIGHT_CLASSES), BATCH_SIZE)
+] + [[c] for c in WDC_CLASSES if c in HEAVY_CLASSES]
+
+# Générer les configs automatiquement (seulement pour le batch actif)
+# Voir CURRENT_BATCH en bas du fichier
 CLASSES = {
     class_name: {
         "type": f"{SCHEMA_HTTP}{class_name}",
