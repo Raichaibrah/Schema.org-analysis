@@ -2,9 +2,9 @@
 # Lance la pipeline sur le serveur avec ses chemins de résultats et son journal.
 set -euo pipefail
 
-CODE=/data/sanoussi/WDC_Analysis/experiments/independent-city-test-20261117/code
+CODE=/data/sanoussi/WDC_Analysis/pipeline-code
 RUN=/data/sanoussi/WDC_Analysis/results/independent
-LOG=/data/sanoussi/WDC_Analysis/experiments/independent-full-pipeline-20261117.log
+LOG=/data/sanoussi/WDC_Analysis/logs/pipeline-complet.log
 
 mkdir -p "$RUN" "$CODE/WDC_Analysis/logs"
 cd "$CODE"

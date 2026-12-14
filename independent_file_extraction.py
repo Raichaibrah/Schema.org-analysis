@@ -28,7 +28,7 @@ from csv_storage import csv_names, find_csv, require_csv
 
 INDEPENDENT_EXTRACTION_VERSION = "1"
 FILE_CACHE_VERSION = "1"
-HEAVY_FILE_WORKERS = 4
+HEAVY_FILE_WORKERS = 12
 
 
 def file_cache_inventory(part):

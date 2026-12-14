@@ -60,8 +60,9 @@ enregistrés dans `.independent_extraction_done.json` et signalés dans le journ
 les résultats de Person et les analyses qui les utilisent sont alors incomplets.
 
 Chaque classe lourde est traitée dans un batch séparé, puis ses fichiers WDC et
-bases SQLite sont purgés après une extraction réussie, l'extraction utilise jusqu'à quatre processus en parallèle, chacun avec son propre état temporaire et cache de
-fichier. Les classes légères restent séquentielles par fichier.
+bases SQLite sont purgés après une extraction réussie. L'extraction utilise
+jusqu'à douze processus en parallèle, chacun avec son propre état temporaire et
+cache de fichier. Les classes légères restent séquentielles par fichier.
 La fusion attend tous les fichiers et conserve leur ordre d'origine ; en cas
 d'échec, les caches des fichiers terminés restent disponibles pour la reprise.
 Le parallélisme augmente les besoins temporaires en disque et en mémoire.

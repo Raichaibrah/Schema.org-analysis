@@ -374,7 +374,7 @@ class TwoPassExperimentTests(unittest.TestCase):
         rdf = "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>"
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            files = [root / f"part_{index}.gz" for index in range(5)]
+            files = [root / f"part_{index}.gz" for index in range(13)]
             for index, source in enumerate(files):
                 with gzip.open(source, "wt", encoding="utf-8") as stream:
                     stream.write(
@@ -391,7 +391,7 @@ class TwoPassExperimentTests(unittest.TestCase):
                 wraps=ProcessPoolExecutor,
             ) as executor:
                 parallel = extract_file_parts(root / "parallel-cache", files, "Answer")
-                executor.assert_called_once_with(max_workers=4)
+                executor.assert_called_once_with(max_workers=12)
             merge_files(sequential, root / "sequential")
             merge_files(parallel, root / "parallel")
             expected = root / "sequential"
@@ -408,7 +408,7 @@ class TwoPassExperimentTests(unittest.TestCase):
             rows = self.read_type_rows(actual / "nested_by_type")
             self.assertEqual(
                 {row["blank_scope"] for row in rows if row["subject"] == "_:b"},
-                {f"part_{index:04d}" for index in range(5)},
+                {f"part_{index:04d}" for index in range(len(files))},
             )
 
     def test_parallel_failure_preserves_completed_cache_for_retry(self):
