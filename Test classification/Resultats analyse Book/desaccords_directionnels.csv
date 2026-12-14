@@ -1,0 +1,156 @@
+﻿classification de gemini;classification de meta;Nombre de domaines;Part des désaccords (%);Part du corpus (%)
+Non classable;Domaines parqués, à vendre ou contenus d'artefact;6801;44.76;35.81
+Entreprises, services et commerce général hors-livre;Domaines parqués, à vendre ou contenus d'artefact;3269;21.51;17.21
+Associations, culture et patrimoine;Entreprises, services et commerce général hors-livre;708;4.66;3.73
+Entreprises, services et commerce général hors-livre;Lecture numérique, livres audio et plateformes de lecture;265;1.74;1.4
+Librairies et commerce du livre;Domaines parqués, à vendre ou contenus d'artefact;199;1.31;1.05
+Critique, presse culturelle et blogs littéraires;Entreprises, services et commerce général hors-livre;195;1.28;1.03
+Auteurs, autrices et écriture;Entreprises, services et commerce général hors-livre;169;1.11;0.89
+Édition et maisons d'édition;Domaines parqués, à vendre ou contenus d'artefact;158;1.04;0.83
+Lecture numérique, livres audio et plateformes de lecture;Entreprises, services et commerce général hors-livre;141;0.93;0.74
+Éducation, universités et institutions;Entreprises, services et commerce général hors-livre;139;0.91;0.73
+Entreprises, services et commerce général hors-livre;Finance, assurance et conseil patrimonial;135;0.89;0.71
+Librairies et commerce du livre;Édition et maisons d'édition;128;0.84;0.67
+Librairies et commerce du livre;Entreprises, services et commerce général hors-livre;123;0.81;0.65
+Lecture numérique, livres audio et plateformes de lecture;Domaines parqués, à vendre ou contenus d'artefact;109;0.72;0.57
+Auteurs, autrices et écriture;Lecture numérique, livres audio et plateformes de lecture;107;0.7;0.56
+Édition et maisons d'édition;Entreprises, services et commerce général hors-livre;93;0.61;0.49
+Associations, culture et patrimoine;Domaines parqués, à vendre ou contenus d'artefact;90;0.59;0.47
+Entreprises, services et commerce général hors-livre;Livres religieux, spirituels et communautaires;78;0.51;0.41
+Librairies et commerce du livre;Lecture numérique, livres audio et plateformes de lecture;76;0.5;0.4
+Associations, culture et patrimoine;Finance, assurance et conseil patrimonial;75;0.49;0.39
+Entreprises, services et commerce général hors-livre;Bibliothèques et médiation du livre;67;0.44;0.35
+Auteurs, autrices et écriture;Éducation, universités et institutions;65;0.43;0.34
+Entreprises, services et commerce général hors-livre;Édition et maisons d'édition;62;0.41;0.33
+Livres religieux, spirituels et communautaires;Entreprises, services et commerce général hors-livre;61;0.4;0.32
+Entreprises, services et commerce général hors-livre;Éducation, universités et institutions;60;0.39;0.32
+Édition et maisons d'édition;Lecture numérique, livres audio et plateformes de lecture;50;0.33;0.26
+Entreprises, services et commerce général hors-livre;Associations, culture et patrimoine;49;0.32;0.26
+Auteurs, autrices et écriture;Domaines parqués, à vendre ou contenus d'artefact;48;0.32;0.25
+Finance, assurance et conseil patrimonial;Entreprises, services et commerce général hors-livre;47;0.31;0.25
+Lecture numérique, livres audio et plateformes de lecture;Édition et maisons d'édition;46;0.3;0.24
+Librairies et commerce du livre;Livres religieux, spirituels et communautaires;46;0.3;0.24
+Éducation, universités et institutions;Édition et maisons d'édition;42;0.28;0.22
+Auteurs, autrices et écriture;Édition et maisons d'édition;40;0.26;0.21
+Associations, culture et patrimoine;Éducation, universités et institutions;40;0.26;0.21
+Critique, presse culturelle et blogs littéraires;Auteurs, autrices et écriture;39;0.26;0.21
+Livres religieux, spirituels et communautaires;Domaines parqués, à vendre ou contenus d'artefact;39;0.26;0.21
+Librairies et commerce du livre;Jeunesse, pédagogie et littérature enfantine;39;0.26;0.21
+Critique, presse culturelle et blogs littéraires;Domaines parqués, à vendre ou contenus d'artefact;38;0.25;0.2
+Édition et maisons d'édition;Livres religieux, spirituels et communautaires;38;0.25;0.2
+Éducation, universités et institutions;Domaines parqués, à vendre ou contenus d'artefact;36;0.24;0.19
+Librairies et commerce du livre;Auteurs, autrices et écriture;33;0.22;0.17
+Librairies et commerce du livre;Bibliothèques et médiation du livre;32;0.21;0.17
+Bibliothèques et médiation du livre;Entreprises, services et commerce général hors-livre;32;0.21;0.17
+Lecture numérique, livres audio et plateformes de lecture;Bibliothèques et médiation du livre;31;0.2;0.16
+Critique, presse culturelle et blogs littéraires;Lecture numérique, livres audio et plateformes de lecture;30;0.2;0.16
+Jeunesse, pédagogie et littérature enfantine;Domaines parqués, à vendre ou contenus d'artefact;29;0.19;0.15
+Associations, culture et patrimoine;Lecture numérique, livres audio et plateformes de lecture;29;0.19;0.15
+Entreprises, services et commerce général hors-livre;Librairies et commerce du livre;27;0.18;0.14
+Édition et maisons d'édition;Jeunesse, pédagogie et littérature enfantine;27;0.18;0.14
+Bibliothèques et médiation du livre;Domaines parqués, à vendre ou contenus d'artefact;27;0.18;0.14
+Édition et maisons d'édition;Auteurs, autrices et écriture;26;0.17;0.14
+Critique, presse culturelle et blogs littéraires;Associations, culture et patrimoine;25;0.16;0.13
+Auteurs, autrices et écriture;Livres religieux, spirituels et communautaires;24;0.16;0.13
+Associations, culture et patrimoine;Livres religieux, spirituels et communautaires;23;0.15;0.12
+Jeunesse, pédagogie et littérature enfantine;Édition et maisons d'édition;22;0.14;0.12
+Jeunesse, pédagogie et littérature enfantine;Librairies et commerce du livre;22;0.14;0.12
+Éducation, universités et institutions;Finance, assurance et conseil patrimonial;22;0.14;0.12
+Associations, culture et patrimoine;Édition et maisons d'édition;21;0.14;0.11
+Entreprises, services et commerce général hors-livre;Auteurs, autrices et écriture;20;0.13;0.11
+Éducation, universités et institutions;Livres religieux, spirituels et communautaires;19;0.13;0.1
+Auteurs, autrices et écriture;Bibliothèques et médiation du livre;19;0.13;0.1
+Critique, presse culturelle et blogs littéraires;Édition et maisons d'édition;19;0.13;0.1
+Critique, presse culturelle et blogs littéraires;Finance, assurance et conseil patrimonial;18;0.12;0.09
+Lecture numérique, livres audio et plateformes de lecture;Auteurs, autrices et écriture;18;0.12;0.09
+Bibliothèques et médiation du livre;Lecture numérique, livres audio et plateformes de lecture;18;0.12;0.09
+Critique, presse culturelle et blogs littéraires;Livres religieux, spirituels et communautaires;16;0.11;0.08
+Édition et maisons d'édition;Librairies et commerce du livre;16;0.11;0.08
+Jeunesse, pédagogie et littérature enfantine;Entreprises, services et commerce général hors-livre;15;0.1;0.08
+Éducation, universités et institutions;Bibliothèques et médiation du livre;15;0.1;0.08
+Entreprises, services et commerce général hors-livre;Jeunesse, pédagogie et littérature enfantine;15;0.1;0.08
+Librairies et commerce du livre;Finance, assurance et conseil patrimonial;15;0.1;0.08
+Auteurs, autrices et écriture;Librairies et commerce du livre;15;0.1;0.08
+Livres religieux, spirituels et communautaires;Auteurs, autrices et écriture;14;0.09;0.07
+Auteurs, autrices et écriture;Jeunesse, pédagogie et littérature enfantine;13;0.09;0.07
+Associations, culture et patrimoine;Auteurs, autrices et écriture;13;0.09;0.07
+Librairies et commerce du livre;Associations, culture et patrimoine;13;0.09;0.07
+Librairies et commerce du livre;Éducation, universités et institutions;13;0.09;0.07
+Lecture numérique, livres audio et plateformes de lecture;Finance, assurance et conseil patrimonial;13;0.09;0.07
+Éducation, universités et institutions;Auteurs, autrices et écriture;13;0.09;0.07
+Éducation, universités et institutions;Lecture numérique, livres audio et plateformes de lecture;12;0.08;0.06
+Livres religieux, spirituels et communautaires;Lecture numérique, livres audio et plateformes de lecture;12;0.08;0.06
+Édition et maisons d'édition;Associations, culture et patrimoine;12;0.08;0.06
+Lecture numérique, livres audio et plateformes de lecture;Livres religieux, spirituels et communautaires;12;0.08;0.06
+Associations, culture et patrimoine;Bibliothèques et médiation du livre;12;0.08;0.06
+Associations, culture et patrimoine;Jeunesse, pédagogie et littérature enfantine;11;0.07;0.06
+Éducation, universités et institutions;Associations, culture et patrimoine;11;0.07;0.06
+Lecture numérique, livres audio et plateformes de lecture;Éducation, universités et institutions;11;0.07;0.06
+Édition et maisons d'édition;Finance, assurance et conseil patrimonial;10;0.07;0.05
+Critique, presse culturelle et blogs littéraires;Éducation, universités et institutions;10;0.07;0.05
+Revues scientifiques et publication académique;Édition et maisons d'édition;10;0.07;0.05
+Édition et maisons d'édition;Bibliothèques et médiation du livre;9;0.06;0.05
+Lecture numérique, livres audio et plateformes de lecture;Librairies et commerce du livre;9;0.06;0.05
+Édition et maisons d'édition;Éducation, universités et institutions;9;0.06;0.05
+Livres religieux, spirituels et communautaires;Associations, culture et patrimoine;9;0.06;0.05
+Critique, presse culturelle et blogs littéraires;Jeunesse, pédagogie et littérature enfantine;9;0.06;0.05
+Critique, presse culturelle et blogs littéraires;Bibliothèques et médiation du livre;8;0.05;0.04
+Lecture numérique, livres audio et plateformes de lecture;Associations, culture et patrimoine;8;0.05;0.04
+Auteurs, autrices et écriture;Finance, assurance et conseil patrimonial;8;0.05;0.04
+Auteurs, autrices et écriture;Associations, culture et patrimoine;8;0.05;0.04
+Livres religieux, spirituels et communautaires;Éducation, universités et institutions;8;0.05;0.04
+Domaines parqués, à vendre ou contenus d'artefact;Lecture numérique, livres audio et plateformes de lecture;7;0.05;0.04
+Finance, assurance et conseil patrimonial;Éducation, universités et institutions;7;0.05;0.04
+Entreprises, services et commerce général hors-livre;Revues scientifiques et publication académique;7;0.05;0.04
+Jeunesse, pédagogie et littérature enfantine;Lecture numérique, livres audio et plateformes de lecture;6;0.04;0.03
+Éducation, universités et institutions;Jeunesse, pédagogie et littérature enfantine;6;0.04;0.03
+Non classable;Entreprises, services et commerce général hors-livre;6;0.04;0.03
+Bibliothèques et médiation du livre;Associations, culture et patrimoine;5;0.03;0.03
+Éducation, universités et institutions;Librairies et commerce du livre;5;0.03;0.03
+Éducation, universités et institutions;Revues scientifiques et publication académique;5;0.03;0.03
+Revues scientifiques et publication académique;Éducation, universités et institutions;5;0.03;0.03
+Livres religieux, spirituels et communautaires;Bibliothèques et médiation du livre;5;0.03;0.03
+Revues scientifiques et publication académique;Entreprises, services et commerce général hors-livre;5;0.03;0.03
+Domaines parqués, à vendre ou contenus d'artefact;Entreprises, services et commerce général hors-livre;5;0.03;0.03
+Jeunesse, pédagogie et littérature enfantine;Bibliothèques et médiation du livre;5;0.03;0.03
+Lecture numérique, livres audio et plateformes de lecture;Jeunesse, pédagogie et littérature enfantine;5;0.03;0.03
+Jeunesse, pédagogie et littérature enfantine;Éducation, universités et institutions;4;0.03;0.02
+Livres religieux, spirituels et communautaires;Finance, assurance et conseil patrimonial;4;0.03;0.02
+Critique, presse culturelle et blogs littéraires;Librairies et commerce du livre;4;0.03;0.02
+Jeunesse, pédagogie et littérature enfantine;Finance, assurance et conseil patrimonial;4;0.03;0.02
+Bibliothèques et médiation du livre;Auteurs, autrices et écriture;4;0.03;0.02
+Bibliothèques et médiation du livre;Éducation, universités et institutions;4;0.03;0.02
+Associations, culture et patrimoine;Revues scientifiques et publication académique;3;0.02;0.02
+Auteurs, autrices et écriture;Critique, presse culturelle et blogs littéraires;3;0.02;0.02
+Édition et maisons d'édition;Critique, presse culturelle et blogs littéraires;3;0.02;0.02
+Non classable;Édition et maisons d'édition;3;0.02;0.02
+Livres religieux, spirituels et communautaires;Édition et maisons d'édition;3;0.02;0.02
+Livres religieux, spirituels et communautaires;Jeunesse, pédagogie et littérature enfantine;3;0.02;0.02
+Non classable;Librairies et commerce du livre;2;0.01;0.01
+Auteurs, autrices et écriture;Revues scientifiques et publication académique;2;0.01;0.01
+Non classable;Bibliothèques et médiation du livre;2;0.01;0.01
+Non classable;Livres religieux, spirituels et communautaires;2;0.01;0.01
+Revues scientifiques et publication académique;Livres religieux, spirituels et communautaires;2;0.01;0.01
+Revues scientifiques et publication académique;Domaines parqués, à vendre ou contenus d'artefact;2;0.01;0.01
+Domaines parqués, à vendre ou contenus d'artefact;Auteurs, autrices et écriture;2;0.01;0.01
+Bibliothèques et médiation du livre;Livres religieux, spirituels et communautaires;2;0.01;0.01
+Jeunesse, pédagogie et littérature enfantine;Livres religieux, spirituels et communautaires;2;0.01;0.01
+Bibliothèques et médiation du livre;Jeunesse, pédagogie et littérature enfantine;2;0.01;0.01
+Livres religieux, spirituels et communautaires;Librairies et commerce du livre;2;0.01;0.01
+Revues scientifiques et publication académique;Associations, culture et patrimoine;2;0.01;0.01
+Associations, culture et patrimoine;Librairies et commerce du livre;1;0.01;0.01
+Finance, assurance et conseil patrimonial;Bibliothèques et médiation du livre;1;0.01;0.01
+Lecture numérique, livres audio et plateformes de lecture;Critique, presse culturelle et blogs littéraires;1;0.01;0.01
+Finance, assurance et conseil patrimonial;Domaines parqués, à vendre ou contenus d'artefact;1;0.01;0.01
+Domaines parqués, à vendre ou contenus d'artefact;Bibliothèques et médiation du livre;1;0.01;0.01
+Domaines parqués, à vendre ou contenus d'artefact;Associations, culture et patrimoine;1;0.01;0.01
+Domaines parqués, à vendre ou contenus d'artefact;Édition et maisons d'édition;1;0.01;0.01
+Entreprises, services et commerce général hors-livre;Critique, presse culturelle et blogs littéraires;1;0.01;0.01
+Bibliothèques et médiation du livre;Édition et maisons d'édition;1;0.01;0.01
+Critique, presse culturelle et blogs littéraires;Revues scientifiques et publication académique;1;0.01;0.01
+Jeunesse, pédagogie et littérature enfantine;Associations, culture et patrimoine;1;0.01;0.01
+Livres religieux, spirituels et communautaires;Revues scientifiques et publication académique;1;0.01;0.01
+Non classable;Finance, assurance et conseil patrimonial;1;0.01;0.01
+Revues scientifiques et publication académique;Finance, assurance et conseil patrimonial;1;0.01;0.01
+Éducation, universités et institutions;Critique, presse culturelle et blogs littéraires;1;0.01;0.01
+Édition et maisons d'édition;Revues scientifiques et publication académique;1;0.01;0.01
