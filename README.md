@@ -1,50 +1,64 @@
 # Analyse Schema.org / WDC
 
-Ce projet analyse les données WebDataCommons (WDC 2024-12) selon les classes Schema.org : téléchargement,
-extraction indépendante par fichier, C-Sets, métriques (coverage, AvP, AQS, complétude imbriquée).
+Ce projet porte sur l'analyse des données du **Web Data Commons (WDC 2024-12)** à partir des classes Schema.org.
 
-Pour le détail de l'architecture, des formules et de la structure des résultats, voir
-[README_PIPELINE.md](README_PIPELINE.md).
+Il permet de télécharger et traiter les données, d'extraire les types et leurs propriétés, puis de calculer différentes métriques : C-Sets, Coverage, AvP, AQS et complétude des types imbriqués.
+
+Pour plus de détails sur le fonctionnement de la pipeline et les résultats produits, consulter [README_PIPELINE.md](README_PIPELINE.md).
 
 ## Prérequis
 
 - Python 3.10 ou supérieur.
-- Dépendances du projet :
+- Les dépendances du projet :
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-## Lancer le pipeline complet
+## Lancer le projet
+
+Pour exécuter l'ensemble du traitement :
 
 ```powershell
 python launch_pipeline.py
 ```
 
-Ce script enchaîne : découverte des classes, téléchargement (avec retry par part), extraction indépendante par
-batch, agrégation des types imbriqués, puis les analyses finales (`analyze_global_types.py`, `nested_completeness.py`,
-`metrics.py`, `aqs.py`).
+Ce script lance automatiquement les différentes étapes :
 
-## Étapes optionnelles / manuelles
+1. Découverte des classes disponibles.
+2. Téléchargement des fichiers WDC.
+3. Extraction des données par classe et par fichier.
+4. Regroupement des résultats et agrégation des types imbriqués.
+5. Calcul des métriques et génération des rapports.
 
-- `python upset_plot.py --classes <Nom>` : génère un UpSet plot pour une classe déjà extraite.
-- `python domain_classification.py` / `python domain_families.py` : classification des domaines par familles via
-  l'API Gemini (nécessite `GEMINI_API_KEY`, ou `GOOGLE_API_KEY` à défaut). Étape indépendante, non lancée
-  automatiquement par `launch_pipeline.py`. La classification est un essai non abouti ; son utilisation dépend
-  du modèle choisi et des crédits, quotas et limites disponibles pour le compte API.
+## Autres scripts
+
+Certains traitements peuvent être lancés séparément :
+
+- `python upset_plot.py --classes <Nom>` : génère un graphique UpSet pour une classe déjà extraite.
+- `python domain_classification.py` : lance la classification des domaines avec l'API Gemini.
+- `python domain_families.py` : lance la classification des domaines par familles.
+
+Les deux scripts de classification sont indépendants de la pipeline principale et ne sont pas exécutés automatiquement.
+
+Ils nécessitent une clé API (`GEMINI_API_KEY` ou `GOOGLE_API_KEY`). Cette partie reste expérimentale et les résultats obtenus dépendent notamment du modèle utilisé et des limites du compte API.
 
 ## Résultats
 
-Par défaut, la racine des résultats est `WDC_Analysis/results/`. La variable
-`WDC_RESULTS_ROOT` permet de la remplacer ; le serveur utilise
-`WDC_Analysis/results/independent/`.
+Par défaut, les résultats sont enregistrés dans `WDC_Analysis/results/`.
 
-- `<racine>/<Classe>/` : C-Sets, occurrences de propriétés et types imbriqués par classe.
-- `<racine>/ALL_NESTED/` : agrégation dédupliquée des types imbriqués.
-- `<racine>/ANALYSIS/` : synthèse des types et cohérence globale.
-- `<racine>/global/` : métriques par classe et par type imbriqué.
+Il est possible de modifier ce chemin avec la variable d'environnement `WDC_RESULTS_ROOT`. Sur le serveur, le répertoire utilisé est `WDC_Analysis/results/independent/`.
+
+Les principaux dossiers sont :
+
+- `<racine>/<Classe>/` : résultats de chaque classe, avec les C-Sets, les propriétés et les types imbriqués.
+- `<racine>/ALL_NESTED/` : résultats regroupés des types imbriqués.
+- `<racine>/ANALYSIS/` : synthèses et vérifications globales.
+- `<racine>/global/` : métriques et résultats des analyses.
 
 ## Tests
+
+Pour exécuter les tests de la pipeline :
 
 ```powershell
 python -m unittest test_pipeline_extraction
